@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T14:52:56+01:00",
+ "generated": "2026-11-28T16:53:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,18 +7,26 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 91,
+    "score": 116,
     "last": "2026-11-28"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-11-28",
-    "title": "fix: POST /ingest requires corpus read, refused before the upload is read (#526)"
+    "title": "openspec: amend key-service-cutover-seam"
    },
    "in_flight": [
     {
      "change": "key-service-cutover",
-     "stage": "building"
+     "stage": "proposed"
+    },
+    {
+     "change": "key-service-cutover-drop",
+     "stage": "proposed"
+    },
+    {
+     "change": "key-service-cutover-switch",
+     "stage": "proposed"
     }
    ],
    "goal": "A sovereign pipeline that turns large volumes of Dutch government documents into a searchable, privacy-safe corpus with layered, audited de-anonymisation.",
@@ -78,7 +86,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 78,
+    "score": 76,
     "last": "2026-11-28"
    },
    "recent": {
@@ -144,13 +152,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 47,
+    "score": 53,
     "last": "2026-11-28"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-11-28",
-    "title": "bazibo mail: send via mail.yourhosting.nl:465; document the IPv4 ban"
+    "title": "security-report: ww-ingest-gate as a public regression check (wordsworth#526)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -190,82 +198,17 @@
    "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
   },
   {
-   "name": "ratatoskr",
-   "public": true,
-   "url": "https://github.com/MWest2020/ratatoskr",
-   "activity": {
-    "score": 41,
-    "last": "2026-11-28"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-11-28",
-    "title": "status site: only the five busiest projects, each kept short"
-   },
-   "in_flight": [
-    {
-     "change": "agent-image-to-chat",
-     "stage": "proposed"
-    }
-   ],
-   "goal": "The coordination layer of Mark's agent ecosystem: channels where people and agents work together, and the factory that turns a decision in chat into a deployed change.",
-   "phases": [
-    {
-     "id": "chat",
-     "name": "Phases 0-3: relay and chat agents",
-     "summary": "self-hosted relay, notifications, chat agents from one source, chat to habitat",
-     "state": "past"
-    },
-    {
-     "id": "factory",
-     "name": "The factory runs itself",
-     "summary": "propose, build, merge and deploy from chat, within budgets, without Mark in the loop",
-     "state": "current"
-    },
-    {
-     "id": "ecosystem",
-     "name": "Ecosystem",
-     "summary": "every project on the factory, readable through one MCP",
-     "state": "next"
-    }
-   ],
-   "phase": "The factory runs itself",
-   "progress": {
-    "done": 7,
-    "total": 10
-   },
-   "gap": [
-    {
-     "item": "Agents post images to the chat (agent-image-to-chat): built (#270), live send of PNG, JPEG and WebP proven 26 Nov (gate 3.1); open: the notification on Mark's phone (gate 4), the 30-day prune (waits on #272) and the read path",
-     "url": "https://github.com/MWest2020/ratatoskr/blob/main/openspec/changes/agent-image-to-chat/tasks.md",
-     "doing": true
-    },
-    {
-     "item": "A daily digest mail of decisions and impediments for Mark: the digest file is built every two hours (#212); the daily mail from the coding session is not yet shown by a mail record",
-     "url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/how-to/status-site.md",
-     "doing": false
-    },
-    {
-     "item": "Odin mails Mark (and only Mark) when he asks for it (odin-mails-mark): the hook and the listener check are built; live once the handbook grants the tools",
-     "url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/how-to/mail-from-chat.md",
-     "doing": false
-    }
-   ],
-   "gap_more": 0,
-   "roadmap_url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/reference/roadmap.yml"
-  },
-  {
    "name": "nines",
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 39,
+    "score": 42,
     "last": "2026-11-28"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-11-28",
-    "title": "Playtest 1: base shell, nginx and kubectl tools, fair grading, explicit done, kiosk logout and Ans's desk"
+    "title": "License the code under PolyForm Noncommercial 1.0.0"
    },
    "in_flight": [],
    "goal": "A retro top-down RPG in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -339,6 +282,71 @@
    ],
    "gap_more": 0,
    "roadmap_url": "https://github.com/MWest2020/nines/blob/main/docs/reference/roadmap.yml"
+  },
+  {
+   "name": "ratatoskr",
+   "public": true,
+   "url": "https://github.com/MWest2020/ratatoskr",
+   "activity": {
+    "score": 41,
+    "last": "2026-11-28"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-11-28",
+    "title": "status site: only the five busiest projects, each kept short"
+   },
+   "in_flight": [
+    {
+     "change": "agent-image-to-chat",
+     "stage": "proposed"
+    }
+   ],
+   "goal": "The coordination layer of Mark's agent ecosystem: channels where people and agents work together, and the factory that turns a decision in chat into a deployed change.",
+   "phases": [
+    {
+     "id": "chat",
+     "name": "Phases 0-3: relay and chat agents",
+     "summary": "self-hosted relay, notifications, chat agents from one source, chat to habitat",
+     "state": "past"
+    },
+    {
+     "id": "factory",
+     "name": "The factory runs itself",
+     "summary": "propose, build, merge and deploy from chat, within budgets, without Mark in the loop",
+     "state": "current"
+    },
+    {
+     "id": "ecosystem",
+     "name": "Ecosystem",
+     "summary": "every project on the factory, readable through one MCP",
+     "state": "next"
+    }
+   ],
+   "phase": "The factory runs itself",
+   "progress": {
+    "done": 7,
+    "total": 10
+   },
+   "gap": [
+    {
+     "item": "Agents post images to the chat (agent-image-to-chat): built (#270), live send of PNG, JPEG and WebP proven 26 Nov (gate 3.1); open: the notification on Mark's phone (gate 4), the 30-day prune (waits on #272) and the read path",
+     "url": "https://github.com/MWest2020/ratatoskr/blob/main/openspec/changes/agent-image-to-chat/tasks.md",
+     "doing": true
+    },
+    {
+     "item": "A daily digest mail of decisions and impediments for Mark: the digest file is built every two hours (#212); the daily mail from the coding session is not yet shown by a mail record",
+     "url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/how-to/status-site.md",
+     "doing": false
+    },
+    {
+     "item": "Odin mails Mark (and only Mark) when he asks for it (odin-mails-mark): the hook and the listener check are built; live once the handbook grants the tools",
+     "url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/how-to/mail-from-chat.md",
+     "doing": false
+    }
+   ],
+   "gap_more": 0,
+   "roadmap_url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/reference/roadmap.yml"
   }
  ],
  "inactive": [
