@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:56:24+01:00",
+ "generated": "2026-11-29T00:57:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -148,70 +148,20 @@
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
-   "name": "homelab",
-   "public": true,
-   "url": "https://github.com/MWest2020/homelab",
-   "activity": {
-    "score": 53,
-    "last": "2026-11-28"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-11-28",
-    "title": "security-report: ww-ingest-gate as a public regression check (wordsworth#526)"
-   },
-   "in_flight": [],
-   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
-   "phases": [
-    {
-     "id": "gitops",
-     "name": "Cluster and GitOps",
-     "summary": "three nodes, ArgoCD, certificates, tunnels",
-     "state": "past"
-    },
-    {
-     "id": "ha",
-     "name": "High availability",
-     "summary": "losing one node loses no data and no service",
-     "state": "current"
-    },
-    {
-     "id": "hardened",
-     "name": "Hardened",
-     "summary": "backups proven, secrets rotated, monitoring that pages",
-     "state": "next"
-    }
-   ],
-   "phase": "High availability",
-   "progress": {
-    "done": 4,
-    "total": 5
-   },
-   "gap": [
-    {
-     "item": "Free disk headroom on node-01 (76% full on 28 Nov 2026, 82% on 28 Oct; node-02 68%, node-03 65%)",
-     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
-     "doing": false
-    }
-   ],
-   "gap_more": 0,
-   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
-  },
-  {
    "name": "nines",
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 51,
-    "last": "2026-11-28"
+    "score": 61,
+    "last": "2026-11-29"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-11-28",
-    "title": "Time relative to the player's now: dates, logs, journalctl --since, ls -l, certs and conditions"
+    "date": "2026-11-29",
+    "title": "Transfer progress between devices: .nines file, QR codes and a code, no server"
    },
    "in_flight": [],
-   "goal": "A retro top-down RPG in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
+   "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
    "phases": [
     {
      "id": "architecture",
@@ -268,18 +218,35 @@
      "state": "next"
     },
     {
+     "id": "site",
+     "name": "worldofnines.com",
+     "summary": "Mark, 28 Nov 2026: a proper site (\"ik wilde dat je een toffe site maakt\"), the brand line \"A terminal-powered RPG\" instead of \"Junior to Senior\", hosted on Cloudflare Pages; NL and EN, the game under /play/",
+     "state": "next"
+    },
+    {
+     "id": "world",
+     "name": "Signs, doors and racks",
+     "summary": "Mark's world feedback (28 Nov 2026): every sign readable, every building enterable, a name plate on the outside; racks and hosts named in one scheme; A and B touch buttons",
+     "state": "next"
+    },
+    {
      "id": "later",
      "name": "Later: share, cafés, minigames, swag",
-     "summary": "ideas Mark named on 27 Nov 2026, not designed beyond a line each; tech, memes and fun lead",
+     "summary": "ideas Mark named on 27 and 28 Nov 2026; the swag shop, drip, the Junior café and the taxi are built, the rest is a line each; tech, memes and fun lead",
      "state": "next"
     }
    ],
    "phase": "Android",
    "progress": {
-    "done": 9,
-    "total": 11
+    "done": 10,
+    "total": 13
    },
    "gap": [
+    {
+     "item": "Progress transfer on a real Android phone: Export progress opens the system save-as screen and writes the file; Import file and QR from a picture read through the file chooser",
+     "url": "https://github.com/MWest2020/nines/issues/20",
+     "doing": false
+    },
     {
      "item": "Mark creates the app in Play Console and publishes the first internal test (PLAY_STORE.md, Steps for Mark); production later, after a closed test if the account needs one",
      "url": "https://github.com/MWest2020/nines/blob/main/PLAY_STORE.md",
@@ -293,6 +260,56 @@
    ],
    "gap_more": 0,
    "roadmap_url": "https://github.com/MWest2020/nines/blob/main/docs/reference/roadmap.yml"
+  },
+  {
+   "name": "homelab",
+   "public": true,
+   "url": "https://github.com/MWest2020/homelab",
+   "activity": {
+    "score": 53,
+    "last": "2026-11-28"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-11-28",
+    "title": "security-report: ww-ingest-gate as a public regression check (wordsworth#526)"
+   },
+   "in_flight": [],
+   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
+   "phases": [
+    {
+     "id": "gitops",
+     "name": "Cluster and GitOps",
+     "summary": "three nodes, ArgoCD, certificates, tunnels",
+     "state": "past"
+    },
+    {
+     "id": "ha",
+     "name": "High availability",
+     "summary": "losing one node loses no data and no service",
+     "state": "current"
+    },
+    {
+     "id": "hardened",
+     "name": "Hardened",
+     "summary": "backups proven, secrets rotated, monitoring that pages",
+     "state": "next"
+    }
+   ],
+   "phase": "High availability",
+   "progress": {
+    "done": 4,
+    "total": 5
+   },
+   "gap": [
+    {
+     "item": "Free disk headroom on node-01 (76% full on 28 Nov 2026, 82% on 28 Oct; node-02 68%, node-03 65%)",
+     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
+     "doing": false
+    }
+   ],
+   "gap_more": 0,
+   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
   },
   {
    "name": "ratatoskr",
