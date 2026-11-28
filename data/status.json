@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:55:24+01:00",
+ "generated": "2026-11-28T22:56:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -202,13 +202,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 44,
+    "score": 51,
     "last": "2026-11-28"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-11-28",
-    "title": "Free on Google Play first: early players, licence notices, privacy page, store graphics, Play steps"
+    "title": "Time relative to the player's now: dates, logs, journalctl --since, ls -l, certs and conditions"
    },
    "in_flight": [],
    "goal": "A retro top-down RPG in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -259,6 +259,12 @@
      "id": "playtest",
      "name": "Playtest fixes",
      "summary": "Mark's first playtest (27 Nov 2026): the basics every terminal should have, nginx and kubectl tooling, fair grading of written work, an explicit done, the kiosk logout and a social-engineering choice",
+     "state": "next"
+    },
+    {
+     "id": "cloud",
+     "name": "Cloud branch and more CKAD",
+     "summary": "Mark, 28 Nov 2026 (\"ja top\"): a provider-agnostic Cloud branch for every player, like Kubernetes, with a simulated cloud CLI and IaC tool, one piece per level, two more CKAD quests, and signs that say where the learning branches are",
      "state": "next"
     },
     {
