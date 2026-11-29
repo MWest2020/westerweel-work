@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T02:57:24+01:00",
+ "generated": "2026-11-29T08:20:51+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 116,
-    "last": "2026-11-28"
+    "score": 118,
+    "last": "2026-11-29"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-11-28",
-    "title": "openspec: amend key-service-cutover-seam"
+    "date": "2026-11-29",
+    "title": "roadmap: key service parts 2a-2d and 3 built and deployed; cutover split in three"
    },
    "in_flight": [
     {
@@ -86,8 +86,8 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 76,
-    "last": "2026-11-28"
+    "score": 77,
+    "last": "2026-11-29"
    },
    "recent": {
     "kind": "merged",
