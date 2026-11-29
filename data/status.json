@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:57:24+01:00",
+ "generated": "2026-11-29T02:57:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -152,13 +152,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 61,
+    "score": 62,
     "last": "2026-11-29"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-11-29",
-    "title": "Transfer progress between devices: .nines file, QR codes and a code, no server"
+    "title": "Supporter gate at the Medior border: built, switched off"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -227,6 +227,12 @@
      "id": "world",
      "name": "Signs, doors and racks",
      "summary": "Mark's world feedback (28 Nov 2026): every sign readable, every building enterable, a name plate on the outside; racks and hosts named in one scheme; A and B touch buttons",
+     "state": "next"
+    },
+    {
+     "id": "paygate",
+     "name": "Supporter gate (built, switched off)",
+     "summary": "Mark, 29 Nov 2026 (\"klinkt goed\"): everything stays free until Senior Metropolis is ready; the gate at the Medior border is built now and left off, one flag to switch on; a one-time supporter unlock of about €4.99 (Google Play Billing in the app, Stripe plus a signed code on the web); early players free; a notice a week before, as a second flag",
      "state": "next"
     },
     {
