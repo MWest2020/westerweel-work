@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:20:51+01:00",
+ "generated": "2026-11-29T10:41:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 118,
+    "score": 127,
     "last": "2026-11-29"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-11-29",
-    "title": "roadmap: key service parts 2a-2d and 3 built and deployed; cutover split in three"
+    "title": "openspec: key-service-cutover-seam-callers"
    },
    "in_flight": [
     {
@@ -21,11 +21,23 @@
      "stage": "proposed"
     },
     {
+     "change": "key-service-cutover-maintenance",
+     "stage": "proposed"
+    },
+    {
+     "change": "key-service-cutover-seam",
+     "stage": "building"
+    },
+    {
      "change": "key-service-cutover-drop",
      "stage": "proposed"
     },
     {
      "change": "key-service-cutover-switch",
+     "stage": "proposed"
+    },
+    {
+     "change": "key-service-cutover-seam-callers",
      "stage": "proposed"
     }
    ],
@@ -86,13 +98,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 77,
+    "score": 78,
     "last": "2026-11-29"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-11-28",
-    "title": "roadmap: web unlock done (live Stripe payment, code activated); 1.14.0 still in review"
+    "date": "2026-11-29",
+    "title": "roadmap: 1.14.0 still in review on 29 Nov"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -129,7 +141,7 @@
    },
    "gap": [
     {
-     "item": "Google Play update to 1.14.0 (version code 17: the new brand and icon, the 2.0 menus, a calm home, throwing pictures away, Verstoppertje hints, new store screenshots and feature graphics in NL and EN), submitted 24 Nov 2026 in one edit, still in review on 28 Nov (the public page shows 1.13.1, updated 21 Nov)",
+     "item": "Google Play update to 1.14.0 (version code 17: the new brand and icon, the 2.0 menus, a calm home, throwing pictures away, Verstoppertje hints, new store screenshots and feature graphics in NL and EN), submitted 24 Nov 2026 in one edit, still in review on 29 Nov (the public page shows 1.13.1, updated 21 Nov; checked 29 Nov)",
      "url": "https://github.com/MWest2020/bazibo/pull/107",
      "doing": false
     },
