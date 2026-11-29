@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:41:24+01:00",
+ "generated": "2026-11-29T12:41:38+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 127,
+    "score": 145,
     "last": "2026-11-29"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-11-29",
-    "title": "openspec: key-service-cutover-seam-callers"
+    "title": "openspec: key-service-cutover-maintenance-gate"
    },
    "in_flight": [
     {
@@ -22,10 +22,6 @@
     },
     {
      "change": "key-service-cutover-maintenance",
-     "stage": "proposed"
-    },
-    {
-     "change": "key-service-cutover-seam",
      "stage": "building"
     },
     {
@@ -35,6 +31,14 @@
     {
      "change": "key-service-cutover-switch",
      "stage": "proposed"
+    },
+    {
+     "change": "key-service-cutover-maintenance-writers",
+     "stage": "merging"
+    },
+    {
+     "change": "key-service-cutover-maintenance-gate",
+     "stage": "building"
     },
     {
      "change": "key-service-cutover-seam-callers",
@@ -284,8 +288,8 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 53,
-    "last": "2026-11-28"
+    "score": 54,
+    "last": "2026-11-29"
    },
    "recent": {
     "kind": "merged",
