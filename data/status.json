@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T09:14:48+01:00",
+ "generated": "2026-11-30T11:15:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 156,
+    "score": 161,
     "last": "2026-11-30"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-11-30",
-    "title": "roadmap: key service cutover seam and maintenance switch built (#580, #590)"
+    "title": "openspec: no scratch files in the maintenance gate/writers builds"
    },
    "in_flight": [
     {
@@ -29,7 +29,15 @@
      "stage": "proposed"
     },
     {
+     "change": "key-service-cutover-maintenance-gate",
+     "stage": "building"
+    },
+    {
      "change": "key-service-cutover-seam-callers",
+     "stage": "proposed"
+    },
+    {
+     "change": "key-service-cutover-maintenance-gate-routes",
      "stage": "proposed"
     }
    ],
@@ -90,7 +98,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 78,
+    "score": 76,
     "last": "2026-11-29"
    },
    "recent": {
@@ -332,7 +340,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/ratatoskr",
    "activity": {
-    "score": 41,
+    "score": 39,
     "last": "2026-11-28"
    },
    "recent": {
