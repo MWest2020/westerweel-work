@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:19:24+01:00",
+ "generated": "2026-11-30T21:19:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -226,7 +226,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 70,
+    "score": 68,
     "last": "2026-11-29"
    },
    "recent": {
@@ -292,13 +292,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 53,
-    "last": "2026-11-29"
+    "score": 57,
+    "last": "2026-11-30"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-11-28",
-    "title": "security-report: ww-ingest-gate as a public regression check (wordsworth#526)"
+    "date": "2026-11-30",
+    "title": "security-report: accepted gaps, and a Dutch TLDR for the daily digest"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
