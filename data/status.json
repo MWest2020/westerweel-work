@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:15:24+01:00",
+ "generated": "2026-11-30T13:16:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 161,
+    "score": 160,
     "last": "2026-11-30"
    },
    "recent": {
@@ -27,10 +27,6 @@
     {
      "change": "key-service-cutover-switch",
      "stage": "proposed"
-    },
-    {
-     "change": "key-service-cutover-maintenance-gate",
-     "stage": "building"
     },
     {
      "change": "key-service-cutover-seam-callers",
@@ -98,7 +94,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 76,
+    "score": 74,
     "last": "2026-11-29"
    },
    "recent": {
@@ -164,7 +160,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 66,
+    "score": 67,
     "last": "2026-11-30"
    },
    "recent": {
