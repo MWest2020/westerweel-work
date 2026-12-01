@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:20:24+01:00",
+ "generated": "2026-12-01T05:20:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -94,13 +94,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 79,
+    "score": 82,
     "last": "2026-12-01"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-01",
-    "title": "Badges, RHEL-like machines with dnf, and your own shell (wave B, part 1)"
+    "title": "Playtest polish (#58, wave A): players-first site, 6-round battles, readable cards, kept terminals, manual review, talk across counters"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -193,6 +193,12 @@
      "id": "metropolis",
      "name": "Senior Metropolis",
      "summary": "Mark, 28 Nov 2026 (#46): the third town, with companies that hire you and give assignments, juniors and mediors to train (the medior battles you), many buildings, cafés and bars, closer security on data centres, a SOC where you take shifts against a CVE or a DDoS, and an arcade with mini-games; wave 3 of the plan, picked up 30 Nov 2026",
+     "state": "next"
+    },
+    {
+     "id": "playtest-polish",
+     "name": "Playtest polish (30 Nov 2026)",
+     "summary": "Mark's playtest mail of 30 Nov 2026 (#58), wave A: the site for players first, short battles, readable choices, terminal work that survives leaving, manual review said out loud, talking across counters",
      "state": "next"
     },
     {
