@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:20:00+01:00",
+ "generated": "2026-12-01T01:20:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -94,13 +94,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 75,
-    "last": "2026-11-30"
+    "score": 79,
+    "last": "2026-12-01"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-11-30",
-    "title": "Play: record the first internal upload (version code 4) and who uploads what"
+    "date": "2026-12-01",
+    "title": "Badges, RHEL-like machines with dnf, and your own shell (wave B, part 1)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -181,6 +181,12 @@
      "id": "certificates",
      "name": "Certificates, the library and a local boss",
      "summary": "Mark, 28 Nov 2026 (#46): four certificates in Junior Village and a few in Medior City, a screen where they collect, a local boss in the café or the library, a library with further reading per topic and a magazine table, and a school for the studies",
+     "state": "next"
+    },
+    {
+     "id": "exams",
+     "name": "Badges, hands-on certificate exams and your own shell",
+     "summary": "Mark's playtest, 30 Nov 2026 (#58), wave B: today's certificates become badges; new certificates mirror the CKA, CKAD, RHCSA and RHCE (Ansible) objectives with hands-on terminal exams; RHEL-like machines with sudo dnf install vim; a shell the player configures (.bashrc, .zshrc) that follows them",
      "state": "next"
     },
     {
