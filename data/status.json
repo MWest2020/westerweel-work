@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T09:51:24+01:00",
+ "generated": "2026-12-01T11:52:02+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 156,
+    "score": 174,
     "last": "2026-12-01"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-01",
-    "title": "roadmap: maintenance gate split into gate, gate-routes and writers"
+    "title": "build: key-service-cutover-maintenance-writers"
    },
    "in_flight": [
     {
@@ -29,15 +29,7 @@
      "stage": "proposed"
     },
     {
-     "change": "key-service-cutover-maintenance-gate",
-     "stage": "merging"
-    },
-    {
      "change": "key-service-cutover-seam-callers",
-     "stage": "proposed"
-    },
-    {
-     "change": "key-service-cutover-maintenance-gate-routes",
      "stage": "proposed"
     }
    ],
@@ -238,11 +230,61 @@
    "roadmap_url": "https://github.com/MWest2020/nines/blob/main/docs/reference/roadmap.yml"
   },
   {
+   "name": "homelab",
+   "public": true,
+   "url": "https://github.com/MWest2020/homelab",
+   "activity": {
+    "score": 61,
+    "last": "2026-12-01"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-12-01",
+    "title": "roadmap: Cloudflare edge as code, security TLDR, bazibo.nl zone prepared (#107-#109)"
+   },
+   "in_flight": [],
+   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
+   "phases": [
+    {
+     "id": "gitops",
+     "name": "Cluster and GitOps",
+     "summary": "three nodes, ArgoCD, certificates, tunnels",
+     "state": "past"
+    },
+    {
+     "id": "ha",
+     "name": "High availability",
+     "summary": "losing one node loses no data and no service",
+     "state": "current"
+    },
+    {
+     "id": "hardened",
+     "name": "Hardened",
+     "summary": "backups proven, secrets rotated, monitoring that pages",
+     "state": "next"
+    }
+   ],
+   "phase": "High availability",
+   "progress": {
+    "done": 4,
+    "total": 5
+   },
+   "gap": [
+    {
+     "item": "Free disk headroom on node-01 (76% full on 28 Nov 2026, 82% on 28 Oct; node-02 68%, node-03 65%)",
+     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
+     "doing": false
+    }
+   ],
+   "gap_more": 0,
+   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
+  },
+  {
    "name": "bazibo",
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 64,
+    "score": 58,
     "last": "2026-12-01"
    },
    "recent": {
@@ -304,61 +346,11 @@
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
-   "name": "homelab",
-   "public": true,
-   "url": "https://github.com/MWest2020/homelab",
-   "activity": {
-    "score": 59,
-    "last": "2026-12-01"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-12-01",
-    "title": "roadmap: Cloudflare edge as code, security TLDR, bazibo.nl zone prepared (#107-#109)"
-   },
-   "in_flight": [],
-   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
-   "phases": [
-    {
-     "id": "gitops",
-     "name": "Cluster and GitOps",
-     "summary": "three nodes, ArgoCD, certificates, tunnels",
-     "state": "past"
-    },
-    {
-     "id": "ha",
-     "name": "High availability",
-     "summary": "losing one node loses no data and no service",
-     "state": "current"
-    },
-    {
-     "id": "hardened",
-     "name": "Hardened",
-     "summary": "backups proven, secrets rotated, monitoring that pages",
-     "state": "next"
-    }
-   ],
-   "phase": "High availability",
-   "progress": {
-    "done": 4,
-    "total": 5
-   },
-   "gap": [
-    {
-     "item": "Free disk headroom on node-01 (76% full on 28 Nov 2026, 82% on 28 Oct; node-02 68%, node-03 65%)",
-     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
-     "doing": false
-    }
-   ],
-   "gap_more": 0,
-   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
-  },
-  {
    "name": "ratatoskr",
    "public": true,
    "url": "https://github.com/MWest2020/ratatoskr",
    "activity": {
-    "score": 36,
+    "score": 28,
     "last": "2026-11-28"
    },
    "recent": {
