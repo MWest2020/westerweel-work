@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T13:52:24+01:00",
+ "generated": "2026-12-01T15:53:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -234,13 +234,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 69,
+    "score": 73,
     "last": "2026-12-01"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-01",
-    "title": "bazibo-nl: bounce-watch also reads [e-mail] read-only (#112)"
+    "title": "bazibo-nl runbook: claim links only to the buyer; revoke on refund"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -290,7 +290,7 @@
    "recent": {
     "kind": "merged",
     "date": "2026-12-01",
-    "title": "Four new games: Disco, DJ-set, Afval sorteren, Limonade"
+    "title": "Privacy: the code is shown right after paying"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -322,8 +322,8 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 14,
-    "total": 18
+    "done": 15,
+    "total": 19
    },
    "gap": [
     {
