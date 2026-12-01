@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T21:56:24+01:00",
+ "generated": "2026-12-01T23:57:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -90,13 +90,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 83,
+    "score": 84,
     "last": "2026-12-01"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-01",
-    "title": "Playtest polish (#58, wave A): players-first site, 6-round battles, readable cards, kept terminals, manual review, talk across counters"
+    "title": "Turning the phone no longer strands the terminal; save at once on terminal exit, battle end and backgrounding"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -206,8 +206,8 @@
    ],
    "phase": "Android",
    "progress": {
-    "done": 12,
-    "total": 15
+    "done": 14,
+    "total": 17
    },
    "gap": [
     {
@@ -284,13 +284,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 68,
+    "score": 72,
     "last": "2026-12-01"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-01",
-    "title": "DJ-set: a scratch record and toetjes"
+    "title": "Beweegdisco goes by itself (no more tapping next)"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
