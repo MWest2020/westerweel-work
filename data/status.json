@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T05:20:25+01:00",
+ "generated": "2026-12-01T07:50:27+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 153,
-    "last": "2026-11-30"
+    "score": 155,
+    "last": "2026-12-01"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-11-30",
-    "title": "openspec: no scratch files in the maintenance gate/writers builds"
+    "date": "2026-12-01",
+    "title": "roadmap: maintenance gate split into gate, gate-routes and writers"
    },
    "in_flight": [
     {
@@ -238,13 +238,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 64,
-    "last": "2026-11-29"
+    "score": 66,
+    "last": "2026-12-01"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-11-29",
-    "title": "roadmap: 1.14.0 still in review on 29 Nov"
+    "date": "2026-12-01",
+    "title": "roadmap: 1.14.0 live on Google Play, 1.15.0 in review"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -276,15 +276,10 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 13,
+    "done": 14,
     "total": 18
    },
    "gap": [
-    {
-     "item": "Google Play update to 1.14.0 (version code 17: the new brand and icon, the 2.0 menus, a calm home, throwing pictures away, Verstoppertje hints, new store screenshots and feature graphics in NL and EN), submitted 24 Nov 2026 in one edit, still in review on 29 Nov (the public page shows 1.13.1, updated 21 Nov; checked 29 Nov)",
-     "url": "https://github.com/MWest2020/bazibo/pull/107",
-     "doing": false
-    },
     {
      "item": "New store screenshots in the 1.15.0 Play edit (Mark asked 26 Nov 2026): Winkeltje, Treintje and Keukentje in the set of 8, a caption per shot naming the game, NL and EN, Play and App Store sizes; done when they show on the public page",
      "url": "https://github.com/MWest2020/bazibo/pull/119",
@@ -294,9 +289,14 @@
      "item": "Google Play listing written for search (ASO, issue #101, Mark approved 26 Nov 2026): title \"Bazibo: kinderspelletjes 3-10\" / \"Bazibo: kids learning games\", new short and long descriptions with all 27 games, in store/; done when it is live on the public page (it goes to Play in the 1.15.0 edit)",
      "url": "https://github.com/MWest2020/bazibo/issues/101",
      "doing": false
+    },
+    {
+     "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; done when Search Console is verified and the sitemap read (Mark's steps)",
+     "url": "https://github.com/MWest2020/bazibo/blob/main/docs/marketing/search-console.md",
+     "doing": false
     }
    ],
-   "gap_more": 2,
+   "gap_more": 1,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -304,13 +304,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 57,
-    "last": "2026-11-30"
+    "score": 59,
+    "last": "2026-12-01"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-11-30",
-    "title": "security-report: accepted gaps, and a Dutch TLDR for the daily digest"
+    "date": "2026-12-01",
+    "title": "roadmap: Cloudflare edge as code, security TLDR, bazibo.nl zone prepared (#107-#109)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
