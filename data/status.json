@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:28:05+01:00",
+ "generated": "2026-12-02T11:18:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 178,
+    "score": 179,
     "last": "2026-12-02"
    },
    "recent": {
@@ -90,7 +90,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 88,
+    "score": 105,
     "last": "2026-12-02"
    },
    "recent": {
@@ -234,13 +234,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 79,
+    "score": 82,
     "last": "2026-12-02"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-02",
-    "title": "Social posts: npm run social makes the Instagram post of an update in the kit's style"
+    "title": "privacy: e-mail processing and the code mail (Soverin, bounces, retention)"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -272,7 +272,7 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 16,
+    "done": 17,
     "total": 23
    },
    "gap": [
@@ -292,7 +292,7 @@
      "doing": false
     }
    ],
-   "gap_more": 4,
+   "gap_more": 3,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -300,7 +300,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 79,
+    "score": 78,
     "last": "2026-12-02"
    },
    "recent": {
@@ -350,7 +350,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/ratatoskr",
    "activity": {
-    "score": 28,
+    "score": 22,
     "last": "2026-11-28"
    },
    "recent": {
