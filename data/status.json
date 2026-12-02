@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:18:25+01:00",
+ "generated": "2026-12-02T15:19:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -90,13 +90,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 106,
+    "score": 108,
     "last": "2026-12-02"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-02",
-    "title": "roadmap: Play internal playtest loop (versions 5-7)"
+    "title": "docs: learning games analysis and specialty towns"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -234,13 +234,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 86,
+    "score": 87,
     "last": "2026-12-02"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-02",
-    "title": "Over Bazibo: a short page in Mark's own words under Settings"
+    "title": "Instagram: post queue, approval mail per post, pacing and the API poster"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -273,7 +273,7 @@
    "phase": "Brand app in the stores",
    "progress": {
     "done": 17,
-    "total": 24
+    "total": 25
    },
    "gap": [
     {
@@ -287,12 +287,12 @@
      "doing": false
     },
     {
-     "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; done when Search Console is verified and the sitemap read (Mark's steps)",
-     "url": "https://github.com/MWest2020/bazibo/blob/main/docs/marketing/search-console.md",
+     "item": "Instagram posts through the API, one at a time with Mark's akkoord per post (Mark, 2 Dec 2026: \"eerst de automatisering opzetten en de eerdere post langzaam uitbrengen\"): the queue social/queue.json (the six kit posts and the two 2 Dec updates), an approval mail per post, at most one post every 3 days on weekdays around 19:00, images on ig-media.bazibo-accept.pages.dev; done when the first post is live through the API (waits on Mark's Meta token)",
+     "url": "https://github.com/MWest2020/bazibo/blob/main/docs/how-to/instagram.md",
      "doing": false
     }
    ],
-   "gap_more": 4,
+   "gap_more": 5,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
