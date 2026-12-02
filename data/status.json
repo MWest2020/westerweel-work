@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T15:19:24+01:00",
+ "generated": "2026-12-02T21:22:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -90,13 +90,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 108,
+    "score": 126,
     "last": "2026-12-02"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-02",
-    "title": "docs: learning games analysis and specialty towns"
+    "title": "A CTF board in Kraakwijk: Sanne's Thursday CTF night"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -198,6 +198,12 @@
      "state": "next"
     },
     {
+     "id": "learning-games",
+     "name": "Learning games: what the analysis proposed",
+     "summary": "Mark, 2 Dec 2026, after docs/explanation/learning-games-analysis.md: \"werk uit wat kan. nooit iets direct overnemen, het concept mag, nooit concrete stukken zonder attributie. laat maar weten per feature wat ik kan testen\". Concepts only, every level, text and name our own; a hidden test route to each feature; the analysis's defaults (Kraakwijk first, a scripted prompt tower, Python only with Indentwijk)",
+     "state": "next"
+    },
+    {
      "id": "later",
      "name": "Later: share, cafés, minigames, swag",
      "summary": "ideas Mark named on 27 and 28 Nov 2026; the swag shop, drip, the Junior café and the taxi are built, the rest is a line each; tech, memes and fun lead",
@@ -234,13 +240,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 87,
+    "score": 83,
     "last": "2026-12-02"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-02",
-    "title": "Instagram: post queue, approval mail per post, pacing and the API poster"
+    "title": "Instagram: Mark's system-user token on graph.facebook.com; one post a day, any day"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -273,7 +279,7 @@
    "phase": "Brand app in the stores",
    "progress": {
     "done": 17,
-    "total": 25
+    "total": 27
    },
    "gap": [
     {
@@ -287,12 +293,12 @@
      "doing": false
     },
     {
-     "item": "Instagram posts through the API, one at a time with Mark's akkoord per post (Mark, 2 Dec 2026: \"eerst de automatisering opzetten en de eerdere post langzaam uitbrengen\"): the queue social/queue.json (the six kit posts and the two 2 Dec updates), an approval mail per post, at most one post every 3 days on weekdays around 19:00, images on ig-media.bazibo-accept.pages.dev; done when the first post is live through the API (waits on Mark's Meta token)",
+     "item": "Instagram posts through the API, one at a time with Mark's akkoord per post (Mark, 2 Dec 2026: \"eerst de automatisering opzetten en de eerdere post langzaam uitbrengen\"): the queue social/queue.json (the six kit posts and the two 2 Dec updates), an approval mail per post, at most one post (a carousel counts as one) per day, any day, from 19:00 (Mark, 2 Dec 2026: \"max 1 post (carrousel) per dag\"), images on ig-media.bazibo-accept.pages.dev; the token is a Meta system-user token on graph.facebook.com since 2 Dec 2026; done when the first post is live through the API (waits on Mark's akkoord for 01-welkom)",
      "url": "https://github.com/MWest2020/bazibo/blob/main/docs/how-to/instagram.md",
      "doing": false
     }
    ],
-   "gap_more": 5,
+   "gap_more": 7,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
