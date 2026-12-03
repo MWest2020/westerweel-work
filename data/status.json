@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:28:24+01:00",
+ "generated": "2026-12-03T18:29:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -240,13 +240,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 94,
+    "score": 98,
     "last": "2026-12-03"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-03",
-    "title": "Android: enter a Bazibo code a parent already has (restricted profile without Google Play)"
+    "title": "Treintje and Limonade: never lost without knowing (always finishable)"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -306,13 +306,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 67,
+    "score": 69,
     "last": "2026-12-03"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-03",
-    "title": "roadmap: bazibo.nl switch waits only on Mark (worldofnines.com on Cloudflare)"
+    "title": "netnl: image sha-ef393ca (Bazibo code mail says where the code works)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
