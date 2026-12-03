@@ -37,8 +37,9 @@ No account, no server, no cookies. Progress stays on the device itself.
 Every game has a free part; for one euro, once, you get everything. The
 story behind it: [Your kid is not a data cow](/en/posts/2026-11-09-your-kid-is-not-a-data-cow/).
 
-- **Play:** [bazibo.nl](https://bazibo.nl) (the app is coming to the Play Store)
+- **Play:** [bazibo.nl](https://bazibo.nl) or [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo)
 - **Code:** [github.com/MWest2020/bazibo](https://github.com/MWest2020/bazibo) (MIT)
+- **Press:** [press kit](/en/bazibo-press/)
 
 ## Ratatoskr — and the pattern behind it
 

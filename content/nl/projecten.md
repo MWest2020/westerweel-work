@@ -37,8 +37,9 @@ Geen account, geen server, geen cookies. De voortgang staat op het toestel
 zelf. Elk spel heeft een gratis stuk; voor één euro, eenmalig, krijg je
 alles. Het verhaal erachter: [Jouw kind is geen datakoe](/posts/2026-11-09-jouw-kind-is-geen-datakoe/).
 
-- **Spelen:** [bazibo.nl](https://bazibo.nl) (de app komt in de Play Store)
+- **Spelen:** [bazibo.nl](https://bazibo.nl) of [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo)
 - **Code:** [github.com/MWest2020/bazibo](https://github.com/MWest2020/bazibo) (MIT)
+- **Pers:** [perspagina](/bazibo-pers/)
 
 ## Ratatoskr — en het patroon erachter
 

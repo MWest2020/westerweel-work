@@ -2,6 +2,11 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-03 (Bazibo: perspagina)
+
+- Perspagina voor Bazibo (NL + EN) op /bazibo-pers/ en /en/bazibo-press/: verhaal, feiten, vier screenshots (static/press/bazibo/, gemaakt van bazibo.nl), eerdere media en contact. Voor journalisten in binnen- en buitenland; bazibo.nl zelf krijgt geen perspagina (Mark).
+- Projectenpagina (NL + EN): Bazibo linkt naar Google Play en de perspagina.
+
 ## 2026-11-28 (/nu: top 5, korter)
 
 - /nu/ en /en/now/: alleen de vijf projecten met de meeste activiteit in de laatste 7 dagen, in de volgorde die ratatoskr schrijft (ratatoskr #278); de rest staat onderaan op één regel ("Minder actief in de laatste 7 dagen: …"), gewone namen zonder links (Mark, 2026-11-28).
