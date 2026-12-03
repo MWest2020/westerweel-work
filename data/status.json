@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T03:23:25+01:00",
+ "generated": "2026-12-03T08:26:50+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -90,7 +90,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 138,
+    "score": 139,
     "last": "2026-12-03"
    },
    "recent": {
@@ -240,13 +240,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 87,
+    "score": 89,
     "last": "2026-12-03"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-03",
-    "title": "Release 1.16.0: release notes NL/EN and roadmap"
+    "title": "roadmap: Over Bazibo live, Search Console verified, first Instagram post approved"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -278,12 +278,12 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 18,
+    "done": 19,
     "total": 28
    },
    "gap": [
     {
-     "item": "Google Play update to 1.16.0 (version code 19, Mark approved 2 Dec 2026: \"de laatste versie die we hebben nu aanmelden voor beide stores\"): Disco, DJ-set with the scratch record, Beweegdisco, Afval sorteren with Bloempje, Limonade with the animals, Kralenketting with Pip, Blokkenregen, Mollentuin, Steen papier schaar, Treintje with fences and Over Bazibo; submitted to production 2 Dec 2026; done when the public Play page shows 1.16.0",
+     "item": "Google Play update to 1.16.0 (version code 19, Mark approved 2 Dec 2026: \"de laatste versie die we hebben nu aanmelden voor beide stores\"): Disco, DJ-set with the scratch record, Beweegdisco, Afval sorteren with Bloempje, Limonade with the animals, Kralenketting with Pip, Blokkenregen, Mollentuin, Steen papier schaar, Treintje with fences and Over Bazibo; submitted to production 2 Dec 2026 (the public page still showed 1.14.0 on 3 Dec); done when the public Play page shows 1.16.0",
      "url": "https://github.com/MWest2020/bazibo/blob/main/store/release-notes.md",
      "doing": false
     },
@@ -298,7 +298,7 @@
      "doing": false
     }
    ],
-   "gap_more": 7,
+   "gap_more": 6,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -307,12 +307,12 @@
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
     "score": 76,
-    "last": "2026-12-02"
+    "last": "2026-12-03"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-02",
-    "title": "roadmap: fix list indentation after #118"
+    "date": "2026-12-03",
+    "title": "roadmap: bazibo.nl switch waits only on Mark (worldofnines.com on Cloudflare)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
