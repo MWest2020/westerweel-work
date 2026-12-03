@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T22:30:24+01:00",
+ "generated": "2026-12-04T00:30:51+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -90,13 +90,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 144,
+    "score": 143,
     "last": "2026-12-03"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-03",
-    "title": "IaC is the real tool: OpenTofu (tofu, terraform as alias) replaces terra"
+    "title": "Vonk gives in: \"You are right, I am sorry.\" after every cleared floor"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -240,13 +240,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 99,
-    "last": "2026-12-03"
+    "score": 97,
+    "last": "2026-12-04"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-03",
-    "title": "Klok kijken: Wekker zetten (set an alarm clock to a wake-up time)"
+    "title": "Android restore that finds nothing: no word \"website\" in the app (before 1.17.0)"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
