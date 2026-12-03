@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T12:27:32+01:00",
+ "generated": "2026-12-03T14:28:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 154,
+    "score": 152,
     "last": "2026-12-03"
    },
    "recent": {
@@ -240,13 +240,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 91,
+    "score": 94,
     "last": "2026-12-03"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-03",
-    "title": "Instagram: feedback line in the first post's caption"
+    "title": "Android: enter a Bazibo code a parent already has (restricted profile without Google Play)"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -278,8 +278,8 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 19,
-    "total": 28
+    "done": 20,
+    "total": 30
    },
    "gap": [
     {
@@ -298,7 +298,7 @@
      "doing": false
     }
    ],
-   "gap_more": 6,
+   "gap_more": 7,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -306,7 +306,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 69,
+    "score": 67,
     "last": "2026-12-03"
    },
    "recent": {
