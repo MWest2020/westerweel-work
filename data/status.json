@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:33:24+01:00",
+ "generated": "2026-12-04T10:45:28+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 152,
+    "score": 144,
     "last": "2026-12-03"
    },
    "recent": {
@@ -90,7 +90,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 125,
+    "score": 123,
     "last": "2026-12-04"
    },
    "recent": {
@@ -241,7 +241,7 @@
    "recent": {
     "kind": "merged",
     "date": "2026-12-04",
-    "title": "Picturedoku and Dogudoku: never stuck without knowing (an orange ring on what does not belong)"
+    "title": "roadmap: Play listing, screenshots and first Instagram post live; App Store live outside the EU"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -273,27 +273,27 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 21,
+    "done": 24,
     "total": 32
    },
    "gap": [
     {
-     "item": "Google Play update to 1.17.0 (version code 20, Mark approved 3 Dec 2026: \"ja\" to making 1.17.0 with the code entry once 1.16.0 was approved): entering a Bazibo code a parent already has (#175, no word \"website\" in the app #184), Treintje and Limonade never lost without knowing (#177), 114 words for Letters, Egeltje and Slangetje (#179), Klok kijken: Wekker zetten (#178), where each purchase works (#180), the accessibility guard (#176); submitted to production and internal 3 Dec 2026; done when the public Play page shows 1.17.0",
+     "item": "Google Play update to 1.17.0 (version code 20, Mark approved 3 Dec 2026: \"ja\" to making 1.17.0 with the code entry once 1.16.0 was approved): entering a Bazibo code a parent already has (#175, no word \"website\" in the app #184), Treintje and Limonade never lost without knowing (#177), 114 words for Letters, Egeltje and Slangetje (#179), Klok kijken: Wekker zetten (#178), where each purchase works (#180), the accessibility guard (#176); submitted to production and internal 3 Dec 2026 (the Play API shows both tracks on 1.17.0, 4 Dec 2026), in Google's review; done when the public Play page shows 1.17.0",
      "url": "https://github.com/MWest2020/bazibo/blob/main/store/release-notes.md",
      "doing": false
     },
     {
-     "item": "New store screenshots in the 1.15.0 Play edit (Mark asked 26 Nov 2026): Winkeltje, Treintje and Keukentje in the set of 8, a caption per shot naming the game, NL and EN, Play and App Store sizes; done when they show on the public page",
-     "url": "https://github.com/MWest2020/bazibo/pull/119",
+     "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; Search Console verified and the sitemap submitted to sc-domain:bazibo.nl on 1 Dec 2026 (#100); done when Search Console reports the sitemap read",
+     "url": "https://github.com/MWest2020/bazibo/issues/100#issuecomment-7323313884",
      "doing": false
     },
     {
-     "item": "Google Play listing written for search (ASO, issue #101, Mark approved 26 Nov 2026): title \"Bazibo: kinderspelletjes 3-10\" / \"Bazibo: kids learning games\", new short and long descriptions with all 27 games, in store/; done when it is live on the public page (it goes to Play in the 1.15.0 edit)",
-     "url": "https://github.com/MWest2020/bazibo/issues/101",
+     "item": "A code from the website also opens the Android app (Mark, 3 Dec 2026, for a parent whose child plays on a restricted profile without Google Play): \"Al een code? Vul hem hier in\" behind the parental gate in Settings and under the offer, checked offline (signature and revocation list, no device count in the app, issue #174), no price or payment link in the app; when Google Play cannot be reached the offer shows the code instead of a buy button; iOS stays without (issue #163); done when that Android version is live in Play production",
+     "url": "https://github.com/MWest2020/bazibo/pull/175",
      "doing": false
     }
    ],
-   "gap_more": 8,
+   "gap_more": 5,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -301,7 +301,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 69,
+    "score": 65,
     "last": "2026-12-03"
    },
    "recent": {
@@ -351,7 +351,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/ratatoskr",
    "activity": {
-    "score": 6,
+    "score": 4,
     "last": "2026-11-28"
    },
    "recent": {
