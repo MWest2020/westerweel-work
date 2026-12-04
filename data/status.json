@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:46:30+01:00",
+ "generated": "2026-12-04T16:47:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -235,7 +235,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 100,
+    "score": 99,
     "last": "2026-12-04"
    },
    "recent": {
@@ -301,7 +301,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 53,
+    "score": 49,
     "last": "2026-12-03"
    },
    "recent": {
