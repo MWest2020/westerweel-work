@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T00:30:51+01:00",
+ "generated": "2026-12-04T02:31:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -90,7 +90,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 143,
+    "score": 125,
     "last": "2026-12-03"
    },
    "recent": {
@@ -240,13 +240,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 97,
+    "score": 102,
     "last": "2026-12-04"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-03",
-    "title": "Android restore that finds nothing: no word \"website\" in the app (before 1.17.0)"
+    "date": "2026-12-04",
+    "title": "Picturedoku and Dogudoku: never stuck without knowing (an orange ring on what does not belong)"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -278,12 +278,12 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 20,
-    "total": 31
+    "done": 21,
+    "total": 32
    },
    "gap": [
     {
-     "item": "Google Play update to 1.16.0 (version code 19, Mark approved 2 Dec 2026: \"de laatste versie die we hebben nu aanmelden voor beide stores\"): Disco, DJ-set with the scratch record, Beweegdisco, Afval sorteren with Bloempje, Limonade with the animals, Kralenketting with Pip, Blokkenregen, Mollentuin, Steen papier schaar, Treintje with fences and Over Bazibo; submitted to production 2 Dec 2026 (the public page still showed 1.14.0 on 3 Dec); done when the public Play page shows 1.16.0",
+     "item": "Google Play update to 1.17.0 (version code 20, Mark approved 3 Dec 2026: \"ja\" to making 1.17.0 with the code entry once 1.16.0 was approved): entering a Bazibo code a parent already has (#175, no word \"website\" in the app #184), Treintje and Limonade never lost without knowing (#177), 114 words for Letters, Egeltje and Slangetje (#179), Klok kijken: Wekker zetten (#178), where each purchase works (#180), the accessibility guard (#176); submitted to production and internal 3 Dec 2026; done when the public Play page shows 1.17.0",
      "url": "https://github.com/MWest2020/bazibo/blob/main/store/release-notes.md",
      "doing": false
     },
