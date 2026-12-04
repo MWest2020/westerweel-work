@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:31:24+01:00",
+ "generated": "2026-12-04T04:31:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -90,7 +90,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 125,
+    "score": 123,
     "last": "2026-12-03"
    },
    "recent": {
