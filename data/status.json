@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:48:24+01:00",
+ "generated": "2026-12-04T20:49:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -235,13 +235,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 103,
+    "score": 105,
     "last": "2026-12-04"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-04",
-    "title": "Woordzoeker (Word Search): picture word search, 5x5 for the youngest, words later"
+    "title": "Zweedse puzzel (Picture Crossword): picture clues with arrows, a mini for 4-5, sentences from 8"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
