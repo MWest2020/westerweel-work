@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:45:28+01:00",
+ "generated": "2026-12-04T12:46:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -90,7 +90,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 123,
+    "score": 122,
     "last": "2026-12-04"
    },
    "recent": {
@@ -235,13 +235,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 104,
+    "score": 101,
     "last": "2026-12-04"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-04",
-    "title": "roadmap: Play listing, screenshots and first Instagram post live; App Store live outside the EU"
+    "title": "Instagram: a queue per account, @markwesterweel next to @bazibo_app"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -274,7 +274,7 @@
    "phase": "Brand app in the stores",
    "progress": {
     "done": 24,
-    "total": 32
+    "total": 33
    },
    "gap": [
     {
@@ -283,17 +283,17 @@
      "doing": false
     },
     {
-     "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; Search Console verified and the sitemap submitted to sc-domain:bazibo.nl on 1 Dec 2026 (#100); done when Search Console reports the sitemap read",
-     "url": "https://github.com/MWest2020/bazibo/issues/100#issuecomment-7323313884",
+     "item": "Mark's own Instagram @markwesterweel on the same queue tooling (Mark, 3 Dec 2026: \"Mijn eigen instagram is nu ook toegevoegd. ... posten moeten we straks automatisch doen\"): one queue per account (social/markwesterweel/queue.json, its own images, state and image host ig-markwesterweel.bazibo-accept.pages.dev), the same safeties per account (approved only, the approval hash, one post a day, the twin-caption check), the timer posts for both; done when the first post (the Nines carousel, after Mark's akkoord) is live",
+     "url": "https://github.com/MWest2020/bazibo/blob/main/docs/how-to/instagram.md#accounts",
      "doing": false
     },
     {
-     "item": "A code from the website also opens the Android app (Mark, 3 Dec 2026, for a parent whose child plays on a restricted profile without Google Play): \"Al een code? Vul hem hier in\" behind the parental gate in Settings and under the offer, checked offline (signature and revocation list, no device count in the app, issue #174), no price or payment link in the app; when Google Play cannot be reached the offer shows the code instead of a buy button; iOS stays without (issue #163); done when that Android version is live in Play production",
-     "url": "https://github.com/MWest2020/bazibo/pull/175",
+     "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; Search Console verified and the sitemap submitted to sc-domain:bazibo.nl on 1 Dec 2026 (#100); done when Search Console reports the sitemap read",
+     "url": "https://github.com/MWest2020/bazibo/issues/100#issuecomment-7323313884",
      "doing": false
     }
    ],
-   "gap_more": 5,
+   "gap_more": 6,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -301,7 +301,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 65,
+    "score": 61,
     "last": "2026-12-03"
    },
    "recent": {
