@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T04:31:24+01:00",
+ "generated": "2026-12-04T08:33:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -90,13 +90,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 123,
-    "last": "2026-12-03"
+    "score": 125,
+    "last": "2026-12-04"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-03",
-    "title": "Vonk gives in: \"You are right, I am sorry.\" after every cleared floor"
+    "date": "2026-12-04",
+    "title": "roadmap: Nines public on Google Play, worldofnines.com live"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -212,18 +212,13 @@
    ],
    "phase": "Android",
    "progress": {
-    "done": 16,
+    "done": 17,
     "total": 19
    },
    "gap": [
     {
      "item": "Progress transfer on a real Android phone: Export progress opens the system save-as screen and writes the file; Import file and QR from a picture read through the file chooser; Scan QR codes asks for the camera once, scans, and falls back after a no",
      "url": "https://github.com/MWest2020/nines/issues/20",
-     "doing": false
-    },
-    {
-     "item": "Mark: finish the app's setup in Play Console (store settings, App content with Data safety and the IARC rating, internal testers) and install from the internal test link (PLAY_STORE.md, Steps for Mark); production later, after a closed test if the account needs one",
-     "url": "https://github.com/MWest2020/nines/blob/main/PLAY_STORE.md",
      "doing": false
     },
     {
@@ -240,7 +235,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 102,
+    "score": 104,
     "last": "2026-12-04"
    },
    "recent": {
@@ -356,7 +351,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/ratatoskr",
    "activity": {
-    "score": 8,
+    "score": 6,
     "last": "2026-11-28"
    },
    "recent": {
