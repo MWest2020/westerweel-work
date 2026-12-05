@@ -1,13 +1,79 @@
 {
- "generated": "2026-12-05T15:08:34+01:00",
+ "generated": "2026-12-05T17:09:24+01:00",
  "window_days": 7,
  "projects": [
+  {
+   "name": "bazibo",
+   "public": true,
+   "url": "https://github.com/MWest2020/bazibo",
+   "activity": {
+    "score": 124,
+    "last": "2026-12-05"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-12-05",
+    "title": "The dressed-up friend in Disco, Beweegdisco and cheering on three end cards (never a care mechanic)"
+   },
+   "in_flight": [],
+   "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
+   "phases": [
+    {
+     "id": "game",
+     "name": "Bubbels, the first game",
+     "summary": "the bubble shooter: 30 levels, pop sounds, offline, playable on the web",
+     "state": "past"
+    },
+    {
+     "id": "launch",
+     "name": "Brand app in the stores",
+     "summary": "one app with a tile per game, Dutch and English, the €1 unlock behind a parental gate, on Google Play and then the App Store",
+     "state": "current"
+    },
+    {
+     "id": "learning",
+     "name": "Learning games",
+     "summary": "games that teach, for children who cannot read yet and for those who can",
+     "state": "next"
+    },
+    {
+     "id": "v2",
+     "name": "Bazibo 2.0: calm design",
+     "summary": "a calmer, trustworthy look in phases (docs/design/v2-proposal.md, approved by Mark 21 Nov 2026); the games keep their rules",
+     "state": "next"
+    }
+   ],
+   "phase": "Brand app in the stores",
+   "progress": {
+    "done": 25,
+    "total": 35
+   },
+   "gap": [
+    {
+     "item": "Google Play update to 1.17.0 (version code 20, Mark approved 3 Dec 2026: \"ja\" to making 1.17.0 with the code entry once 1.16.0 was approved): entering a Bazibo code a parent already has (#175, no word \"website\" in the app #184), Treintje and Limonade never lost without knowing (#177), 114 words for Letters, Egeltje and Slangetje (#179), Klok kijken: Wekker zetten (#178), where each purchase works (#180), the accessibility guard (#176); submitted to production and internal 3 Dec 2026 (the Play API shows both tracks on 1.17.0, 4 Dec 2026), in Google's review; done when the public Play page shows 1.17.0",
+     "url": "https://github.com/MWest2020/bazibo/blob/main/store/release-notes.md",
+     "doing": false
+    },
+    {
+     "item": "Mark's own Instagram @markwesterweel on the same queue tooling (Mark, 3 Dec 2026: \"Mijn eigen instagram is nu ook toegevoegd. ... posten moeten we straks automatisch doen\"): one queue per account (social/markwesterweel/queue.json, its own images, state and image host ig-markwesterweel.bazibo-accept.pages.dev), the same safeties per account (approved only, the approval hash, one post a day, the twin-caption check), the timer posts for both; done when the first post (the Nines carousel, after Mark's akkoord) is live",
+     "url": "https://github.com/MWest2020/bazibo/blob/main/docs/how-to/instagram.md#accounts",
+     "doing": false
+    },
+    {
+     "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; Search Console verified and the sitemap submitted to sc-domain:bazibo.nl on 1 Dec 2026 (#100); done when Search Console reports the sitemap read",
+     "url": "https://github.com/MWest2020/bazibo/issues/100#issuecomment-7323313884",
+     "doing": false
+    }
+   ],
+   "gap_more": 7,
+   "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
+  },
   {
    "name": "nines",
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 121,
+    "score": 118,
     "last": "2026-12-04"
    },
    "recent": {
@@ -148,77 +214,11 @@
    "roadmap_url": "https://github.com/MWest2020/nines/blob/main/docs/reference/roadmap.yml"
   },
   {
-   "name": "bazibo",
-   "public": true,
-   "url": "https://github.com/MWest2020/bazibo",
-   "activity": {
-    "score": 120,
-    "last": "2026-12-05"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-12-05",
-    "title": "roadmap: Letters example and Mijn spelletjes live; 4 Dec games on acceptance"
-   },
-   "in_flight": [],
-   "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
-   "phases": [
-    {
-     "id": "game",
-     "name": "Bubbels, the first game",
-     "summary": "the bubble shooter: 30 levels, pop sounds, offline, playable on the web",
-     "state": "past"
-    },
-    {
-     "id": "launch",
-     "name": "Brand app in the stores",
-     "summary": "one app with a tile per game, Dutch and English, the €1 unlock behind a parental gate, on Google Play and then the App Store",
-     "state": "current"
-    },
-    {
-     "id": "learning",
-     "name": "Learning games",
-     "summary": "games that teach, for children who cannot read yet and for those who can",
-     "state": "next"
-    },
-    {
-     "id": "v2",
-     "name": "Bazibo 2.0: calm design",
-     "summary": "a calmer, trustworthy look in phases (docs/design/v2-proposal.md, approved by Mark 21 Nov 2026); the games keep their rules",
-     "state": "next"
-    }
-   ],
-   "phase": "Brand app in the stores",
-   "progress": {
-    "done": 25,
-    "total": 35
-   },
-   "gap": [
-    {
-     "item": "Google Play update to 1.17.0 (version code 20, Mark approved 3 Dec 2026: \"ja\" to making 1.17.0 with the code entry once 1.16.0 was approved): entering a Bazibo code a parent already has (#175, no word \"website\" in the app #184), Treintje and Limonade never lost without knowing (#177), 114 words for Letters, Egeltje and Slangetje (#179), Klok kijken: Wekker zetten (#178), where each purchase works (#180), the accessibility guard (#176); submitted to production and internal 3 Dec 2026 (the Play API shows both tracks on 1.17.0, 4 Dec 2026), in Google's review; done when the public Play page shows 1.17.0",
-     "url": "https://github.com/MWest2020/bazibo/blob/main/store/release-notes.md",
-     "doing": false
-    },
-    {
-     "item": "Mark's own Instagram @markwesterweel on the same queue tooling (Mark, 3 Dec 2026: \"Mijn eigen instagram is nu ook toegevoegd. ... posten moeten we straks automatisch doen\"): one queue per account (social/markwesterweel/queue.json, its own images, state and image host ig-markwesterweel.bazibo-accept.pages.dev), the same safeties per account (approved only, the approval hash, one post a day, the twin-caption check), the timer posts for both; done when the first post (the Nines carousel, after Mark's akkoord) is live",
-     "url": "https://github.com/MWest2020/bazibo/blob/main/docs/how-to/instagram.md#accounts",
-     "doing": false
-    },
-    {
-     "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; Search Console verified and the sitemap submitted to sc-domain:bazibo.nl on 1 Dec 2026 (#100); done when Search Console reports the sitemap read",
-     "url": "https://github.com/MWest2020/bazibo/issues/100#issuecomment-7323313884",
-     "doing": false
-    }
-   ],
-   "gap_more": 7,
-   "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
-  },
-  {
    "name": "wordsworth",
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 93,
+    "score": 72,
     "last": "2026-12-03"
    },
    "recent": {
@@ -301,7 +301,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 37,
+    "score": 35,
     "last": "2026-12-05"
    },
    "recent": {
