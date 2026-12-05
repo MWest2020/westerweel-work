@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:51:24+01:00",
+ "generated": "2026-12-05T04:52:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -235,13 +235,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 113,
+    "score": 118,
     "last": "2026-12-05"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-05",
-    "title": "Mijn tuintje (My Garden): decorate a garden, colour your own flowers"
+    "title": "Woordzoeker v2: words down at 4-5, one diagonal in its last puzzles, a word list beside the grid"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -274,7 +274,7 @@
    "phase": "Brand app in the stores",
    "progress": {
     "done": 24,
-    "total": 33
+    "total": 34
    },
    "gap": [
     {
@@ -293,7 +293,7 @@
      "doing": false
     }
    ],
-   "gap_more": 6,
+   "gap_more": 7,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
