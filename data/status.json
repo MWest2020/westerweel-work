@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T21:11:24+01:00",
+ "generated": "2026-12-05T23:11:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 130,
+    "score": 133,
     "last": "2026-12-05"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-05",
-    "title": "Tekenen: Verfemmer (paint bucket) and Gladde lijnen (smooth lines toggle)"
+    "title": "roadmap: 4/5 Dec games live on bazibo.nl; Vragen en klachten done"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -45,7 +45,7 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 25,
+    "done": 26,
     "total": 35
    },
    "gap": [
@@ -65,7 +65,7 @@
      "doing": false
     }
    ],
-   "gap_more": 7,
+   "gap_more": 6,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -73,7 +73,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 116,
+    "score": 108,
     "last": "2026-12-04"
    },
    "recent": {
