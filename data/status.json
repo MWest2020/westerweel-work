@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T04:52:24+01:00",
+ "generated": "2026-12-05T08:08:48+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -235,7 +235,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 118,
+    "score": 119,
     "last": "2026-12-05"
    },
    "recent": {
@@ -302,12 +302,12 @@
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
     "score": 49,
-    "last": "2026-12-03"
+    "last": "2026-12-05"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-03",
-    "title": "netnl: image sha-ef393ca (Bazibo code mail says where the code works)"
+    "date": "2026-12-05",
+    "title": "roadmap: bazibo.nl on Cloudflare done (name servers switched 4 Dec)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -347,74 +347,64 @@
    "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
   },
   {
-   "name": "ratatoskr",
+   "name": "habitat",
    "public": true,
-   "url": "https://github.com/MWest2020/ratatoskr",
+   "url": "https://github.com/MWest2020/habitat",
    "activity": {
-    "score": 4,
+    "score": 2,
     "last": "2026-11-28"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-11-28",
-    "title": "status site: only the five busiest projects, each kept short"
+    "title": "fix(dispatch): wait past FailureTarget, report a deadline as TIME-OUT"
    },
-   "in_flight": [
-    {
-     "change": "agent-image-to-chat",
-     "stage": "proposed"
-    }
-   ],
-   "goal": "The coordination layer of Mark's agent ecosystem: channels where people and agents work together, and the factory that turns a decision in chat into a deployed change.",
+   "in_flight": [],
+   "goal": "A minimal platform on which Claude Code agents work on repositories autonomously, inside explicit, non-negotiable limits: work distribution, execution, isolation, escalation, audit.",
    "phases": [
     {
-     "id": "chat",
-     "name": "Phases 0-3: relay and chat agents",
-     "summary": "self-hosted relay, notifications, chat agents from one source, chat to habitat",
+     "id": "cage",
+     "name": "The cage",
+     "summary": "one dispatch, Kubernetes Jobs, git as the hand-over, a guard on every tool",
      "state": "past"
     },
     {
-     "id": "factory",
-     "name": "The factory runs itself",
-     "summary": "propose, build, merge and deploy from chat, within budgets, without Mark in the loop",
-     "state": "current"
+     "id": "chains",
+     "name": "Role chains",
+     "summary": "architect, builder, reviewer, security with real tests and budgets",
+     "state": "past"
     },
     {
-     "id": "ecosystem",
-     "name": "Ecosystem",
-     "summary": "every project on the factory, readable through one MCP",
-     "state": "next"
+     "id": "roles",
+     "name": "Roles from the handbook",
+     "summary": "every role and skill from one canonical source, for every project",
+     "state": "current"
     }
    ],
-   "phase": "The factory runs itself",
+   "phase": "Roles from the handbook",
    "progress": {
-    "done": 7,
-    "total": 10
+    "done": 2,
+    "total": 4
    },
    "gap": [
     {
-     "item": "Agents post images to the chat (agent-image-to-chat): built (#270), live send of PNG, JPEG and WebP proven 26 Nov (gate 3.1); open: the notification on Mark's phone (gate 4), the 30-day prune (waits on #272) and the read path",
-     "url": "https://github.com/MWest2020/ratatoskr/blob/main/openspec/changes/agent-image-to-chat/tasks.md",
-     "doing": true
-    },
-    {
-     "item": "A daily digest mail of decisions and impediments for Mark: the digest file is built every two hours (#212); the daily mail from the coding session is not yet shown by a mail record",
-     "url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/how-to/status-site.md",
+     "item": "An execution role for the designer (ontwerper)",
+     "url": "https://github.com/MWest2020/habitat/pull/56",
      "doing": false
     },
     {
-     "item": "Odin mails Mark (and only Mark) when he asks for it (odin-mails-mark): the hook and the listener check are built; live once the handbook grants the tools",
-     "url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/how-to/mail-from-chat.md",
+     "item": "The reviewer runs the project's tests itself",
+     "url": "https://github.com/MWest2020/habitat/blob/main/worker/settings/reviewer.json",
      "doing": false
     }
    ],
    "gap_more": 0,
-   "roadmap_url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/reference/roadmap.yml"
+   "roadmap_url": "https://github.com/MWest2020/habitat/blob/main/docs/reference/roadmap.yml"
   }
  ],
  "inactive": [
   {
-   "name": "habitat",
+   "name": "ratatoskr",
    "last": "2026-11-28"
   },
   {
