@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:12:00+01:00",
+ "generated": "2026-12-06T09:07:57+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -13,7 +13,7 @@
    "recent": {
     "kind": "merged",
     "date": "2026-12-06",
-    "title": "Mijn spelletjes off for players (hotfix, Mark: buggy)"
+    "title": "roadmap: 4-5 Dec games back on acceptance after the 6 Dec rollback; rollback item open"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -45,12 +45,17 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 26,
-    "total": 36
+    "done": 25,
+    "total": 37
    },
    "gap": [
     {
-     "item": "Google Play update to 1.17.0 (version code 20, Mark approved 3 Dec 2026: \"ja\" to making 1.17.0 with the code entry once 1.16.0 was approved): entering a Bazibo code a parent already has (#175, no word \"website\" in the app #184), Treintje and Limonade never lost without knowing (#177), 114 words for Letters, Egeltje and Slangetje (#179), Klok kijken: Wekker zetten (#178), where each purchase works (#180), the accessibility guard (#176); submitted to production and internal 3 Dec 2026 (the Play API shows both tracks on 1.17.0, 4 Dec 2026), in Google's review; done when the public Play page shows 1.17.0",
+     "item": "Rollback en snelle uitzetknop (Mark, 6 Dec 2026: \"rollback kunnen uitvoeren is essentieel\"): production was rolled back by hand on 6 Dec 2026 ~06:20 to 08fd60e after main's CI failed on hotfix #216; every release reversible at once without losing save data, and one game or feature off in production within minutes without the 2 h CI path; in progress: kill switch and rollback by prod/* tags (#218), save data that survives a rollback (#217), the smoke retry (#219)",
+     "url": "https://github.com/MWest2020/bazibo/pull/218",
+     "doing": true
+    },
+    {
+     "item": "Google Play update to 1.17.0 (version code 20, Mark approved 3 Dec 2026: \"ja\" to making 1.17.0 with the code entry once 1.16.0 was approved): entering a Bazibo code a parent already has (#175, no word \"website\" in the app #184), Treintje and Limonade never lost without knowing (#177), 114 words for Letters, Egeltje and Slangetje (#179), Klok kijken: Wekker zetten (#178), where each purchase works (#180), the accessibility guard (#176); submitted to production and internal 3 Dec 2026 (the Play API shows both tracks on 1.17.0, 4 Dec 2026), the Play API shows production 1.17.0 (20) completed on 6 Dec 2026, the public Play page still 1.16.0 (checked 6 Dec 2026); done when the public Play page shows 1.17.0",
      "url": "https://github.com/MWest2020/bazibo/blob/main/store/release-notes.md",
      "doing": false
     },
@@ -58,14 +63,9 @@
      "item": "Mark's own Instagram @markwesterweel on the same queue tooling (Mark, 3 Dec 2026: \"Mijn eigen instagram is nu ook toegevoegd. ... posten moeten we straks automatisch doen\"): one queue per account (social/markwesterweel/queue.json, its own images, state and image host ig-markwesterweel.bazibo-accept.pages.dev), the same safeties per account (approved only, the approval hash, one post a day, the twin-caption check), the timer posts for both; done when the first post (the Nines carousel, after Mark's akkoord) is live",
      "url": "https://github.com/MWest2020/bazibo/blob/main/docs/how-to/instagram.md#accounts",
      "doing": false
-    },
-    {
-     "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; Search Console verified and the sitemap submitted to sc-domain:bazibo.nl on 1 Dec 2026 (#100); done when Search Console reports the sitemap read",
-     "url": "https://github.com/MWest2020/bazibo/issues/100#issuecomment-7323313884",
-     "doing": false
     }
    ],
-   "gap_more": 7,
+   "gap_more": 9,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -73,13 +73,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 98,
-    "last": "2026-12-04"
+    "score": 100,
+    "last": "2026-12-06"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-04",
-    "title": "Site footer: © 2026 westerweel.work on every page, NL and EN"
+    "date": "2026-12-06",
+    "title": "roadmap: the gate-on build 0.1.0 (10) is in Play production"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -218,7 +218,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 72,
+    "score": 70,
     "last": "2026-12-03"
    },
    "recent": {
