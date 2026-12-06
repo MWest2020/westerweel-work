@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:07:58+01:00",
+ "generated": "2026-12-06T13:08:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 145,
+    "score": 149,
     "last": "2026-12-06"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-06",
-    "title": "Kill switch: one release flag off in production within minutes; rollback by prod/* tags"
+    "title": "Afval sorteren: more things for 3-5 (flag afval-meer); Kleurenkermis: 1 or 2 players"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -218,7 +218,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 62,
+    "score": 39,
     "last": "2026-12-03"
    },
    "recent": {
@@ -301,7 +301,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 35,
+    "score": 34,
     "last": "2026-12-05"
    },
    "recent": {
