@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T09:07:04+01:00",
+ "generated": "2026-12-07T11:07:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 155,
+    "score": 159,
     "last": "2026-12-07"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-07",
-    "title": "roadmap: phased return of the 4-5 Dec games, Mijn spelletjes out of the code first, Winkeltje dollars"
+    "title": "Mijn spelletjes out of the code completely, saved lists kept (Mark: \"0 restant\")"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -45,7 +45,7 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 25,
+    "done": 26,
     "total": 38
    },
    "gap": [
@@ -65,7 +65,7 @@
      "doing": false
     }
    ],
-   "gap_more": 10,
+   "gap_more": 9,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -73,13 +73,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 96,
-    "last": "2026-12-06"
+    "score": 99,
+    "last": "2026-12-07"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-06",
-    "title": "roadmap: the gate-on build 0.1.0 (10) is in Play production"
+    "date": "2026-12-07",
+    "title": "roadmap: Google Play on the site is done (#99)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -214,67 +214,17 @@
    "roadmap_url": "https://github.com/MWest2020/nines/blob/main/docs/reference/roadmap.yml"
   },
   {
-   "name": "homelab",
-   "public": true,
-   "url": "https://github.com/MWest2020/homelab",
-   "activity": {
-    "score": 34,
-    "last": "2026-12-07"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-12-05",
-    "title": "roadmap: bazibo.nl on Cloudflare done (name servers switched 4 Dec)"
-   },
-   "in_flight": [],
-   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
-   "phases": [
-    {
-     "id": "gitops",
-     "name": "Cluster and GitOps",
-     "summary": "three nodes, ArgoCD, certificates, tunnels",
-     "state": "past"
-    },
-    {
-     "id": "ha",
-     "name": "High availability",
-     "summary": "losing one node loses no data and no service",
-     "state": "current"
-    },
-    {
-     "id": "hardened",
-     "name": "Hardened",
-     "summary": "backups proven, secrets rotated, monitoring that pages",
-     "state": "next"
-    }
-   ],
-   "phase": "High availability",
-   "progress": {
-    "done": 4,
-    "total": 5
-   },
-   "gap": [
-    {
-     "item": "Free disk headroom on node-01 (76% full on 28 Nov 2026, 82% on 28 Oct; node-02 68%, node-03 65%)",
-     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
-     "doing": false
-    }
-   ],
-   "gap_more": 0,
-   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
-  },
-  {
    "name": "wordsworth",
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 34,
-    "last": "2026-12-03"
+    "score": 35,
+    "last": "2026-12-07"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-03",
-    "title": "eval: public Woo gold set + metingen 07/08/09 run in the cluster"
+    "date": "2026-12-07",
+    "title": "film: the API and the console, proven live and by tests"
    },
    "in_flight": [
     {
@@ -283,10 +233,6 @@
     },
     {
      "change": "key-service-cutover-drop",
-     "stage": "proposed"
-    },
-    {
-     "change": "key-service-cutover-switch",
      "stage": "proposed"
     },
     {
@@ -345,6 +291,56 @@
    ],
    "gap_more": 2,
    "roadmap_url": "https://github.com/MWest2020/wordsworth/blob/main/docs/reference/roadmap.yml"
+  },
+  {
+   "name": "homelab",
+   "public": true,
+   "url": "https://github.com/MWest2020/homelab",
+   "activity": {
+    "score": 34,
+    "last": "2026-12-07"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-12-05",
+    "title": "roadmap: bazibo.nl on Cloudflare done (name servers switched 4 Dec)"
+   },
+   "in_flight": [],
+   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
+   "phases": [
+    {
+     "id": "gitops",
+     "name": "Cluster and GitOps",
+     "summary": "three nodes, ArgoCD, certificates, tunnels",
+     "state": "past"
+    },
+    {
+     "id": "ha",
+     "name": "High availability",
+     "summary": "losing one node loses no data and no service",
+     "state": "current"
+    },
+    {
+     "id": "hardened",
+     "name": "Hardened",
+     "summary": "backups proven, secrets rotated, monitoring that pages",
+     "state": "next"
+    }
+   ],
+   "phase": "High availability",
+   "progress": {
+    "done": 4,
+    "total": 5
+   },
+   "gap": [
+    {
+     "item": "Free disk headroom on node-01 (76% full on 28 Nov 2026, 82% on 28 Oct; node-02 68%, node-03 65%)",
+     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
+     "doing": false
+    }
+   ],
+   "gap_more": 0,
+   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
   }
  ],
  "inactive": [
