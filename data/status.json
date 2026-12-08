@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:56:24+01:00",
+ "generated": "2026-12-08T23:57:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 199,
+    "score": 201,
     "last": "2026-12-08"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-08",
-    "title": "social: Instagram carousel for the 8 Dec release (dec-8-update), from 10 Dec"
+    "title": "Plannen / Roadmap: Van een foto as a planned later feature; parked, the next try starts at today's Meest"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -45,7 +45,7 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 32,
+    "done": 33,
     "total": 47
    },
    "gap": [
@@ -65,7 +65,7 @@
      "doing": false
     }
    ],
-   "gap_more": 12,
+   "gap_more": 11,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -73,7 +73,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 86,
+    "score": 85,
     "last": "2026-12-08"
    },
    "recent": {
