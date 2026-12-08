@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T03:11:24+01:00",
+ "generated": "2026-12-08T09:12:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -153,12 +153,12 @@
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
     "score": 35,
-    "last": "2026-12-07"
+    "last": "2026-12-08"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-07",
-    "title": "film: the API and the console, proven live and by tests"
+    "date": "2026-12-08",
+    "title": "roadmap: meting-09 decisions (#608) and the maintenance change archived (#607)"
    },
    "in_flight": [
     {
@@ -232,12 +232,12 @@
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
     "score": 28,
-    "last": "2026-12-07"
+    "last": "2026-12-08"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-05",
-    "title": "roadmap: bazibo.nl on Cloudflare done (name servers switched 4 Dec)"
+    "date": "2026-12-08",
+    "title": "roadmap: worker disk usage on 8 Dec (node-03 now the fullest)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -268,7 +268,7 @@
    },
    "gap": [
     {
-     "item": "Free disk headroom on node-01 (76% full on 28 Nov 2026, 82% on 28 Oct; node-02 68%, node-03 65%)",
+     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 8 Dec 2026: node-01 77%, node-02 77%, node-03 81%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
      "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
      "doing": false
     }
