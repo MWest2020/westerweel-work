@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:52:24+01:00",
+ "generated": "2026-12-08T15:53:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 204,
+    "score": 202,
     "last": "2026-12-08"
    },
    "recent": {
@@ -73,8 +73,8 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 85,
-    "last": "2026-12-07"
+    "score": 86,
+    "last": "2026-12-08"
    },
    "recent": {
     "kind": "merged",
@@ -218,7 +218,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 18,
+    "score": 14,
     "last": "2026-12-08"
    },
    "recent": {
