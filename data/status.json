@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:53:24+01:00",
+ "generated": "2026-12-08T17:54:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -13,7 +13,7 @@
    "recent": {
     "kind": "merged",
     "date": "2026-12-08",
-    "title": "verify-production: name a script Cloudflare injects (Web Analytics beacon) as such"
+    "title": "Kaartpuzzel NL and Kleurenkermis live for players (kaart-nl, kermis-eigen, kermis-meer: true)"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
