@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:54:24+01:00",
+ "generated": "2026-12-08T19:55:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 202,
+    "score": 201,
     "last": "2026-12-08"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-08",
-    "title": "Kaartpuzzel NL and Kleurenkermis live for players (kaart-nl, kermis-eigen, kermis-meer: true)"
+    "title": "Deutsch, step 1: the smoke part deutsch (layouts at 320 px and up, axe with lang de) and the roadmap"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -46,7 +46,7 @@
    "phase": "Brand app in the stores",
    "progress": {
     "done": 32,
-    "total": 43
+    "total": 47
    },
    "gap": [
     {
@@ -65,7 +65,7 @@
      "doing": false
     }
    ],
-   "gap_more": 8,
+   "gap_more": 12,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
