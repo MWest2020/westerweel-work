@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:55:24+01:00",
+ "generated": "2026-12-08T21:56:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 201,
+    "score": 199,
     "last": "2026-12-08"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-08",
-    "title": "Deutsch, step 1: the smoke part deutsch (layouts at 320 px and up, axe with lang de) and the roadmap"
+    "title": "social: Instagram carousel for the 8 Dec release (dec-8-update), from 10 Dec"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -214,56 +214,6 @@
    "roadmap_url": "https://github.com/MWest2020/nines/blob/main/docs/reference/roadmap.yml"
   },
   {
-   "name": "homelab",
-   "public": true,
-   "url": "https://github.com/MWest2020/homelab",
-   "activity": {
-    "score": 14,
-    "last": "2026-12-08"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-12-08",
-    "title": "roadmap: worker disk usage on 8 Dec (node-03 now the fullest)"
-   },
-   "in_flight": [],
-   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
-   "phases": [
-    {
-     "id": "gitops",
-     "name": "Cluster and GitOps",
-     "summary": "three nodes, ArgoCD, certificates, tunnels",
-     "state": "past"
-    },
-    {
-     "id": "ha",
-     "name": "High availability",
-     "summary": "losing one node loses no data and no service",
-     "state": "current"
-    },
-    {
-     "id": "hardened",
-     "name": "Hardened",
-     "summary": "backups proven, secrets rotated, monitoring that pages",
-     "state": "next"
-    }
-   ],
-   "phase": "High availability",
-   "progress": {
-    "done": 4,
-    "total": 5
-   },
-   "gap": [
-    {
-     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 8 Dec 2026: node-01 77%, node-02 77%, node-03 81%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
-     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
-     "doing": false
-    }
-   ],
-   "gap_more": 0,
-   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
-  },
-  {
    "name": "wordsworth",
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
@@ -341,6 +291,56 @@
    ],
    "gap_more": 2,
    "roadmap_url": "https://github.com/MWest2020/wordsworth/blob/main/docs/reference/roadmap.yml"
+  },
+  {
+   "name": "homelab",
+   "public": true,
+   "url": "https://github.com/MWest2020/homelab",
+   "activity": {
+    "score": 13,
+    "last": "2026-12-08"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-12-08",
+    "title": "roadmap: worker disk usage on 8 Dec (node-03 now the fullest)"
+   },
+   "in_flight": [],
+   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
+   "phases": [
+    {
+     "id": "gitops",
+     "name": "Cluster and GitOps",
+     "summary": "three nodes, ArgoCD, certificates, tunnels",
+     "state": "past"
+    },
+    {
+     "id": "ha",
+     "name": "High availability",
+     "summary": "losing one node loses no data and no service",
+     "state": "current"
+    },
+    {
+     "id": "hardened",
+     "name": "Hardened",
+     "summary": "backups proven, secrets rotated, monitoring that pages",
+     "state": "next"
+    }
+   ],
+   "phase": "High availability",
+   "progress": {
+    "done": 4,
+    "total": 5
+   },
+   "gap": [
+    {
+     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 8 Dec 2026: node-01 77%, node-02 77%, node-03 81%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
+     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
+     "doing": false
+    }
+   ],
+   "gap_more": 0,
+   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
   },
   {
    "name": "ratatoskr",
