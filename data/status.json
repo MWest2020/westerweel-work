@@ -1,7 +1,73 @@
 {
- "generated": "2026-12-08T11:12:24+01:00",
+ "generated": "2026-12-08T13:52:24+01:00",
  "window_days": 7,
  "projects": [
+  {
+   "name": "bazibo",
+   "public": true,
+   "url": "https://github.com/MWest2020/bazibo",
+   "activity": {
+    "score": 204,
+    "last": "2026-12-08"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-12-08",
+    "title": "verify-production: name a script Cloudflare injects (Web Analytics beacon) as such"
+   },
+   "in_flight": [],
+   "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
+   "phases": [
+    {
+     "id": "game",
+     "name": "Bubbels, the first game",
+     "summary": "the bubble shooter: 30 levels, pop sounds, offline, playable on the web",
+     "state": "past"
+    },
+    {
+     "id": "launch",
+     "name": "Brand app in the stores",
+     "summary": "one app with a tile per game, Dutch and English, the €1 unlock behind a parental gate, on Google Play and then the App Store",
+     "state": "current"
+    },
+    {
+     "id": "learning",
+     "name": "Learning games",
+     "summary": "games that teach, for children who cannot read yet and for those who can",
+     "state": "next"
+    },
+    {
+     "id": "v2",
+     "name": "Bazibo 2.0: calm design",
+     "summary": "a calmer, trustworthy look in phases (docs/design/v2-proposal.md, approved by Mark 21 Nov 2026); the games keep their rules",
+     "state": "next"
+    }
+   ],
+   "phase": "Brand app in the stores",
+   "progress": {
+    "done": 32,
+    "total": 43
+   },
+   "gap": [
+    {
+     "item": "Google Play update to 1.17.0 (version code 20, Mark approved 3 Dec 2026: \"ja\" to making 1.17.0 with the code entry once 1.16.0 was approved): entering a Bazibo code a parent already has (#175, no word \"website\" in the app #184), Treintje and Limonade never lost without knowing (#177), 114 words for Letters, Egeltje and Slangetje (#179), Klok kijken: Wekker zetten (#178), where each purchase works (#180), the accessibility guard (#176); submitted to production and internal 3 Dec 2026 (the Play API shows both tracks on 1.17.0, 4 Dec 2026), the Play API shows production 1.17.0 (20) completed on 6 Dec 2026, the public Play page still 1.16.0, updated 2 Dec 2026 (checked 8 Dec 2026); done when the public Play page shows 1.17.0",
+     "url": "https://github.com/MWest2020/bazibo/blob/main/store/release-notes.md",
+     "doing": false
+    },
+    {
+     "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; Search Console verified and the sitemap submitted to sc-domain:bazibo.nl on 1 Dec 2026 (#100); done when Search Console reports the sitemap read",
+     "url": "https://github.com/MWest2020/bazibo/issues/100#issuecomment-7323313884",
+     "doing": false
+    },
+    {
+     "item": "A code from the website also opens the Android app (Mark, 3 Dec 2026, for a parent whose child plays on a restricted profile without Google Play): \"Al een code? Vul hem hier in\" behind the parental gate in Settings and under the offer, checked offline (signature and revocation list, no device count in the app, issue #174), no price or payment link in the app; when Google Play cannot be reached the offer shows the code instead of a buy button; iOS stays without (issue #163); done when that Android version is live in Play production",
+     "url": "https://github.com/MWest2020/bazibo/pull/175",
+     "doing": false
+    }
+   ],
+   "gap_more": 8,
+   "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
+  },
   {
    "name": "nines",
    "public": true,
@@ -152,7 +218,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 27,
+    "score": 18,
     "last": "2026-12-08"
    },
    "recent": {
@@ -202,7 +268,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 24,
+    "score": 14,
     "last": "2026-12-08"
    },
    "recent": {
