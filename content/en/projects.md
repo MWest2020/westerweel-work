@@ -28,10 +28,10 @@ fail-closed on any doubt.
 
 ## Bazibo — games without ads
 
-Games for kids from about 3 to 10, without ads and without tracking. A
-bubble shooter, Dogudoku, Picturedoku, four in a row, a snake that learns
-to count and spell, colouring pages and mandalas, and telling time. Dutch
-and English.
+44 games for kids from about 3 to 10, without ads and without tracking.
+New in December: Planets, Feelings, the Dutch provinces as a map puzzle and
+Colour Fair for two. Also telling time, letters, puzzles, board games,
+colouring pages, dress-up and music. English, Dutch and German.
 
 No account, no server, no cookies. Progress stays on the device itself.
 Every game has a free part; for one euro, once, you get everything. The

@@ -2,6 +2,12 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-09 (Bazibo: perspagina bijgewerkt)
+
+- Perspagina (NL + EN) op Marks mail van 8 december ("Pers-pagina aub up to date houden met info en screenshots. ik zie oude plaatjes en de bubbleshooter is al lang niet meer een trekpleister"): 44 spelletjes, een blok "Nieuw in december" (Planeten, Gevoelens, Kaartpuzzel met de provincies, Kleurenkermis met z'n tweeën, Duits), talen NL/EN/DE, offline, ongeveer 5 MB, Android 1.17 op Google Play (de nieuwste spelletjes eerst op bazibo.nl), en eerlijk over iOS: nog niet in de Nederlandse App Store, Apple controleert eerst de aanbieder (DSA).
+- Nieuwe screenshots van bazibo.nl (december 2026, 1170 × 2532) in static/press/bazibo/nl/, en/ en de/; Planeten, Gevoelens en Kleurenkermis vooraan. De oude vier (Bubbels schieten, Tijgers en geitjes, kleurplaten, startscherm, november) zijn weg.
+- Projectenpagina (NL + EN): de Bazibo-alinea noemt de nieuwe spelletjes en Duits in plaats van Bubbels schieten voorop.
+
 ## 2026-12-03 (Bazibo: perspagina)
 
 - Perspagina voor Bazibo (NL + EN) op /bazibo-pers/ en /en/bazibo-press/: verhaal, feiten, vier screenshots (static/press/bazibo/, gemaakt van bazibo.nl), eerdere media en contact. Voor journalisten in binnen- en buitenland; bazibo.nl zelf krijgt geen perspagina (Mark).

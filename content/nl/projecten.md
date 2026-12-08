@@ -28,10 +28,11 @@ Transit; fail-closed bij elke twijfel.
 
 ## Bazibo — spelletjes zonder reclame
 
-Spelletjes voor kinderen van een jaar of 3 tot 10, zonder reclame en
-zonder tracking. Bubbels schieten, Dogudoku, Picturedoku, vier op een rij,
-een slangetje dat leert tellen en spellen, kleurplaten en mandala's, en
-klok kijken. Nederlands en Engels.
+44 spelletjes voor kinderen van een jaar of 3 tot 10, zonder reclame en
+zonder tracking. Nieuw in december: Planeten, Gevoelens, de provincies als
+kaartpuzzel en Kleurenkermis met z'n tweeën. Verder klok kijken, letters,
+puzzels, bordspellen, kleurplaten, aankleden en muziek. Nederlands, Engels
+en Duits.
 
 Geen account, geen server, geen cookies. De voortgang staat op het toestel
 zelf. Elk spel heeft een gratis stuk; voor één euro, eenmalig, krijg je

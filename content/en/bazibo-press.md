@@ -5,16 +5,35 @@ summary: "Press kit for Bazibo, ad-free games for kids aged 3 to 10: the story, 
 ShowReadingTime: false
 ---
 
-**Bazibo** is a collection of nearly 40 games for children aged 3 to 10,
-with no ads, no tracking and no account. It was made by Mark Westerweel, a
-Dutch site reliability engineer and father, after his son ran into
-frightening ads in a free bubble-shooter game.
+**Bazibo** is a collection of 44 games for children aged 3 to 10, with no
+ads, no tracking and no account, in English, Dutch and German. It was made by
+Mark Westerweel, a Dutch site reliability engineer and father, after his son
+ran into frightening ads in a free bubble-shooter game.
 
 - **Play / download:** [bazibo.nl](https://bazibo.nl) ·
   [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo) ·
-  App Store coming soon
+  App Store: waiting on Apple (see Platforms)
 - **Contact:** Mark Westerweel · [mark@westerweel.work](mailto:mark@westerweel.work) ·
   +31 6 46 38 24 93 (Netherlands, CET)
+
+## New in December
+
+- **Planets:** a solar system you turn with a finger. The youngest drag the
+  planets into place, from 6 the moons join in, from 8 you find out how high
+  Blokje jumps on Mars.
+- **Feelings:** three little characters show how they feel and the child
+  picks the face that fits. The question "How do you feel today?" is never
+  stored.
+- **Map Puzzle with the Dutch provinces:** the twelve provinces of the
+  Netherlands as a puzzle, with a fact for each; the youngest play with
+  pictures.
+- **Colour Fair for two:** two children on one tablet, each at their own
+  side; in the race each child gets a question of their own.
+- **German:** since 8 December Bazibo also plays in German (Settings ›
+  Language › Deutsch; a German device gets it by itself). The word games
+  follow later.
+
+Also new since early December: Word Search, a picture crossword and Dress Up.
 
 ## The story
 
@@ -24,11 +43,11 @@ into the cold, zombies. In a game picked precisely because it looked
 harmless. The game was free, so the child was the product.
 
 So he built an alternative himself. Bazibo started as one game and grew
-into a set of calm, educational games: telling time, letters, sorting the
-rubbish, a little shop, puzzles, classic board games such as *Tigers and
-Goats* from Nepal, colouring pages and music. His son is the main tester,
-can now tell the time on the hour and half hour, and thinks his father's
-job is making games for him.
+into a set of calm, educational games: telling time, letters, planets,
+feelings, the provinces, sorting the rubbish, a little shop, puzzles, classic
+board games such as *Tigers and Goats* from Nepal, colouring pages, dress-up
+and music. His son is the main tester, can now tell the time on the hour and
+half hour, and thinks his father's job is making games for him.
 
 Mark builds Bazibo largely with AI agents that run on his own hardware at
 home. The longer version, in his own words:
@@ -38,13 +57,14 @@ home. The longer version, in his own words:
 
 | | |
 |---|---|
-| What | Nearly 40 games: learning, puzzles, board games, creative, action |
+| What | 44 games: learning, puzzles, board games, creative, action |
 | Ages | 3 to 10 |
-| Languages | English and Dutch |
+| Languages | English, Dutch and German (German since 8 December 2026; the word games still in English and Dutch) |
 | Price | Every game has a free part; everything for **€1, once**. No subscription, no in-app ads |
 | Privacy | No ads, no analytics, no trackers, no account, no cookies. Progress stays on the device |
-| Size | Just over 4 MB, no ad or analytics SDKs |
-| Platforms | Browser ([bazibo.nl](https://bazibo.nl)), Android (Google Play); iOS in testing |
+| Offline | Works without internet: the Android app always, bazibo.nl after the first visit |
+| Size | About 5 MB, no ad or analytics SDKs |
+| Platforms | Browser ([bazibo.nl](https://bazibo.nl)), also on iPhone and iPad. Android: [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo), version 1.17; the newest games come to bazibo.nl first and reach Android with the next update. iPhone and iPad: not in the Dutch App Store yet; Apple first checks the seller's details, which the EU requires (Digital Services Act) |
 | Source | Open source, MIT licence: [github.com/MWest2020/bazibo](https://github.com/MWest2020/bazibo) |
 | Name | *Bāzi* is Farsi for "game"; the little gazebo in the logo rhymes with it |
 | Made in | West-Friesland, the Netherlands |
@@ -59,13 +79,16 @@ the AI agents that build it are set up and kept on a leash.
 
 ## Screenshots
 
-Free to use with coverage of Bazibo. Click for the full-size image.
+Free to use with coverage of Bazibo. Taken on bazibo.nl in December 2026.
+Click for the full-size image (1170 × 2532).
 
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:1rem 0">
-  <a href="/press/bazibo/home.png"><img src="/press/bazibo/home.png" alt="Bazibo home screen with the learning games" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/bubble-shooter.png"><img src="/press/bazibo/bubble-shooter.png" alt="Bubble Shooter, level 1, no ads" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/tigers-and-goats.png"><img src="/press/bazibo/tigers-and-goats.png" alt="Tigers and Goats, a board game from Nepal" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/colouring.png"><img src="/press/bazibo/colouring.png" alt="Colouring pages and mandalas" loading="lazy" style="width:100%;border-radius:8px"></a>
+  <a href="/press/bazibo/en/planets.png"><img src="/press/bazibo/en/planets.png" alt="Planets: the sun with three orbits and empty places for Earth, Mars and Saturn" loading="lazy" style="width:100%;border-radius:8px"></a>
+  <a href="/press/bazibo/en/feelings.png"><img src="/press/bazibo/en/feelings.png" alt="Feelings: how does Blokje feel? Three faces to choose from" loading="lazy" style="width:100%;border-radius:8px"></a>
+  <a href="/press/bazibo/en/colour-fair-two.png"><img src="/press/bazibo/en/colour-fair-two.png" alt="Colour Fair with two players on one tablet, each at their own side" loading="lazy" style="width:100%;border-radius:8px"></a>
+  <a href="/press/bazibo/en/dress-up.png"><img src="/press/bazibo/en/dress-up.png" alt="Dress Up: Bol in a dress with a crown and butterfly wings" loading="lazy" style="width:100%;border-radius:8px"></a>
+  <a href="/press/bazibo/de/start.png"><img src="/press/bazibo/de/start.png" alt="The Bazibo home screen in German" loading="lazy" style="width:100%;border-radius:8px"></a>
+  <a href="/press/bazibo/en/home.png"><img src="/press/bazibo/en/home.png" alt="The Bazibo home screen with the learning games" loading="lazy" style="width:100%;border-radius:8px"></a>
 </div>
 
 A photo of Mark and further images are available on request.
