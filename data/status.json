@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:17:24+01:00",
+ "generated": "2026-12-09T12:17:51+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 209,
+    "score": 211,
     "last": "2026-12-09"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-09",
-    "title": "social: record nines-intro as posted (@markwesterweel, 8 Dec)"
+    "title": "Settings › Voor ouders: Volg Bazibo op Instagram behind the parental gate (flag ouders-instagram: 'test')"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -46,7 +46,7 @@
    "phase": "Brand app in the stores",
    "progress": {
     "done": 39,
-    "total": 47
+    "total": 48
    },
    "gap": [
     {
@@ -55,17 +55,17 @@
      "doing": false
     },
     {
-     "item": "Every level game proves every level can be finished (tests/<id>.solvable.test.js, checked in CI; 23 games to do on 1 Dec 2026, 12 left on 4 Dec 2026 after #177, #178, #179, #181 and #182: tests/completability.json, pending)",
-     "url": "https://github.com/MWest2020/bazibo/issues/146",
+     "item": "Volg Bazibo op Instagram for parents (Mark, 9 Dec 2026: \"misschien in de settings pagina doorverwijzen naar onze instagram? eventueel achter ouder lock?\"): Settings › Voor ouders, a button that opens https://www.instagram.com/bazibo_app/ only through the parental gate (system browser or the Instagram app; nothing loaded from Instagram, no tracking parameters, CSP unchanged), NL/EN/DE; behind 'ouders-instagram': 'test' (acceptance site and previews only); open until Mark says live, and not before the account's bio no longer links a GoFundMe (9 Dec 2026 its website field is a gofund.me link; issue #289)",
+     "url": "https://github.com/MWest2020/bazibo/pull/288",
      "doing": false
     },
     {
-     "item": "The full version on iOS as on Play (Mark, 2 Dec 2026): a free app with the Non-Consumable unlock_all through Apple In-App Purchase at the price point nearest to €1; the in-app purchase unlock_all (App Store Connect id 6842342153) made on 3 Dec 2026 at €0,99 (price point NLD, the other countries equalised by Apple), NL and EN texts, review screenshot, Ready to Submit; IOS_STORE_PURCHASE on in the app (#172, the free-only mode then off); approved by Apple and live with 1.16.0 on 3 Dec 2026 (App Store Connect: unlock_all APPROVED, 4 Dec 2026); done when Mark has bought, restarted and restored (TestFlight or the App Store)",
-     "url": "https://github.com/MWest2020/bazibo/blob/main/docs/how-to/ios.md#the-full-version-on-ios",
+     "item": "Every level game proves every level can be finished (tests/<id>.solvable.test.js, checked in CI; 23 games to do on 1 Dec 2026, 12 left on 4 Dec 2026 after #177, #178, #179, #181 and #182: tests/completability.json, pending)",
+     "url": "https://github.com/MWest2020/bazibo/issues/146",
      "doing": false
     }
    ],
-   "gap_more": 5,
+   "gap_more": 6,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
