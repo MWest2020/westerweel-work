@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T22:22:24+01:00",
+ "generated": "2026-12-10T00:23:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -13,7 +13,7 @@
    "recent": {
     "kind": "merged",
     "date": "2026-12-09",
-    "title": "smoke: kermis-eigen race planned from its two rounds (no flake on a fresh seed)"
+    "title": "The partner APK: full version built in, no Google Play, private draft releases only Mark publishes"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -46,7 +46,7 @@
    "phase": "Brand app in the stores",
    "progress": {
     "done": 39,
-    "total": 49
+    "total": 50
    },
    "gap": [
     {
@@ -65,7 +65,7 @@
      "doing": false
     }
    ],
-   "gap_more": 7,
+   "gap_more": 8,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -73,13 +73,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 58,
+    "score": 55,
     "last": "2026-12-09"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-09",
-    "title": "Preview online: a password on the trail's barrier (preview builds only), Cloudflare Pages, noindex"
+    "title": "roadmap: the status tower and its preview are done"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -190,6 +190,12 @@
      "id": "observatory",
      "name": "The Grafana Observatory (behind a flag, for Grafana Labs' review)",
      "summary": "Mark, 8 Dec 2026: a Grafana-themed building with four observability quests (dashboards, PromQL, LogQL, alerting and an incident call) on simulated Grafana, Prometheus and Loki, under Grafana Labs' trademark policy; off by default, a preview for Grafana's review, then a meetup talk. Plan: docs/plans/grafana-observatory.md, approved by Mark on 8 Dec 2026",
+     "state": "next"
+    },
+    {
+     "id": "statustower",
+     "name": "The Better Stack Status Tower (behind a flag, for Better Stack's review)",
+     "summary": "Mark, 9 Dec 2026: a Better Stack building next to the Grafana Observatory, for a demo with Better Stack on 11 Dec. On Tower Ridge, east of Observatory Hill in free Junior Village: uptime monitors, a log search, on-call incidents and a status page, all simulated. Text only (no logo, no claims) until Better Stack approves every use of its name: REVIEW-betterstack.md",
      "state": "next"
     },
     {
