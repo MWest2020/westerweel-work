@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:58:24+01:00",
+ "generated": "2026-12-09T07:59:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -73,13 +73,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 94,
+    "score": 95,
     "last": "2026-12-09"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-09",
-    "title": "Observatory 4/5: the four quests and the incident call (behind the flag)"
+    "title": "Observatory 5/5: REVIEW.md with screenshots and the trademark checklist, the documentary card, the preview"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -224,7 +224,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 14,
+    "score": 12,
     "last": "2026-12-08"
    },
    "recent": {
@@ -303,7 +303,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 13,
+    "score": 11,
     "last": "2026-12-08"
    },
    "recent": {
