@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T20:21:24+01:00",
+ "generated": "2026-12-09T22:22:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 211,
+    "score": 213,
     "last": "2026-12-09"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-09",
-    "title": "social: record dec-9-attago as posted (@markwesterweel, 9 Dec)"
+    "title": "smoke: kermis-eigen race planned from its two rounds (no flake on a fresh seed)"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -46,9 +46,14 @@
    "phase": "Brand app in the stores",
    "progress": {
     "done": 39,
-    "total": 48
+    "total": 49
    },
    "gap": [
+    {
+     "item": "Both stores to 1.18.0 (Mark, 9 Dec 2026: \"beide appstores een laatste versie naar pushen?\"), built from production 8e7b847, what bazibo.nl players have: Planeten, Gevoelens, Verf mengen, Aankleden, Mijn tuintje, Woordzoeker, Zweedse puzzel, Kaartpuzzel NL, Kleurenkermis for two, more words, Deutsch, faster start; Google Play version code 21 submitted to internal and production 9 Dec 2026 (Play API: both tracks 1.18.0 completed); iOS 1.18.0 to App Review; done when the public Play page and the App Store show 1.18.0",
+     "url": "https://github.com/MWest2020/bazibo/blob/main/store/release-notes.md",
+     "doing": false
+    },
     {
      "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; Search Console verified and the sitemap submitted to sc-domain:bazibo.nl on 1 Dec 2026 (#100); done when Search Console reports the sitemap read",
      "url": "https://github.com/MWest2020/bazibo/issues/100#issuecomment-7323313884",
@@ -58,14 +63,9 @@
      "item": "Volg Bazibo op Instagram for parents (Mark, 9 Dec 2026: \"misschien in de settings pagina doorverwijzen naar onze instagram? eventueel achter ouder lock?\"): Settings › Voor ouders, a button that opens https://www.instagram.com/bazibo_app/ only through the parental gate (system browser or the Instagram app; nothing loaded from Instagram, no tracking parameters, CSP unchanged), NL/EN/DE; behind 'ouders-instagram': 'test' (acceptance site and previews only); open until Mark says live, and not before the account's bio no longer links a GoFundMe (9 Dec 2026 its website field is a gofund.me link; issue #289)",
      "url": "https://github.com/MWest2020/bazibo/pull/288",
      "doing": false
-    },
-    {
-     "item": "Every level game proves every level can be finished (tests/<id>.solvable.test.js, checked in CI; 23 games to do on 1 Dec 2026, 12 left on 4 Dec 2026 after #177, #178, #179, #181 and #182: tests/completability.json, pending)",
-     "url": "https://github.com/MWest2020/bazibo/issues/146",
-     "doing": false
     }
    ],
-   "gap_more": 6,
+   "gap_more": 7,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -73,13 +73,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 62,
+    "score": 58,
     "last": "2026-12-09"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-09",
-    "title": "Observatory 5/5: REVIEW.md with screenshots and the trademark checklist, the documentary card, the preview"
+    "title": "Preview online: a password on the trail's barrier (preview builds only), Cloudflare Pages, noindex"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
