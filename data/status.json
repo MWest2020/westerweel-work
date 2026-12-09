@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T23:57:24+01:00",
+ "generated": "2026-12-09T03:57:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 201,
-    "last": "2026-12-08"
+    "score": 204,
+    "last": "2026-12-09"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-08",
-    "title": "Plannen / Roadmap: Van een foto as a planned later feature; parked, the next try starts at today's Meest"
+    "date": "2026-12-09",
+    "title": "Letters for 4-5: Beginletter first, Kleine letter zoeken instead of tapping the same letter, every tier 4-5 (flag letters-45: 'test')"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -73,13 +73,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 85,
-    "last": "2026-12-08"
+    "score": 90,
+    "last": "2026-12-09"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-07",
-    "title": "Site: the Play box says only \"Android app\" (Mark: no clutter)"
+    "date": "2026-12-09",
+    "title": "Observatory 2/5: the building, maps, art, ® glyph, keeper and info screen (behind the flag)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -184,6 +184,12 @@
      "id": "learning-games",
      "name": "Learning games: what the analysis proposed",
      "summary": "Mark, 2 Dec 2026, after docs/explanation/learning-games-analysis.md: \"werk uit wat kan. nooit iets direct overnemen, het concept mag, nooit concrete stukken zonder attributie. laat maar weten per feature wat ik kan testen\". Concepts only, every level, text and name our own; a hidden test route to each feature; the analysis's defaults (Kraakwijk first, a scripted prompt tower, Python only with Indentwijk)",
+     "state": "next"
+    },
+    {
+     "id": "observatory",
+     "name": "The Grafana Observatory (behind a flag, for Grafana Labs' review)",
+     "summary": "Mark, 8 Dec 2026: a Grafana-themed building with four observability quests (dashboards, PromQL, LogQL, alerting and an incident call) on simulated Grafana, Prometheus and Loki, under Grafana Labs' trademark policy; off by default, a preview for Grafana's review, then a meetup talk. Plan: docs/plans/grafana-observatory.md, approved by Mark on 8 Dec 2026",
      "state": "next"
     },
     {
