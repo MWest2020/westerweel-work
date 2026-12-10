@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:06:25+01:00",
+ "generated": "2026-12-10T21:07:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,15 +7,19 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 226,
+    "score": 230,
     "last": "2026-12-10"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-10",
-    "title": "AGENTS.md lean: hard rules only (32k → 5k words), detail moved into docs/"
+    "title": "Instagram: Kaartpuzzel's reel first (11 Dec), Aankleden's next week (14 Dec); fixes main's red record-posted test"
    },
    "in_flight": [
+    {
+     "change": "Instellingen als tegels (variant A of B)",
+     "stage": "proposed"
+    },
     {
      "change": "Tafels: een rustig leerspel voor vermenigvuldigen en delen (6-12)",
      "stage": "proposed"
@@ -59,7 +63,7 @@
    "phase": "Brand app in the stores",
    "progress": {
     "done": 43,
-    "total": 57
+    "total": 59
    },
    "gap": [
     {
@@ -68,17 +72,17 @@
      "doing": false
     },
     {
-     "item": "The Android app counts a code like the website (Mark's mail of 10 Dec 2026 on #174: \"Mag, we tracken geen user-gebruik. codes voor unlock is een ander verhaal\"): one POST to /bazibo/activate with the code and a random install id, nothing else; offline it opens anyway and is counted once more later; the same 10 devices per code; the issuer accepts the apps' origins; the privacy pages and the Data safety answers (store/forms.md) say it; behind the release flag app-code-tellen ('test'), so it ships with the first store version built after Mark's word",
-     "url": "https://github.com/MWest2020/bazibo/issues/174",
+     "item": "bazibo.nl found by AI assistants and teachers (Mark's mail of 10 Dec 2026: \"Wat kunnen we toevoegen, zonder de app aan te passen ... ik wil proberen hoger te ranken\"): a static page per game in Dutch and English with a real screenshot and schema.org VideoGame, All games, For teachers with the games per groep and a one-page privacy summary for schools, llms.txt and llms-full.txt, 105 addresses in the sitemap, website only (not in the apps or the offline cache); done when the pages are live on bazibo.nl and Search Console and Bing Webmaster Tools report the sitemap read",
+     "url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/ai-search.md",
      "doing": false
     },
     {
-     "item": "A code from the website also opens the iPhone and iPad app (Mark's mail of 10 Dec 2026 on #163: \"Ja, dit willen we\"; App Store guideline 3.1.3(b)): Settings › Al een code? behind the parental gate, next to Apple's own €0,99 purchase, never a word, link or button about buying outside the app; counted like Android with app-code-tellen; behind the release flag app-code-ios ('test'); ships with the next iOS version (planned 1.19), submitted only on Mark's word, with the review note and App Privacy answers in store/forms.md",
-     "url": "https://github.com/MWest2020/bazibo/issues/163",
+     "item": "The Android app counts a code like the website (Mark's mail of 10 Dec 2026 on #174: \"Mag, we tracken geen user-gebruik. codes voor unlock is een ander verhaal\"): one POST to /bazibo/activate with the code and a random install id, nothing else; offline it opens anyway and is counted once more later; the same 10 devices per code; the issuer accepts the apps' origins; the privacy pages and the Data safety answers (store/forms.md) say it; behind the release flag app-code-tellen ('test'), so it ships with the first store version built after Mark's word",
+     "url": "https://github.com/MWest2020/bazibo/issues/174",
      "doing": false
     }
    ],
-   "gap_more": 11,
+   "gap_more": 13,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -92,7 +96,7 @@
    "recent": {
     "kind": "merged",
     "date": "2026-12-10",
-    "title": "Mentor hints 2/2: the game side behind the release flag mentorHints (off), opt-in, neutral naming, the preview"
+    "title": "Preview barrier: the password can be typed in every preview, on desktop and touch"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -248,7 +252,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 13,
+    "score": 11,
     "last": "2026-12-10"
    },
    "recent": {
