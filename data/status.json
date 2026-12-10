@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T11:05:24+01:00",
+ "generated": "2026-12-10T13:06:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 215,
+    "score": 218,
     "last": "2026-12-10"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-10",
-    "title": "Gevoelens: lines about someone, never \"you\"; more than one face fits a story (flag gevoelens-meer)"
+    "title": "partner emulator: no more flaky reds (Capacitor's safe-area line, Maven 429)"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -46,9 +46,14 @@
    "phase": "Brand app in the stores",
    "progress": {
     "done": 41,
-    "total": 51
+    "total": 52
    },
    "gap": [
+    {
+     "item": "Store screenshots of 1.18.0 (Mark asked 10 Dec 2026: \"The screens in the playstore are old\"): home, Planeten, Gevoelens, Kaartpuzzel, Kleurenkermis, Tekenen, Woordzoeker, Aankleden, shot from production 8e7b847 in the full version, NL and EN; on Play the phone set replaced and the 7\" and 10\" tablet sets added (8 each), images only, Play edit 04710831874682764358 committed 10 Dec 2026; iOS keeps the old set until the next iOS version (proposal to Mark); done when the public Play page shows Planeten among the shots",
+     "url": "https://github.com/MWest2020/bazibo/pull/303",
+     "doing": false
+    },
     {
      "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; Search Console verified and the sitemap submitted to sc-domain:bazibo.nl on 1 Dec 2026 (#100); done when Search Console reports the sitemap read",
      "url": "https://github.com/MWest2020/bazibo/issues/100#issuecomment-7323313884",
@@ -58,14 +63,9 @@
      "item": "Volg Bazibo op Instagram for parents (Mark, 9 Dec 2026: \"misschien in de settings pagina doorverwijzen naar onze instagram? eventueel achter ouder lock?\"): Settings › Voor ouders, a button that opens https://www.instagram.com/bazibo_app/ only through the parental gate (system browser or the Instagram app; nothing loaded from Instagram, no tracking parameters, CSP unchanged), NL/EN/DE; behind 'ouders-instagram': 'test' (acceptance site and previews only); open until Mark says live, and not before the account's bio no longer links a GoFundMe (9 Dec 2026 its website field is a gofund.me link; issue #289)",
      "url": "https://github.com/MWest2020/bazibo/pull/288",
      "doing": false
-    },
-    {
-     "item": "Every level game proves every level can be finished (tests/<id>.solvable.test.js, checked in CI; 23 games to do on 1 Dec 2026, 12 left on 4 Dec 2026 after #177, #178, #179, #181 and #182: tests/completability.json, pending)",
-     "url": "https://github.com/MWest2020/bazibo/issues/146",
-     "doing": false
     }
    ],
-   "gap_more": 7,
+   "gap_more": 8,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -73,13 +73,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 51,
+    "score": 55,
     "last": "2026-12-10"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-10",
-    "title": "roadmap: Play memory check, no vitals data yet (re-check before 15 Feb)"
+    "title": "Mentor hints 2/2: the game side behind the release flag mentorHints (off), opt-in, neutral naming, the preview"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
