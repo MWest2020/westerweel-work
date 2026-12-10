@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:26:24+01:00",
+ "generated": "2026-12-10T11:05:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 212,
+    "score": 215,
     "last": "2026-12-10"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-10",
-    "title": "Partner APK from the agent host: published after each promote"
+    "title": "Gevoelens: lines about someone, never \"you\"; more than one face fits a story (flag gevoelens-meer)"
    },
    "in_flight": [],
    "goal": "One app of play-and-learn games for children of 3 to 10: no ads, no trackers, one €1 purchase that opens every game.",
@@ -45,15 +45,10 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 39,
-    "total": 50
+    "done": 41,
+    "total": 51
    },
    "gap": [
-    {
-     "item": "Both stores to 1.18.0 (Mark, 9 Dec 2026: \"beide appstores een laatste versie naar pushen?\"), built from production 8e7b847, what bazibo.nl players have: Planeten, Gevoelens, Verf mengen, Aankleden, Mijn tuintje, Woordzoeker, Zweedse puzzel, Kaartpuzzel NL, Kleurenkermis for two, more words, Deutsch, faster start; Google Play version code 21 submitted to internal and production 9 Dec 2026 (Play API: both tracks 1.18.0 completed); iOS 1.18.0 to App Review; done when the public Play page and the App Store show 1.18.0",
-     "url": "https://github.com/MWest2020/bazibo/blob/main/store/release-notes.md",
-     "doing": false
-    },
     {
      "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; Search Console verified and the sitemap submitted to sc-domain:bazibo.nl on 1 Dec 2026 (#100); done when Search Console reports the sitemap read",
      "url": "https://github.com/MWest2020/bazibo/issues/100#issuecomment-7323313884",
@@ -63,9 +58,14 @@
      "item": "Volg Bazibo op Instagram for parents (Mark, 9 Dec 2026: \"misschien in de settings pagina doorverwijzen naar onze instagram? eventueel achter ouder lock?\"): Settings › Voor ouders, a button that opens https://www.instagram.com/bazibo_app/ only through the parental gate (system browser or the Instagram app; nothing loaded from Instagram, no tracking parameters, CSP unchanged), NL/EN/DE; behind 'ouders-instagram': 'test' (acceptance site and previews only); open until Mark says live, and not before the account's bio no longer links a GoFundMe (9 Dec 2026 its website field is a gofund.me link; issue #289)",
      "url": "https://github.com/MWest2020/bazibo/pull/288",
      "doing": false
+    },
+    {
+     "item": "Every level game proves every level can be finished (tests/<id>.solvable.test.js, checked in CI; 23 games to do on 1 Dec 2026, 12 left on 4 Dec 2026 after #177, #178, #179, #181 and #182: tests/completability.json, pending)",
+     "url": "https://github.com/MWest2020/bazibo/issues/146",
+     "doing": false
     }
    ],
-   "gap_more": 8,
+   "gap_more": 7,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -78,8 +78,8 @@
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-09",
-    "title": "roadmap: the status tower and its preview are done"
+    "date": "2026-12-10",
+    "title": "roadmap: Play memory check, no vitals data yet (re-check before 15 Feb)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -208,12 +208,17 @@
    "phase": "Android",
    "progress": {
     "done": 17,
-    "total": 19
+    "total": 20
    },
    "gap": [
     {
      "item": "Progress transfer on a real Android phone: Export progress opens the system save-as screen and writes the file; Import file and QR from a picture read through the file chooser; Scan QR codes asks for the camera once, scans, and falls back after a no",
      "url": "https://github.com/MWest2020/nines/issues/20",
+     "doing": false
+    },
+    {
+     "item": "Google Play's new product requirements (mail of 9 Dec 2026, deadline 15 Feb 2027): DEX 8.48 MB in vc10, under the 10 MB limit, so no R8 needed; no government seals in the app or listing; memory (RSS plus swap, bitmaps, below the P90 thresholds): the Play Developer Reporting API is on (10 Dec 2026) but Android vitals has no Nines data yet (too few users; 0 rows for memory, crash, ANR and LMK); re-check before 15 Feb 2027 (Bazibo, same WebView stack, measures 156 MB against a 1.00 GB threshold)",
+     "url": "https://github.com/MWest2020/bazibo/issues/297#issuecomment-7580676008",
      "doing": false
     },
     {
@@ -226,11 +231,61 @@
    "roadmap_url": "https://github.com/MWest2020/nines/blob/main/docs/reference/roadmap.yml"
   },
   {
+   "name": "homelab",
+   "public": true,
+   "url": "https://github.com/MWest2020/homelab",
+   "activity": {
+    "score": 9,
+    "last": "2026-12-10"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-12-10",
+    "title": "roadmap: worker disk usage on 10 Dec (node-02 up to 78%)"
+   },
+   "in_flight": [],
+   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
+   "phases": [
+    {
+     "id": "gitops",
+     "name": "Cluster and GitOps",
+     "summary": "three nodes, ArgoCD, certificates, tunnels",
+     "state": "past"
+    },
+    {
+     "id": "ha",
+     "name": "High availability",
+     "summary": "losing one node loses no data and no service",
+     "state": "current"
+    },
+    {
+     "id": "hardened",
+     "name": "Hardened",
+     "summary": "backups proven, secrets rotated, monitoring that pages",
+     "state": "next"
+    }
+   ],
+   "phase": "High availability",
+   "progress": {
+    "done": 4,
+    "total": 5
+   },
+   "gap": [
+    {
+     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 10 Dec 2026: node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
+     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
+     "doing": false
+    }
+   ],
+   "gap_more": 0,
+   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
+  },
+  {
    "name": "wordsworth",
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 11,
+    "score": 9,
     "last": "2026-12-08"
    },
    "recent": {
@@ -303,56 +358,6 @@
    ],
    "gap_more": 2,
    "roadmap_url": "https://github.com/MWest2020/wordsworth/blob/main/docs/reference/roadmap.yml"
-  },
-  {
-   "name": "homelab",
-   "public": true,
-   "url": "https://github.com/MWest2020/homelab",
-   "activity": {
-    "score": 8,
-    "last": "2026-12-10"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-12-08",
-    "title": "roadmap: worker disk usage on 8 Dec (node-03 now the fullest)"
-   },
-   "in_flight": [],
-   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
-   "phases": [
-    {
-     "id": "gitops",
-     "name": "Cluster and GitOps",
-     "summary": "three nodes, ArgoCD, certificates, tunnels",
-     "state": "past"
-    },
-    {
-     "id": "ha",
-     "name": "High availability",
-     "summary": "losing one node loses no data and no service",
-     "state": "current"
-    },
-    {
-     "id": "hardened",
-     "name": "Hardened",
-     "summary": "backups proven, secrets rotated, monitoring that pages",
-     "state": "next"
-    }
-   ],
-   "phase": "High availability",
-   "progress": {
-    "done": 4,
-    "total": 5
-   },
-   "gap": [
-    {
-     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 8 Dec 2026: node-01 77%, node-02 77%, node-03 81%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
-     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
-     "doing": false
-    }
-   ],
-   "gap_more": 0,
-   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
   },
   {
    "name": "habitat",
