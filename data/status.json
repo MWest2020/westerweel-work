@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:07:24+01:00",
+ "generated": "2026-12-11T01:08:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,19 +7,15 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 230,
+    "score": 232,
     "last": "2026-12-10"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-10",
-    "title": "Instagram: Kaartpuzzel's reel first (11 Dec), Aankleden's next week (14 Dec); fixes main's red record-posted test"
+    "title": "Settings as tiles, Variant A (flag instellingen-tegels, 'test')"
    },
    "in_flight": [
-    {
-     "change": "Instellingen als tegels (variant A of B)",
-     "stage": "proposed"
-    },
     {
      "change": "Tafels: een rustig leerspel voor vermenigvuldigen en delen (6-12)",
      "stage": "proposed"
@@ -90,13 +86,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 55,
+    "score": 57,
     "last": "2026-12-10"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-10",
-    "title": "Preview barrier: the password can be typed in every preview, on desktop and touch"
+    "title": "Mentor hint: the Worker answers the status tower's cli. branch build too"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
