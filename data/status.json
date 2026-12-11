@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:34:12+01:00",
+ "generated": "2026-12-11T14:34:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 228,
+    "score": 229,
     "last": "2026-12-11"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-11",
-    "title": "roadmap: the promotes of 10-11 Dec, Play listings live, first partner release from production"
+    "title": "Licht of donker: dark mode on web and in the apps (flag donker-instelling, 'test')"
    },
    "in_flight": [
     {
@@ -86,7 +86,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 59,
+    "score": 57,
     "last": "2026-12-11"
    },
    "recent": {
