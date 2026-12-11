@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T14:34:24+01:00",
+ "generated": "2026-12-11T16:34:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 229,
+    "score": 231,
     "last": "2026-12-11"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-11",
-    "title": "Licht of donker: dark mode on web and in the apps (flag donker-instelling, 'test')"
+    "title": "Verhalen: the shelf Uit de Lage Landen, six stories (flag verhalen-lage-landen, 'test')"
    },
    "in_flight": [
     {
@@ -86,13 +86,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 57,
+    "score": 59,
     "last": "2026-12-11"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-11",
-    "title": "roadmap: mentor hints in the previews, nano never promoted"
+    "title": "Observatory: the vendors' own CLIs (gcx, promtool, logcli, amtool) in every quest"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
