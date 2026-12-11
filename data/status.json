@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T03:09:24+01:00",
+ "generated": "2026-12-11T08:32:36+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -8,12 +8,12 @@
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
     "score": 230,
-    "last": "2026-12-10"
+    "last": "2026-12-11"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-10",
-    "title": "Settings as tiles, Variant A (flag instellingen-tegels, 'test')"
+    "date": "2026-12-11",
+    "title": "roadmap: the promotes of 10-11 Dec, Play listings live, first partner release from production"
    },
    "in_flight": [
     {
@@ -58,27 +58,27 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 43,
-    "total": 59
+    "done": 46,
+    "total": 60
    },
    "gap": [
+    {
+     "item": "Instagram reels (Mark, 10 Dec 2026: \"kunnen we ook iets van reels maken? door middel van screenshot en spelletjes spelen?\"): npm run reel films a game played on a copy of production as a 1080x1920 phone video, the posting tool sends it as a REELS container with the same approval mail per post; merged 10 Dec 2026 (#313), three draft reels in the queue, Kaartpuzzel's first (11 Dec) and Aankleden's next (14 Dec, #324); done when the first reel is live on bazibo_app",
+     "url": "https://github.com/MWest2020/bazibo/pull/313, https://github.com/MWest2020/bazibo/pull/324",
+     "doing": false
+    },
     {
      "item": "bazibo.nl findable by parents: robots.txt, a sitemap, titles and descriptions with the words parents search for in Dutch and English, hreflang and canonical (the home screen per language with ?lang=), Open Graph and schema.org data; Search Console verified and the sitemap submitted to sc-domain:bazibo.nl on 1 Dec 2026 (#100); done when Search Console reports the sitemap read",
      "url": "https://github.com/MWest2020/bazibo/issues/100#issuecomment-7323313884",
      "doing": false
     },
     {
-     "item": "bazibo.nl found by AI assistants and teachers (Mark's mail of 10 Dec 2026: \"Wat kunnen we toevoegen, zonder de app aan te passen ... ik wil proberen hoger te ranken\"): a static page per game in Dutch and English with a real screenshot and schema.org VideoGame, All games, For teachers with the games per groep and a one-page privacy summary for schools, llms.txt and llms-full.txt, 105 addresses in the sitemap, website only (not in the apps or the offline cache); done when the pages are live on bazibo.nl and Search Console and Bing Webmaster Tools report the sitemap read",
-     "url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/ai-search.md",
-     "doing": false
-    },
-    {
-     "item": "The Android app counts a code like the website (Mark's mail of 10 Dec 2026 on #174: \"Mag, we tracken geen user-gebruik. codes voor unlock is een ander verhaal\"): one POST to /bazibo/activate with the code and a random install id, nothing else; offline it opens anyway and is counted once more later; the same 10 devices per code; the issuer accepts the apps' origins; the privacy pages and the Data safety answers (store/forms.md) say it; behind the release flag app-code-tellen ('test'), so it ships with the first store version built after Mark's word",
-     "url": "https://github.com/MWest2020/bazibo/issues/174",
+     "item": "bazibo.nl found by AI assistants and teachers (Mark's mail of 10 Dec 2026: \"Wat kunnen we toevoegen, zonder de app aan te passen ... ik wil proberen hoger te ranken\"): a static page per game in Dutch and English with a real screenshot and schema.org VideoGame, All games, For teachers with the games per groep and a one-page privacy summary for schools, llms.txt and llms-full.txt, 105 addresses in the sitemap, website only (not in the apps or the offline cache); merged 10 Dec 2026 (#320) and on bazibo.nl since the promote of af93452 (11 Dec 2026, prod/2026-12-10T233350Z, verify-production green) (checked 11 Dec 2026: https://bazibo.nl/llms.txt answers 200, the sitemap lists 105 addresses); done when Search Console and Bing Webmaster Tools report the sitemap read",
+     "url": "https://github.com/MWest2020/bazibo/pull/320, https://bazibo.nl/llms.txt, https://github.com/MWest2020/bazibo/blob/main/docs/reference/ai-search.md",
      "doing": false
     }
    ],
-   "gap_more": 13,
+   "gap_more": 11,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -86,13 +86,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 57,
-    "last": "2026-12-10"
+    "score": 59,
+    "last": "2026-12-11"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-10",
-    "title": "Mentor hint: the Worker answers the status tower's cli. branch build too"
+    "date": "2026-12-11",
+    "title": "roadmap: mentor hints in the previews, nano never promoted"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
