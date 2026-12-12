@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T12:41:24+01:00",
+ "generated": "2026-12-12T14:41:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -86,13 +86,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 73,
+    "score": 75,
     "last": "2026-12-12"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-12",
-    "title": "Play store: a script that replaces the phone screenshots (play_images.py)"
+    "title": "New-game intro behind the release flag newGameIntro: Tilde, three questions, waking up at home"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -209,6 +209,12 @@
      "id": "statustower",
      "name": "The Better Stack Status Tower (behind a flag, for Better Stack's review)",
      "summary": "Mark, 9 Dec 2026: a Better Stack building next to the Grafana Observatory, for a demo with Better Stack on 11 Dec. On Tower Ridge, east of Observatory Hill in free Junior Village: uptime monitors, a log search, on-call incidents and a status page, all simulated. Text only (no logo, no claims) until Better Stack approves every use of its name: REVIEW-betterstack.md",
+     "state": "next"
+    },
+    {
+     "id": "intro",
+     "name": "New-game intro",
+     "summary": "Mark, 12 Dec 2026: a mentor of our own explains the internet and computers, three questions (name, boy or girl, age), the player wakes up at home among consoles and PCs, and downstairs mom (under 18) or the wife/husband says it is time to start taking jobs; behind the release flag newGameIntro (DESIGN.md, The new-game intro)",
      "state": "next"
     },
     {
