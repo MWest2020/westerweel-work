@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:40:24+01:00",
+ "generated": "2026-12-12T12:41:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 236,
+    "score": 238,
     "last": "2026-12-12"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-12",
-    "title": "Tuintje: things placed again when the live line wraps in the same frame (main CI red at a6d95b4)"
+    "title": "Kamertje: boards per age as Mark gave them, and lines drawn from dot to dot (no wrong lines)"
    },
    "in_flight": [
     {
@@ -86,13 +86,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 71,
+    "score": 73,
     "last": "2026-12-12"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-12",
-    "title": "roadmap: the phone terminal live on the web, the Play release of v11 waits on Mark"
+    "title": "Play store: a script that replaces the phone screenshots (play_images.py)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
