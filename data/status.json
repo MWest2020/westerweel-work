@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T08:39:24+01:00",
+ "generated": "2026-12-12T10:40:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 234,
+    "score": 236,
     "last": "2026-12-12"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-12",
-    "title": "Instagram: the updates reel again, slower (55 s instead of 28 s); reels get a calm pace"
+    "title": "Tuintje: things placed again when the live line wraps in the same frame (main CI red at a6d95b4)"
    },
    "in_flight": [
     {
@@ -63,18 +63,18 @@
    },
    "gap": [
     {
-     "item": "Instagram reels (Mark, 10 Dec 2026: \"kunnen we ook iets van reels maken? door middel van screenshot en spelletjes spelen?\"): npm run reel films a game played on a copy of production as a 1080x1920 phone video, the posting tool sends it as a REELS container with the same approval mail per post; merged 10 Dec 2026 (#313), three draft reels in the queue, Kaartpuzzel's first (11 Dec) and Aankleden's next (14 Dec, #324); done when the first reel is live on bazibo_app",
-     "url": "https://github.com/MWest2020/bazibo/pull/313, https://github.com/MWest2020/bazibo/pull/324",
+     "item": "Instagram reels (Mark, 10 Dec 2026: \"kunnen we ook iets van reels maken? door middel van screenshot en spelletjes spelen?\"): npm run reel films a game played on a copy of production as a 1080x1920 phone video, the posting tool sends it as a REELS container with the same approval mail per post; merged 10 Dec 2026 (#313), four draft reels in the queue on 12 Dec 2026: first the updates reel \"We bouwen in het open\" (12 Dec, #350), recorded again from production at 55 s instead of 28 s on Mark's \"gaat allemaal iets te snel\" (11 Dec 2026, 23:53; #354) and asked again, then Kaartpuzzel's and Aankleden's (14 Dec, #324); none posted yet; done when the first reel is live on bazibo_app",
+     "url": "https://github.com/MWest2020/bazibo/pull/313, https://github.com/MWest2020/bazibo/pull/324, https://github.com/MWest2020/bazibo/pull/350, https://github.com/MWest2020/bazibo/pull/354",
      "doing": false
     },
     {
-     "item": "Every Bazibo post also on X and on Mark's own Instagram (Mark's mail of 11 Dec 2026: \"voor elke Bazibo-post die ik goedkeur: X ... Collab met mijn eigen account ... Inhalen ... één per dag, de nieuwste eerst ... Ik keur het in één keer goed\"): the approval mail shows Instagram, X and his account and its hash covers all three; at publishing the post is a Collab with @markwesterweel and the invite is accepted through the API (else a story on his account), and the same post goes to X with an X text of at most 280 derived from the caption and a link to bazibo.nl; the posts already on Instagram go to X one a day, newest first, under his mail; built and merged 11 Dec 2026; waits for the X app's Client ID and one authorization by Mark (docs/how-to/social.md, X: the keys); done when a post is on X through the round and a Collab shows on both profiles",
-     "url": "https://github.com/MWest2020/bazibo/blob/main/docs/how-to/social.md#x-and-collab",
+     "item": "Every Bazibo post also on X and on Mark's own Instagram (Mark's mail of 11 Dec 2026: \"voor elke Bazibo-post die ik goedkeur: X ... Collab met mijn eigen account ... Inhalen ... één per dag, de nieuwste eerst ... Ik keur het in één keer goed\"): the approval mail shows Instagram, X and his account and its hash covers all three; at publishing the post is a Collab with @markwesterweel and the invite is accepted through the API (else a story on his account), and the same post goes to X with an X text of at most 280 derived from the caption and a link to bazibo.nl; the posts already on Instagram go to X one a day, newest first, under his mail; built and merged 11 Dec 2026 (#333); waits for the X app's Client ID and one authorization by Mark (docs/how-to/social.md, X: the keys); done when a post is on X through the round and a Collab shows on both profiles",
+     "url": "https://github.com/MWest2020/bazibo/pull/333, https://github.com/MWest2020/bazibo/blob/main/docs/how-to/social.md#x-and-collab",
      "doing": false
     },
     {
-     "item": "A recap every Sunday, \"Terugblik op de week\" (Mark's mail of 11 Dec 2026: \"We kunnen elke zondag een terugblik doen op de week (zeker met de zaterdag release en dat het aankomende week in playstore komt?)\"): npm run insta -- weekly-recap drafts a carousel from production screenshots (a spec in social/recaps/<sunday>.json, else the flags that turned on that week), a queue post for its Sunday only (expires); the user timer bazibo-recap drafts it on Saturday at 21:35 (PR, CI, merge) and sends the approval mail; never posted without Mark's akkoord; built 11 Dec 2026 (#346), with the updates reel reel-updates-open for 12 Dec and the first recap recap-2026-12-13 in the queue; done when the first recap is live on bazibo_app",
-     "url": "https://github.com/MWest2020/bazibo/pull/346",
+     "item": "A recap every Sunday, \"Terugblik op de week\" (Mark's mail of 11 Dec 2026: \"We kunnen elke zondag een terugblik doen op de week (zeker met de zaterdag release en dat het aankomende week in playstore komt?)\"): npm run insta -- weekly-recap drafts a carousel from production screenshots (a spec in social/recaps/<sunday>.json, else the flags that turned on that week), a queue post for its Sunday only (expires); the user timer bazibo-recap drafts it on Saturday at 21:35 (PR, CI, merge) and sends the approval mail; never posted without Mark's akkoord; built 11 Dec 2026 (#346), with the updates reel reel-updates-open for 12 Dec and the first recap recap-2026-12-13 in the queue (#350); done when the first recap is live on bazibo_app",
+     "url": "https://github.com/MWest2020/bazibo/pull/346, https://github.com/MWest2020/bazibo/pull/350",
      "doing": false
     }
    ],
@@ -86,7 +86,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 70,
+    "score": 71,
     "last": "2026-12-12"
    },
    "recent": {
