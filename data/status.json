@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T12:22:24+01:00",
+ "generated": "2026-12-13T14:22:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 237,
+    "score": 238,
     "last": "2026-12-13"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-13",
-    "title": "Play event 1.19.0: primary and square images (no text, safe zone checked)"
+    "title": "roadmap: the partner APK follows the store, partner-1.19.0 published"
    },
    "in_flight": [
     {
@@ -58,8 +58,8 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 49,
-    "total": 67
+    "done": 50,
+    "total": 68
    },
    "gap": [
     {
@@ -86,13 +86,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 89,
+    "score": 91,
     "last": "2026-12-13"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-13",
-    "title": "roadmap: the new-game intro in the Play app, 0.1.1 (12) published"
+    "title": "docs: worldofnines.com deploys from CI on merge to main; manual deploy only as fallback"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
