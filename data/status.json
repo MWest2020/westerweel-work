@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:23:25+01:00",
+ "generated": "2026-12-13T22:24:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 242,
+    "score": 246,
     "last": "2026-12-13"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-13",
-    "title": "Instagram: post-now --allow-second-today (one post a day lifted on Mark's word)"
+    "title": "Release record: 1.19.2 (vc 24, iOS build 8.1) from production 0dc83c9, queued behind 1.19.1"
    },
    "in_flight": [
     {
