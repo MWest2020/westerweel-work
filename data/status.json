@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T02:45:10+01:00",
+ "generated": "2026-12-13T08:20:50+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 238,
+    "score": 239,
     "last": "2026-12-13"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-13",
-    "title": "Instagram: record the posted reel-updates-open"
+    "title": "roadmap: Kamertje and the fact-check live, the first reel on bazibo_app"
    },
    "in_flight": [
     {
@@ -58,23 +58,23 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 48,
-    "total": 64
+    "done": 49,
+    "total": 65
    },
    "gap": [
     {
-     "item": "Instagram reels (Mark, 10 Dec 2026: \"kunnen we ook iets van reels maken? door middel van screenshot en spelletjes spelen?\"): npm run reel films a game played on a copy of production as a 1080x1920 phone video, the posting tool sends it as a REELS container with the same approval mail per post; merged 10 Dec 2026 (#313), four draft reels in the queue on 12 Dec 2026: first the updates reel \"We bouwen in het open\" (12 Dec, #350), recorded again from production at 55 s instead of 28 s on Mark's \"gaat allemaal iets te snel\" (11 Dec 2026, 23:53; #354) and asked again, then Kaartpuzzel's and Aankleden's (14 Dec, #324); none posted yet; done when the first reel is live on bazibo_app",
-     "url": "https://github.com/MWest2020/bazibo/pull/313, https://github.com/MWest2020/bazibo/pull/324, https://github.com/MWest2020/bazibo/pull/350, https://github.com/MWest2020/bazibo/pull/354",
+     "item": "Reels published by the round itself, not by hand: Instagram's API answers 2207085 (Fatal) on every reel container so far, content-neutral fixes exhausted (#362, #372); Mark said yes on 13 Dec 2026 to re-encoding without a separate cover, to try with the next approved reel; done when a reel goes online through npm run insta",
+     "url": "https://github.com/MWest2020/bazibo/issues/364",
      "doing": false
     },
     {
-     "item": "Every Bazibo post also on X and on Mark's own Instagram (Mark's mail of 11 Dec 2026: \"voor elke Bazibo-post die ik goedkeur: X ... Collab met mijn eigen account ... Inhalen ... één per dag, de nieuwste eerst ... Ik keur het in één keer goed\"): the approval mail shows Instagram, X and his account and its hash covers all three; at publishing the post is a Collab with @markwesterweel and the invite is accepted through the API (else a story on his account), and the same post goes to X with an X text of at most 280 derived from the caption and a link to bazibo.nl; the posts already on Instagram go to X one a day, newest first, under his mail; built and merged 11 Dec 2026 (#333); waits for the X app's Client ID and one authorization by Mark (docs/how-to/social.md, X: the keys); done when a post is on X through the round and a Collab shows on both profiles",
+     "item": "Every Bazibo post also on X and on Mark's own Instagram (Mark's mail of 11 Dec 2026: \"voor elke Bazibo-post die ik goedkeur: X ... Collab met mijn eigen account ... Inhalen ... één per dag, de nieuwste eerst ... Ik keur het in één keer goed\"): the approval mail shows Instagram, X and his account and its hash covers all three; at publishing the post is a Collab with @markwesterweel and the invite is accepted through the API (else a story on his account), and the same post goes to X with an X text of at most 280 derived from the caption and a link to bazibo.nl; the posts already on Instagram go to X one a day, newest first, under his mail; built and merged 11 Dec 2026 (#333); a Collab container that Instagram refuses is posted once without it (#362); waits for the X app's Client ID and one authorization by Mark (docs/how-to/social.md, X: the keys); done when a post is on X through the round and a Collab shows on both profiles",
      "url": "https://github.com/MWest2020/bazibo/pull/333, https://github.com/MWest2020/bazibo/blob/main/docs/how-to/social.md#x-and-collab",
      "doing": false
     },
     {
-     "item": "A recap every Sunday, \"Terugblik op de week\" (Mark's mail of 11 Dec 2026: \"We kunnen elke zondag een terugblik doen op de week (zeker met de zaterdag release en dat het aankomende week in playstore komt?)\"): npm run insta -- weekly-recap drafts a carousel from production screenshots (a spec in social/recaps/<sunday>.json, else the flags that turned on that week), a queue post for its Sunday only (expires); the user timer bazibo-recap drafts it on Saturday at 21:35 (PR, CI, merge) and sends the approval mail; never posted without Mark's akkoord; built 11 Dec 2026 (#346), with the updates reel reel-updates-open for 12 Dec and the first recap recap-2026-12-13 in the queue (#350); done when the first recap is live on bazibo_app",
-     "url": "https://github.com/MWest2020/bazibo/pull/346, https://github.com/MWest2020/bazibo/pull/350",
+     "item": "A recap every Sunday, \"Terugblik op de week\" (Mark's mail of 11 Dec 2026: \"We kunnen elke zondag een terugblik doen op de week (zeker met de zaterdag release en dat het aankomende week in playstore komt?)\"): npm run insta -- weekly-recap drafts a carousel from production screenshots (a spec in social/recaps/<sunday>.json, else the flags that turned on that week), a queue post for its Sunday only (expires); the user timer bazibo-recap drafts it on Saturday at 21:35 (PR, CI, merge) and sends the approval mail; never posted without Mark's akkoord; built 11 Dec 2026 (#346); the first recap, recap-2026-12-13, approved by Mark and moved to Monday 14 Dec 2026, 19:05 on his \"Terugblik maandag\" (#363, #373); done when the first recap is live on bazibo_app",
+     "url": "https://github.com/MWest2020/bazibo/pull/346, https://github.com/MWest2020/bazibo/pull/373",
      "doing": false
     }
    ],
@@ -379,60 +379,75 @@
    "roadmap_url": "https://github.com/MWest2020/wordsworth/blob/main/docs/reference/roadmap.yml"
   },
   {
-   "name": "habitat",
+   "name": "ratatoskr",
    "public": true,
-   "url": "https://github.com/MWest2020/habitat",
+   "url": "https://github.com/MWest2020/ratatoskr",
    "activity": {
-    "score": 2,
-    "last": "2026-12-09"
+    "score": 4,
+    "last": "2026-12-13"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-09",
-    "title": "roadmap: the designer role is built and used"
+    "date": "2026-12-13",
+    "title": "roadmap: the daily digest mail is sent, not yet publicly recorded"
    },
-   "in_flight": [],
-   "goal": "A minimal platform on which Claude Code agents work on repositories autonomously, inside explicit, non-negotiable limits: work distribution, execution, isolation, escalation, audit.",
-   "phases": [
+   "in_flight": [
     {
-     "id": "cage",
-     "name": "The cage",
-     "summary": "one dispatch, Kubernetes Jobs, git as the hand-over, a guard on every tool",
-     "state": "past"
-    },
-    {
-     "id": "chains",
-     "name": "Role chains",
-     "summary": "architect, builder, reviewer, security with real tests and budgets",
-     "state": "past"
-    },
-    {
-     "id": "roles",
-     "name": "Roles from the handbook",
-     "summary": "every role and skill from one canonical source, for every project",
-     "state": "current"
+     "change": "agent-image-to-chat",
+     "stage": "proposed"
     }
    ],
-   "phase": "Roles from the handbook",
+   "goal": "The coordination layer of Mark's agent ecosystem: channels where people and agents work together, and the factory that turns a decision in chat into a deployed change.",
+   "phases": [
+    {
+     "id": "chat",
+     "name": "Phases 0-3: relay and chat agents",
+     "summary": "self-hosted relay, notifications, chat agents from one source, chat to habitat",
+     "state": "past"
+    },
+    {
+     "id": "factory",
+     "name": "The factory runs itself",
+     "summary": "propose, build, merge and deploy from chat, within budgets, without Mark in the loop",
+     "state": "current"
+    },
+    {
+     "id": "ecosystem",
+     "name": "Ecosystem",
+     "summary": "every project on the factory, readable through one MCP",
+     "state": "next"
+    }
+   ],
+   "phase": "The factory runs itself",
    "progress": {
-    "done": 3,
-    "total": 4
+    "done": 7,
+    "total": 10
    },
    "gap": [
     {
-     "item": "The reviewer runs the project's tests itself",
-     "url": "https://github.com/MWest2020/habitat/blob/main/worker/settings/reviewer.json",
+     "item": "Agents post images to the chat (agent-image-to-chat): built (#270), live send of PNG, JPEG and WebP proven 26 Nov (gate 3.1); open: the notification on Mark's phone (gate 4), the 30-day prune (waits on #272) and the read path",
+     "url": "https://github.com/MWest2020/ratatoskr/blob/main/openspec/changes/agent-image-to-chat/tasks.md",
+     "doing": true
+    },
+    {
+     "item": "A daily digest mail of decisions and impediments for Mark: the digest file is built every two hours (#212); the coding session has mailed it daily since 5 Dec 2026 (last on 12 Dec), recorded only in its own notes, so not yet in a public record",
+     "url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/how-to/status-site.md",
+     "doing": false
+    },
+    {
+     "item": "Odin mails Mark (and only Mark) when he asks for it (odin-mails-mark): the hook and the listener check are built; live once the handbook grants the tools",
+     "url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/how-to/mail-from-chat.md",
      "doing": false
     }
    ],
    "gap_more": 0,
-   "roadmap_url": "https://github.com/MWest2020/habitat/blob/main/docs/reference/roadmap.yml"
+   "roadmap_url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/reference/roadmap.yml"
   }
  ],
  "inactive": [
   {
-   "name": "ratatoskr",
-   "last": "2026-12-07"
+   "name": "habitat",
+   "last": "2026-12-09"
   },
   {
    "name": "jarvis",
