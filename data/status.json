@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:20:50+01:00",
+ "generated": "2026-12-13T10:21:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 239,
+    "score": 237,
     "last": "2026-12-13"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-13",
-    "title": "roadmap: Kamertje and the fact-check live, the first reel on bazibo_app"
+    "title": "Play: every edit commit fails instead of cancelling a review (ERROR_IF_IN_REVIEW)"
    },
    "in_flight": [
     {
@@ -86,7 +86,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 91,
+    "score": 89,
     "last": "2026-12-13"
    },
    "recent": {
