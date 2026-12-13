@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:21:24+01:00",
+ "generated": "2026-12-13T12:22:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -13,7 +13,7 @@
    "recent": {
     "kind": "merged",
     "date": "2026-12-13",
-    "title": "Play: every edit commit fails instead of cancelling a review (ERROR_IF_IN_REVIEW)"
+    "title": "Play event 1.19.0: primary and square images (no text, safe zone checked)"
    },
    "in_flight": [
     {
@@ -59,9 +59,14 @@
    "phase": "Brand app in the stores",
    "progress": {
     "done": 49,
-    "total": 65
+    "total": 67
    },
    "gap": [
+    {
+     "item": "Both stores to 1.19.0 (Mark's mail of 11 Dec 2026: \"Rest mag vannacht live en na testen op bazibo.nl de dag erna naar de appstores\"), built from production e2240ac, what bazibo.nl players have since 12 Dec: Kamertje verhuren, Verhalen with Uit de Lage Landen and Esopet, Kleurplaten with the background and ten more, Kwartet with ten sets, Schaken take-back, Licht of donker (light by default, native DayNight), Settings as tiles, the Tekenen, Tuintje, Winkeltje, Afval, Woordzoeker, Letters and Gevoelens parts; still without code counting and iOS code entry (app-code-tellen, app-code-ios 'test' until Mark confirms Data safety and App Privacy); Google Play version code 22 to internal and production in Play edit 17262691118677254751 (13 Dec 2026, ERROR_IF_IN_REVIEW, with the listing texts of nl, en and de), production IN_REVIEW by the releases API; iOS 1.19.0 build 6.1, App Store version [id], review submission [id] WAITING_FOR_REVIEW (13 Dec 2026); done when the public Play page and Apple's lookup show 1.19.0",
+     "url": "https://github.com/MWest2020/bazibo/pull/378, https://play.google.com/store/apps/details?id=work.westerweel.bazibo, https://itunes.apple.com/lookup?bundleId=work.westerweel.bazibo&country=gb",
+     "doing": false
+    },
     {
      "item": "Reels published by the round itself, not by hand: Instagram's API answers 2207085 (Fatal) on every reel container so far, content-neutral fixes exhausted (#362, #372); Mark said yes on 13 Dec 2026 to re-encoding without a separate cover, to try with the next approved reel; done when a reel goes online through npm run insta",
      "url": "https://github.com/MWest2020/bazibo/issues/364",
@@ -71,14 +76,9 @@
      "item": "Every Bazibo post also on X and on Mark's own Instagram (Mark's mail of 11 Dec 2026: \"voor elke Bazibo-post die ik goedkeur: X ... Collab met mijn eigen account ... Inhalen ... één per dag, de nieuwste eerst ... Ik keur het in één keer goed\"): the approval mail shows Instagram, X and his account and its hash covers all three; at publishing the post is a Collab with @markwesterweel and the invite is accepted through the API (else a story on his account), and the same post goes to X with an X text of at most 280 derived from the caption and a link to bazibo.nl; the posts already on Instagram go to X one a day, newest first, under his mail; built and merged 11 Dec 2026 (#333); a Collab container that Instagram refuses is posted once without it (#362); waits for the X app's Client ID and one authorization by Mark (docs/how-to/social.md, X: the keys); done when a post is on X through the round and a Collab shows on both profiles",
      "url": "https://github.com/MWest2020/bazibo/pull/333, https://github.com/MWest2020/bazibo/blob/main/docs/how-to/social.md#x-and-collab",
      "doing": false
-    },
-    {
-     "item": "A recap every Sunday, \"Terugblik op de week\" (Mark's mail of 11 Dec 2026: \"We kunnen elke zondag een terugblik doen op de week (zeker met de zaterdag release en dat het aankomende week in playstore komt?)\"): npm run insta -- weekly-recap drafts a carousel from production screenshots (a spec in social/recaps/<sunday>.json, else the flags that turned on that week), a queue post for its Sunday only (expires); the user timer bazibo-recap drafts it on Saturday at 21:35 (PR, CI, merge) and sends the approval mail; never posted without Mark's akkoord; built 11 Dec 2026 (#346); the first recap, recap-2026-12-13, approved by Mark and moved to Monday 14 Dec 2026, 19:05 on his \"Terugblik maandag\" (#363, #373); done when the first recap is live on bazibo_app",
-     "url": "https://github.com/MWest2020/bazibo/pull/346, https://github.com/MWest2020/bazibo/pull/373",
-     "doing": false
     }
    ],
-   "gap_more": 13,
+   "gap_more": 15,
    "roadmap_url": "https://github.com/MWest2020/bazibo/blob/main/docs/reference/roadmap.yml"
   },
   {
