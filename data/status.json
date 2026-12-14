@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T04:26:25+01:00",
+ "generated": "2026-12-14T08:27:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -13,7 +13,7 @@
    "recent": {
     "kind": "merged",
     "date": "2026-12-14",
-    "title": "Release record: 1.19.2 rebuilt with Kerstsfeer (production 69b4ac7); Kerstsfeer done"
+    "title": "roadmap: iOS 1.19.1 approved, 1.19.2 waits per store, recap posted, reels by mail, Xcode 27"
    },
    "in_flight": [
     {
@@ -58,22 +58,22 @@
    ],
    "phase": "Brand app in the stores",
    "progress": {
-    "done": 52,
-    "total": 70
+    "done": 54,
+    "total": 72
    },
    "gap": [
     {
-     "item": "Both stores to 1.19.1, the corrected Verhalen pictures (Mark, 13 Dec 2026 ~14:00, after looking at #382 on accept: \"verhalen correctie alles goed behalve de muizenarmen. die waren voor eigenlijk beter. zsm naar store\"), built from production 60dc766 (promote run 49122455264, prod/2026-12-13T143702Z, verify-production green): #382 with the mice as before (#386); Kerstsfeer (#383) stays 'test', app-code-tellen and app-code-ios stay 'test'; Google Play version code 23 to internal and production in Play edit 15225114202867293506 (ERROR_IF_IN_REVIEW, production IN_REVIEW); iOS: on Mark's \"apple nu\" (~14:15) the 1.19.0 review submission [id] was cancelled and version [id] became 1.19.1 with build 7.1 (ios run 49119917319), review submission [id] WAITING_FOR_REVIEW; the partner APK partner-1.19.1 as a draft, published when Play publishes (watcher bz-1191-watch); done when the public Play page and Apple's lookup show 1.19.1",
+     "item": "Both stores to 1.19.1, the corrected Verhalen pictures (Mark, 13 Dec 2026 ~14:00, after looking at #382 on accept: \"verhalen correctie alles goed behalve de muizenarmen. die waren voor eigenlijk beter. zsm naar store\"), built from production 60dc766 (promote run 49122455264, prod/2026-12-13T143702Z, verify-production green): #382 with the mice as before (#386); Kerstsfeer (#383) stays 'test', app-code-tellen and app-code-ios stay 'test'; Google Play version code 23 to internal and production in Play edit 15225114202867293506 (ERROR_IF_IN_REVIEW, production IN_REVIEW); iOS: on Mark's \"apple nu\" (~14:15) the 1.19.0 review submission [id] was cancelled and version [id] became 1.19.1 with build 7.1 (ios run 49119917319), review submission [id] WAITING_FOR_REVIEW; the partner APK partner-1.19.1 as a draft, published when Play publishes (watcher bz-1191-watch); Apple approved iOS 1.19.1 on 13 Dec 2026 (READY_FOR_SALE, released 22:33 UTC; Apple's lookup shows 1.19.1, checked 14 Dec 2026), Google Play is still reviewing it (the public page shows 1.19.0, checked 14 Dec 2026); done when the public Play page shows 1.19.1",
      "url": "https://github.com/MWest2020/bazibo/pull/386, https://github.com/MWest2020/bazibo/actions/runs/49122455264, https://play.google.com/store/apps/details?id=work.westerweel.bazibo, https://itunes.apple.com/lookup?bundleId=work.westerweel.bazibo&country=gb",
      "doing": false
     },
     {
-     "item": "Reels published by the round itself, not by hand: Instagram's API answers 2207085 (Fatal) on every reel container so far, content-neutral fixes exhausted (#362, #372); Mark said yes on 13 Dec 2026 to re-encoding without a separate cover, to try with the next approved reel; done when a reel goes online through npm run insta",
-     "url": "https://github.com/MWest2020/bazibo/issues/364",
+     "item": "Both stores to 1.19.2: the website codes in the apps and Kerstsfeer (Mark, 13 Dec 2026: \"Ingevuld.\" for Data safety and App Privacy, then \"Verder mag kerst live\"), built from production 69b4ac7 (#388 merged 0dc83c9, #395 merged 69b4ac7; promote 49172585986, verify-production green), tag store/1.19.2; Android version code 24 and iOS build 9.1 built, and nothing in review replaced: Google Play gets 1.19.2 once it has published 1.19.1, the App Store once an App Review code is minted, which waits for the host that mints it (off until about 15 Dec 2026); partner-1.19.2 waits as a draft and is published when Play publishes; done when the public Play page and Apple's lookup show 1.19.2",
+     "url": "https://github.com/MWest2020/bazibo/pull/396, https://github.com/MWest2020/bazibo/pull/394",
      "doing": false
     },
     {
-     "item": "Every Bazibo post also on X and on Mark's own Instagram (Mark's mail of 11 Dec 2026: \"voor elke Bazibo-post die ik goedkeur: X ... Collab met mijn eigen account ... Inhalen ... één per dag, de nieuwste eerst ... Ik keur het in één keer goed\"): the approval mail shows Instagram, X and his account and its hash covers all three; at publishing the post is a Collab with @markwesterweel and the invite is accepted through the API (else a story on his account), and the same post goes to X with an X text of at most 280 derived from the caption and a link to bazibo.nl; the posts already on Instagram go to X one a day, newest first, under his mail; built and merged 11 Dec 2026 (#333); a Collab container that Instagram refuses is posted once without it (#362); waits for the X app's Client ID and one authorization by Mark (docs/how-to/social.md, X: the keys); done when a post is on X through the round and a Collab shows on both profiles",
+     "item": "Every Bazibo post also on X and on Mark's own Instagram (Mark's mail of 11 Dec 2026: \"voor elke Bazibo-post die ik goedkeur: X ... Collab met mijn eigen account ... Inhalen ... één per dag, de nieuwste eerst ... Ik keur het in één keer goed\"): the approval mail shows Instagram, X and his account and its hash covers all three; at publishing the post is a Collab with @markwesterweel and the invite is accepted through the API (else a story on his account), and the same post goes to X with an X text of at most 280 derived from the caption and a link to bazibo.nl; the posts already on Instagram go to X one a day, newest first, under his mail; built and merged 11 Dec 2026 (#333); a Collab container that Instagram refuses is posted once without it (#362); waits for the X app's Client ID and one authorization by Mark (docs/how-to/social.md, X: the keys); the first Collab accepted with the recap of 13 Dec 2026 (#393); done when a post is on X through the round and a Collab shows on both profiles",
      "url": "https://github.com/MWest2020/bazibo/pull/333, https://github.com/MWest2020/bazibo/blob/main/docs/how-to/social.md#x-and-collab",
      "doing": false
     }
@@ -87,7 +87,7 @@
    "url": "https://github.com/MWest2020/nines",
    "activity": {
     "score": 91,
-    "last": "2026-12-13"
+    "last": "2026-12-14"
    },
    "recent": {
     "kind": "merged",
@@ -383,13 +383,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/ratatoskr",
    "activity": {
-    "score": 4,
-    "last": "2026-12-13"
+    "score": 6,
+    "last": "2026-12-14"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-13",
-    "title": "roadmap: the daily digest mail is sent, not yet publicly recorded"
+    "date": "2026-12-14",
+    "title": "roadmap: the daily digest mail went out again on 13 Dec"
    },
    "in_flight": [
     {
@@ -430,7 +430,7 @@
      "doing": true
     },
     {
-     "item": "A daily digest mail of decisions and impediments for Mark: the digest file is built every two hours (#212); the coding session has mailed it daily since 5 Dec 2026 (last on 12 Dec), recorded only in its own notes, so not yet in a public record",
+     "item": "A daily digest mail of decisions and impediments for Mark: the digest file is built every two hours (#212); the coding session has mailed it daily since 5 Dec 2026 (last on 13 Dec), recorded only in its own notes, so not yet in a public record",
      "url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/how-to/status-site.md",
      "doing": false
     },
