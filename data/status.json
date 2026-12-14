@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T00:25:24+01:00",
+ "generated": "2026-12-14T04:26:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -255,7 +255,7 @@
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
     "score": 9,
-    "last": "2026-12-10"
+    "last": "2026-12-14"
    },
    "recent": {
     "kind": "merged",
