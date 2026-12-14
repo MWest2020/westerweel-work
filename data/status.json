@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:40:24+01:00",
+ "generated": "2026-12-15T00:41:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -8,12 +8,12 @@
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
     "score": 250,
-    "last": "2026-12-14"
+    "last": "2026-12-15"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-14",
-    "title": "roadmap: art polish and Rijstbal part 2 live (done)"
+    "date": "2026-12-15",
+    "title": "Rustig stoppen: a parent picks a play time, Bazibo ends calmly (flag ouders-speeltijd, 'test') (#417)"
    },
    "in_flight": [
     {
