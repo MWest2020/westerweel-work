@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:27:24+01:00",
+ "generated": "2026-12-14T10:38:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 249,
+    "score": 246,
     "last": "2026-12-14"
    },
    "recent": {
@@ -91,8 +91,8 @@
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-13",
-    "title": "docs: worldofnines.com deploys from CI on merge to main; manual deploy only as fallback"
+    "date": "2026-12-14",
+    "title": "roadmap: Play listing links worldofnines.com; Alpine shell closed with its default"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -300,85 +300,6 @@
    "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
   },
   {
-   "name": "wordsworth",
-   "public": true,
-   "url": "https://github.com/MWest2020/wordsworth",
-   "activity": {
-    "score": 9,
-    "last": "2026-12-08"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-12-08",
-    "title": "roadmap: meting-09 decisions (#608) and the maintenance change archived (#607)"
-   },
-   "in_flight": [
-    {
-     "change": "key-service-cutover",
-     "stage": "proposed"
-    },
-    {
-     "change": "key-service-cutover-drop",
-     "stage": "proposed"
-    },
-    {
-     "change": "key-service-cutover-seam-callers",
-     "stage": "proposed"
-    }
-   ],
-   "goal": "A sovereign pipeline that turns large volumes of Dutch government documents into a searchable, privacy-safe corpus with layered, audited de-anonymisation.",
-   "phases": [
-    {
-     "id": "poc",
-     "name": "Proof of concept",
-     "summary": "ingest, anonymise, search, reversible tokens with grants, the console",
-     "state": "past"
-    },
-    {
-     "id": "pilot",
-     "name": "Pilot: Gooise Meren",
-     "summary": "one real Woo publication (415 documents) end to end, for a key user",
-     "state": "current"
-    },
-    {
-     "id": "data-autonomy",
-     "name": "Data autonomy",
-     "summary": "the organisation holds the keys: originals encrypted, rights per group, a separate key service, keys exportable (ADR-0008, ADR-0009)",
-     "state": "next"
-    },
-    {
-     "id": "production",
-     "name": "Production",
-     "summary": "survives a node, NORA-aligned, ready for a first organisation",
-     "state": "next"
-    }
-   ],
-   "phase": "Pilot: Gooise Meren",
-   "progress": {
-    "done": 6,
-    "total": 11
-   },
-   "gap": [
-    {
-     "item": "No untokenised names left (names with particles like ter, van der): the reprocess with a count-only check is built (#449) and deployed (homelab#58); the run over the dossier is next",
-     "url": "https://github.com/MWest2020/wordsworth/pull/449",
-     "doing": false
-    },
-    {
-     "item": "A redacted PDF for every reversible document in the dossier",
-     "url": "https://github.com/MWest2020/wordsworth/issues/259",
-     "doing": false
-    },
-    {
-     "item": "Readable topics (named by the language model) and search that shows the matching passage (built in #433 and #432, in production since 2026-11-14 with homelab#58; label quality judged at the rehearsal)",
-     "url": "https://github.com/MWest2020/wordsworth/pull/433",
-     "doing": false
-    }
-   ],
-   "gap_more": 2,
-   "roadmap_url": "https://github.com/MWest2020/wordsworth/blob/main/docs/reference/roadmap.yml"
-  },
-  {
    "name": "ratatoskr",
    "public": true,
    "url": "https://github.com/MWest2020/ratatoskr",
@@ -442,12 +363,62 @@
    ],
    "gap_more": 0,
    "roadmap_url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/reference/roadmap.yml"
+  },
+  {
+   "name": "habitat",
+   "public": true,
+   "url": "https://github.com/MWest2020/habitat",
+   "activity": {
+    "score": 2,
+    "last": "2026-12-09"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-12-09",
+    "title": "roadmap: the designer role is built and used"
+   },
+   "in_flight": [],
+   "goal": "A minimal platform on which Claude Code agents work on repositories autonomously, inside explicit, non-negotiable limits: work distribution, execution, isolation, escalation, audit.",
+   "phases": [
+    {
+     "id": "cage",
+     "name": "The cage",
+     "summary": "one dispatch, Kubernetes Jobs, git as the hand-over, a guard on every tool",
+     "state": "past"
+    },
+    {
+     "id": "chains",
+     "name": "Role chains",
+     "summary": "architect, builder, reviewer, security with real tests and budgets",
+     "state": "past"
+    },
+    {
+     "id": "roles",
+     "name": "Roles from the handbook",
+     "summary": "every role and skill from one canonical source, for every project",
+     "state": "current"
+    }
+   ],
+   "phase": "Roles from the handbook",
+   "progress": {
+    "done": 3,
+    "total": 4
+   },
+   "gap": [
+    {
+     "item": "The reviewer runs the project's tests itself",
+     "url": "https://github.com/MWest2020/habitat/blob/main/worker/settings/reviewer.json",
+     "doing": false
+    }
+   ],
+   "gap_more": 0,
+   "roadmap_url": "https://github.com/MWest2020/habitat/blob/main/docs/reference/roadmap.yml"
   }
  ],
  "inactive": [
   {
-   "name": "habitat",
-   "last": "2026-12-09"
+   "name": "wordsworth",
+   "last": "2026-12-08"
   },
   {
    "name": "jarvis",
