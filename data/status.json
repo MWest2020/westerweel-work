@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:39:54+01:00",
+ "generated": "2026-12-14T18:40:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 252,
+    "score": 253,
     "last": "2026-12-14"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-14",
-    "title": "Art polish and Rijstbal part 2 live (kunst-polish, verhalen-omusubi2: true)"
+    "title": "roadmap: art polish and Rijstbal part 2 live (done)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 90,
+    "score": 94,
     "last": "2026-12-14"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-14",
-    "title": "The expired certificate: a Junior Village TLS quest behind the release flag certQuest"
+    "title": "docs: the world map design (towns, roads, Tech Leaders)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -173,6 +173,12 @@
      "state": "next"
     },
     {
+     "id": "worldmap",
+     "name": "World map: roads and Tech Leaders",
+     "summary": "Mark, 14 Dec 2026: a map of towns joined by short roads, a Tech Leader per town with a real turn-based fight (an answer is damage, out of confidence is back to the last town), a branch of tech per town after Medior City; on the sidelines, behind the release flag worldMap (docs/explanation/world-map.md)",
+     "state": "next"
+    },
+    {
      "id": "later",
      "name": "Later: share, cafés, minigames, swag",
      "summary": "ideas Mark named on 27 and 28 Nov 2026; the swag shop, drip, the Junior café and the taxi are built, the rest is a line each; tech, memes and fun lead",
@@ -209,13 +215,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 9,
+    "score": 13,
     "last": "2026-12-14"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-10",
-    "title": "netnl: image sha-e8f95f1 (bazibo forget-devices for deletion requests)"
+    "date": "2026-12-14",
+    "title": "roadmap: Bazibo minting without jumpy done"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -241,8 +247,8 @@
    ],
    "phase": "High availability",
    "progress": {
-    "done": 4,
-    "total": 5
+    "done": 5,
+    "total": 6
    },
    "gap": [
     {
