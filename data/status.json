@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T15:01:24+01:00",
+ "generated": "2026-12-15T17:02:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 261,
+    "score": 260,
     "last": "2026-12-15"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-15",
-    "title": "Partner APK: one APK per partner with its name in Over Bazibo, every APK recorded (partner-releases#2)"
+    "title": "Tafels › Blikjes spuiten: squirt the can with the answer off the fence (behind 'tafels')"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 106,
+    "score": 110,
     "last": "2026-12-15"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-15",
-    "title": "roadmap: the world map's M2 is in the hints preview (deployment 991c3842)"
+    "title": "roadmap: codeActivation and webShop in the hints preview (deployment b6a2bf8b) (#166)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
