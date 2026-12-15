@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T06:41:41+01:00",
+ "generated": "2026-12-15T09:00:55+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 256,
+    "score": 257,
     "last": "2026-12-15"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-15",
-    "title": "Woordzoeker in German: the first word game with German words (flag woorden-de, 'test') (#261)"
+    "title": "roadmap: iOS 1.19.2 live, previews batch 2 on acceptance"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 98,
-    "last": "2026-12-14"
+    "score": 100,
+    "last": "2026-12-15"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-14",
-    "title": "roadmap: world map M1 in the hints preview"
+    "date": "2026-12-15",
+    "title": "roadmap: the wildEncounters lines are kept (#56)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -215,7 +215,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 13,
+    "score": 11,
     "last": "2026-12-14"
    },
    "recent": {
@@ -265,13 +265,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/ratatoskr",
    "activity": {
-    "score": 4,
-    "last": "2026-12-14"
+    "score": 6,
+    "last": "2026-12-15"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-14",
-    "title": "roadmap: the daily digest mail went out again on 13 Dec"
+    "date": "2026-12-15",
+    "title": "roadmap: the daily digest mail went out again on 14 Dec"
    },
    "in_flight": [
     {
@@ -312,7 +312,7 @@
      "doing": true
     },
     {
-     "item": "A daily digest mail of decisions and impediments for Mark: the digest file is built every two hours (#212); the coding session has mailed it daily since 5 Dec 2026 (last on 13 Dec), recorded only in its own notes, so not yet in a public record",
+     "item": "A daily digest mail of decisions and impediments for Mark: the digest file is built every two hours (#212); the coding session has mailed it daily since 5 Dec 2026 (last on 14 Dec), recorded only in its own notes, so not yet in a public record",
      "url": "https://github.com/MWest2020/ratatoskr/blob/main/docs/how-to/status-site.md",
      "doing": false
     },
