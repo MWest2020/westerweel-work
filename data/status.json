@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:01:00+01:00",
+ "generated": "2026-12-15T15:01:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 256,
+    "score": 261,
     "last": "2026-12-15"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-15",
-    "title": "roadmap: iOS 1.19.2 live, previews batch 2 on acceptance"
+    "title": "Partner APK: one APK per partner with its name in Over Bazibo, every APK recorded (partner-releases#2)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 100,
+    "score": 106,
     "last": "2026-12-15"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-15",
-    "title": "roadmap: the wildEncounters lines are kept (#56)"
+    "title": "roadmap: the world map's M2 is in the hints preview (deployment 991c3842)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -173,6 +173,12 @@
      "state": "next"
     },
     {
+     "id": "ios",
+     "name": "iOS (App Store)",
+     "summary": "Issue #98, Mark 14 Dec 2026 (\"Jazeker, moet ik aanmelden, maar die moet komen\"): the same game in a Capacitor iOS shell, built and uploaded to TestFlight by GitHub Actions the way Bazibo does it; a first TestFlight build for typing in the terminal on an iPhone; the supporter unlock as an App Store in-app purchase with Restore; App Review only on Mark's word (docs/how-to/ios.md)",
+     "state": "next"
+    },
+    {
      "id": "worldmap",
      "name": "World map: roads and Tech Leaders",
      "summary": "Mark, 14 Dec 2026: a map of towns joined by short roads, a Tech Leader per town with a real turn-based fight (an answer is damage, out of confidence is back to the last town), a branch of tech per town after Medior City; on the sidelines, behind the release flag worldMap (docs/explanation/world-map.md)",
@@ -215,8 +221,8 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 11,
-    "last": "2026-12-14"
+    "score": 12,
+    "last": "2026-12-15"
    },
    "recent": {
     "kind": "merged",
