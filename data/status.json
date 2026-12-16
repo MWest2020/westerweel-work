@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:02:45+01:00",
+ "generated": "2026-12-16T03:03:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 273,
-    "last": "2026-12-15"
+    "score": 276,
+    "last": "2026-12-16"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-15",
-    "title": "Voorlezen: Bazibo's own voice, spoken in advance with Piper, so it reads in Dutch everywhere (flag voorlezen, 'test')"
+    "date": "2026-12-16",
+    "title": "Code (codeer): a calm first coding game with Egeltje, behind 'test'"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 110,
-    "last": "2026-12-15"
+    "score": 107,
+    "last": "2026-12-16"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-15",
-    "title": "roadmap: codeActivation and webShop in the hints preview (deployment b6a2bf8b) (#166)"
+    "date": "2026-12-16",
+    "title": "roadmap: the battle scene in the hints preview (deployment f9cdbca4)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
