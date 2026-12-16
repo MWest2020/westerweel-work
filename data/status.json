@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T05:04:24+01:00",
+ "generated": "2026-12-16T07:05:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 273,
+    "score": 275,
     "last": "2026-12-16"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-16",
-    "title": "German word games: Letters, Zweedse puzzel, Slangetje and Egeltje with our own German lexicon (woorden-de-2, 'test')"
+    "title": "The word games in French: own French lexicon, French phonics, all five word games (woorden-fr, 'test')"
    },
    "in_flight": [
     {
@@ -35,7 +35,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 109,
+    "score": 105,
     "last": "2026-12-16"
    },
    "recent": {
