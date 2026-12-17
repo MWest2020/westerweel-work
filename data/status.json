@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T02:40:48+01:00",
+ "generated": "2026-12-17T04:41:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 273,
-    "last": "2026-12-16"
+    "score": 274,
+    "last": "2026-12-17"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-16",
-    "title": "Roadmap: Dogudoku from 5 live evidence (promote a53c45f)"
+    "date": "2026-12-17",
+    "title": "Klok kijken: Dagritme in three parts, 15 scenes (klok-kunst, 'test')"
    },
    "in_flight": [
     {
