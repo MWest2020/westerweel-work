@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:45:26+01:00",
+ "generated": "2026-12-17T22:45:27+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 264,
+    "score": 258,
     "last": "2026-12-17"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-17",
-    "title": "Instagram: languages carousel (dec-17-talen) instead of the five-language reel"
+    "title": "Speelplek fijner (speelplek-fijn, 'test'): bigger day/night button, fridge by night, car doors that swing"
    },
    "in_flight": [
     {
@@ -35,7 +35,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 108,
+    "score": 98,
     "last": "2026-12-17"
    },
    "recent": {
