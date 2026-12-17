@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:45:25+01:00",
+ "generated": "2026-12-17T18:45:26+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 270,
+    "score": 264,
     "last": "2026-12-17"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-17",
-    "title": "Website: link the App Store next to Google Play"
+    "title": "Instagram: languages carousel (dec-17-talen) instead of the five-language reel"
    },
    "in_flight": [
     {
@@ -221,7 +221,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 21,
+    "score": 19,
     "last": "2026-12-17"
    },
    "recent": {
