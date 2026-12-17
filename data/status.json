@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T04:41:24+01:00",
+ "generated": "2026-12-17T08:41:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -227,7 +227,7 @@
    "recent": {
     "kind": "merged",
     "date": "2026-12-17",
-    "title": "netnl: no Play access is 502 store, store-voided warns; image sha-1224193"
+    "title": "roadmap: the code issuer serves Nines (preview) and the store claim"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
