@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:39:20+01:00",
+ "generated": "2026-12-18T14:40:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 262,
+    "score": 261,
     "last": "2026-12-18"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-18",
-    "title": "Roadmap: 1.19.2 on Google Play, the language pages live, iOS 1.20.0 prepared, two previews"
+    "title": "Instagram drafts: footer \"vanaf 3 jaar\" on dec-17-talen and the two batch carousels"
    },
    "in_flight": [
     {
@@ -35,7 +35,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 96,
+    "score": 95,
     "last": "2026-12-18"
    },
    "recent": {
@@ -331,7 +331,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 9,
+    "score": 10,
     "last": "2026-12-18"
    },
    "recent": {
@@ -342,7 +342,7 @@
    "in_flight": [
     {
      "change": "key-service-cutover-copy",
-     "stage": "merging"
+     "stage": "proposed"
     },
     {
      "change": "key-service-cutover-access",
