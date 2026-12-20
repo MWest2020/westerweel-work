@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:54:24+01:00",
+ "generated": "2026-12-20T12:55:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 234,
+    "score": 232,
     "last": "2026-12-18"
    },
    "recent": {
