@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T17:00:53+01:00",
+ "generated": "2026-12-21T19:01:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 182,
+    "score": 181,
     "last": "2026-12-21"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-21",
-    "title": "Accept feedback 19 Dec: Elastiek last pin, Code 2×/3×, Puntjes into Mijn tekeningen, Groei Vrij spelen"
+    "title": "iOS: keep the App Store purchase open after the next start (#501)"
    },
    "in_flight": [
     {
@@ -35,7 +35,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 56,
+    "score": 50,
     "last": "2026-12-18"
    },
    "recent": {
@@ -221,7 +221,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 20,
+    "score": 16,
     "last": "2026-12-18"
    },
    "recent": {
