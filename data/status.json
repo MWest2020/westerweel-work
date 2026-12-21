@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:01:39+01:00",
+ "generated": "2026-12-21T23:04:58+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 183,
+    "score": 184,
     "last": "2026-12-21"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-21",
-    "title": "Čeština, Svenska, Türkçe on a separate preview (taal-cs, taal-sv, taal-tr)"
+    "title": "Live: Groeitegels, Code, Verbind de puntjes, Elastiekjesbord (Mark, 21 Dec 2026)"
    },
    "in_flight": [
     {
@@ -271,13 +271,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 11,
+    "score": 12,
     "last": "2026-12-21"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-18",
-    "title": "openspec: amend key-service-cutover-copy"
+    "date": "2026-12-21",
+    "title": "roadmap: key-service-cutover-copy build attempts on 18 Dec"
    },
    "in_flight": [
     {
