@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:05:24+01:00",
+ "generated": "2026-12-22T03:06:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 187,
+    "score": 181,
     "last": "2026-12-22"
    },
    "recent": {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 50,
+    "score": 52,
     "last": "2026-12-22"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-22",
-    "title": "Tests and CI: room for slow runners (60-second test timeout, 60-minute CI job) (#98)"
+    "title": "docs: iOS build 1.0 (2.1) in App Store Connect; the first purchase on the version page (#98)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -221,13 +221,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 24,
+    "score": 30,
     "last": "2026-12-22"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-22",
-    "title": "sso: Wordsworth and Wanderer straight to Google, with a way in without Google"
+    "title": "lantri: severity order in triage (theauditflow e478752)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
