@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:33:24+01:00",
+ "generated": "2026-12-22T14:34:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 172,
+    "score": 165,
     "last": "2026-12-22"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-22",
-    "title": "Zandtest: a falling-sand speed spike for the Zandtafel (lab page, acceptance only)"
+    "title": "Willekeurig per age in seven puzzle games, the youngest's free (flags '<game>-willekeurig', 'test')"
    },
    "in_flight": [
     {
@@ -31,11 +31,152 @@
    ]
   },
   {
+   "name": "wordsworth",
+   "public": true,
+   "url": "https://github.com/MWest2020/wordsworth",
+   "activity": {
+    "score": 49,
+    "last": "2026-12-22"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-12-22",
+    "title": "openspec: archive console-share-service"
+   },
+   "in_flight": [
+    {
+     "change": "console-share",
+     "stage": "proposed"
+    },
+    {
+     "change": "key-service-cutover-access",
+     "stage": "proposed"
+    },
+    {
+     "change": "key-service-cutover-operations",
+     "stage": "proposed"
+    },
+    {
+     "change": "key-service-cutover",
+     "stage": "proposed"
+    },
+    {
+     "change": "key-service-cutover-drop",
+     "stage": "proposed"
+    },
+    {
+     "change": "key-service-cutover-seam-callers",
+     "stage": "proposed"
+    }
+   ],
+   "goal": "A sovereign pipeline that turns large volumes of Dutch government documents into a searchable, privacy-safe corpus with layered, audited de-anonymisation.",
+   "phases": [
+    {
+     "id": "poc",
+     "name": "Proof of concept",
+     "summary": "ingest, anonymise, search, reversible tokens with grants, the console",
+     "state": "past"
+    },
+    {
+     "id": "pilot",
+     "name": "Pilot: Gooise Meren",
+     "summary": "one real Woo publication (415 documents) end to end, for a key user",
+     "state": "current"
+    },
+    {
+     "id": "data-autonomy",
+     "name": "Data autonomy",
+     "summary": "the organisation holds the keys: originals encrypted, rights per group, a separate key service, keys exportable (ADR-0008, ADR-0009)",
+     "state": "next"
+    },
+    {
+     "id": "production",
+     "name": "Production",
+     "summary": "survives a node, NORA-aligned, ready for a first organisation",
+     "state": "next"
+    }
+   ],
+   "phase": "Pilot: Gooise Meren",
+   "progress": {
+    "done": 6,
+    "total": 11
+   },
+   "gap": [
+    {
+     "item": "No untokenised names left (names with particles like ter, van der): the reprocess with a count-only check is built (#449) and deployed (homelab#58); the run over the dossier is next",
+     "url": "https://github.com/MWest2020/wordsworth/pull/449",
+     "doing": false
+    },
+    {
+     "item": "A redacted PDF for every reversible document in the dossier",
+     "url": "https://github.com/MWest2020/wordsworth/issues/259",
+     "doing": false
+    },
+    {
+     "item": "Readable topics (named by the language model) and search that shows the matching passage (built in #433 and #432, in production since 2026-11-14 with homelab#58; label quality judged at the rehearsal)",
+     "url": "https://github.com/MWest2020/wordsworth/pull/433",
+     "doing": false
+    }
+   ],
+   "gap_more": 2,
+   "roadmap_url": "https://github.com/MWest2020/wordsworth/blob/main/docs/reference/roadmap.yml"
+  },
+  {
+   "name": "homelab",
+   "public": true,
+   "url": "https://github.com/MWest2020/homelab",
+   "activity": {
+    "score": 47,
+    "last": "2026-12-22"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-12-22",
+    "title": "lantri: image sha-c7ccfff (evaluation committed, triage-3 prompts)"
+   },
+   "in_flight": [],
+   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
+   "phases": [
+    {
+     "id": "gitops",
+     "name": "Cluster and GitOps",
+     "summary": "three nodes, ArgoCD, certificates, tunnels",
+     "state": "past"
+    },
+    {
+     "id": "ha",
+     "name": "High availability",
+     "summary": "losing one node loses no data and no service",
+     "state": "current"
+    },
+    {
+     "id": "hardened",
+     "name": "Hardened",
+     "summary": "backups proven, secrets rotated, monitoring that pages",
+     "state": "next"
+    }
+   ],
+   "phase": "High availability",
+   "progress": {
+    "done": 5,
+    "total": 6
+   },
+   "gap": [
+    {
+     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 10 Dec 2026: node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
+     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
+     "doing": false
+    }
+   ],
+   "gap_more": 0,
+   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
+  },
+  {
    "name": "nines",
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 49,
+    "score": 45,
     "last": "2026-12-22"
    },
    "recent": {
@@ -215,151 +356,6 @@
    ],
    "gap_more": 1,
    "roadmap_url": "https://github.com/MWest2020/nines/blob/main/docs/reference/roadmap.yml"
-  },
-  {
-   "name": "homelab",
-   "public": true,
-   "url": "https://github.com/MWest2020/homelab",
-   "activity": {
-    "score": 45,
-    "last": "2026-12-22"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-12-22",
-    "title": "lantri: image sha-c7ccfff (evaluation committed, triage-3 prompts)"
-   },
-   "in_flight": [],
-   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
-   "phases": [
-    {
-     "id": "gitops",
-     "name": "Cluster and GitOps",
-     "summary": "three nodes, ArgoCD, certificates, tunnels",
-     "state": "past"
-    },
-    {
-     "id": "ha",
-     "name": "High availability",
-     "summary": "losing one node loses no data and no service",
-     "state": "current"
-    },
-    {
-     "id": "hardened",
-     "name": "Hardened",
-     "summary": "backups proven, secrets rotated, monitoring that pages",
-     "state": "next"
-    }
-   ],
-   "phase": "High availability",
-   "progress": {
-    "done": 5,
-    "total": 6
-   },
-   "gap": [
-    {
-     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 10 Dec 2026: node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
-     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
-     "doing": false
-    }
-   ],
-   "gap_more": 0,
-   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
-  },
-  {
-   "name": "wordsworth",
-   "public": true,
-   "url": "https://github.com/MWest2020/wordsworth",
-   "activity": {
-    "score": 37,
-    "last": "2026-12-22"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-12-22",
-    "title": "build: share-recipient-read"
-   },
-   "in_flight": [
-    {
-     "change": "console-share",
-     "stage": "proposed"
-    },
-    {
-     "change": "console-share-service",
-     "stage": "merging"
-    },
-    {
-     "change": "key-service-cutover-access",
-     "stage": "proposed"
-    },
-    {
-     "change": "key-service-cutover-operations",
-     "stage": "proposed"
-    },
-    {
-     "change": "key-service-cutover",
-     "stage": "proposed"
-    },
-    {
-     "change": "key-service-cutover-drop",
-     "stage": "proposed"
-    },
-    {
-     "change": "key-service-cutover-seam-callers",
-     "stage": "proposed"
-    }
-   ],
-   "goal": "A sovereign pipeline that turns large volumes of Dutch government documents into a searchable, privacy-safe corpus with layered, audited de-anonymisation.",
-   "phases": [
-    {
-     "id": "poc",
-     "name": "Proof of concept",
-     "summary": "ingest, anonymise, search, reversible tokens with grants, the console",
-     "state": "past"
-    },
-    {
-     "id": "pilot",
-     "name": "Pilot: Gooise Meren",
-     "summary": "one real Woo publication (415 documents) end to end, for a key user",
-     "state": "current"
-    },
-    {
-     "id": "data-autonomy",
-     "name": "Data autonomy",
-     "summary": "the organisation holds the keys: originals encrypted, rights per group, a separate key service, keys exportable (ADR-0008, ADR-0009)",
-     "state": "next"
-    },
-    {
-     "id": "production",
-     "name": "Production",
-     "summary": "survives a node, NORA-aligned, ready for a first organisation",
-     "state": "next"
-    }
-   ],
-   "phase": "Pilot: Gooise Meren",
-   "progress": {
-    "done": 6,
-    "total": 11
-   },
-   "gap": [
-    {
-     "item": "No untokenised names left (names with particles like ter, van der): the reprocess with a count-only check is built (#449) and deployed (homelab#58); the run over the dossier is next",
-     "url": "https://github.com/MWest2020/wordsworth/pull/449",
-     "doing": false
-    },
-    {
-     "item": "A redacted PDF for every reversible document in the dossier",
-     "url": "https://github.com/MWest2020/wordsworth/issues/259",
-     "doing": false
-    },
-    {
-     "item": "Readable topics (named by the language model) and search that shows the matching passage (built in #433 and #432, in production since 2026-11-14 with homelab#58; label quality judged at the rehearsal)",
-     "url": "https://github.com/MWest2020/wordsworth/pull/433",
-     "doing": false
-    }
-   ],
-   "gap_more": 2,
-   "roadmap_url": "https://github.com/MWest2020/wordsworth/blob/main/docs/reference/roadmap.yml"
   },
   {
    "name": "ratatoskr",
