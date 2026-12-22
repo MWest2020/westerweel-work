@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:04:58+01:00",
+ "generated": "2026-12-22T01:05:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 184,
-    "last": "2026-12-21"
+    "score": 187,
+    "last": "2026-12-22"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-21",
-    "title": "Live: Groeitegels, Code, Verbind de puntjes, Elastiekjesbord (Mark, 21 Dec 2026)"
+    "date": "2026-12-22",
+    "title": "Social: Cortibo beta post, exact about free and the €1 unlock (both accounts)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 48,
-    "last": "2026-12-18"
+    "score": 50,
+    "last": "2026-12-22"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-18",
-    "title": "iOS: App Store page, purchase on, support page and screenshots for App Review (#98)"
+    "date": "2026-12-22",
+    "title": "Tests and CI: room for slow runners (60-second test timeout, 60-minute CI job) (#98)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -221,13 +221,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 16,
-    "last": "2026-12-18"
+    "score": 24,
+    "last": "2026-12-22"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-18",
-    "title": "roadmap: TLS 1.2 weak suites accepted on Mark's digest answer (#106)"
+    "date": "2026-12-22",
+    "title": "sso: Wordsworth and Wanderer straight to Google, with a way in without Google"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
