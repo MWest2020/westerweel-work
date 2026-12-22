@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T14:34:24+01:00",
+ "generated": "2026-12-22T16:35:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 165,
+    "score": 161,
     "last": "2026-12-22"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-22",
-    "title": "Willekeurig per age in seven puzzle games, the youngest's free (flags '<game>-willekeurig', 'test')"
+    "title": "Zo zit dat / That's How: explainer cards on the Boekenplank (flag uitleg, 'test')"
    },
    "in_flight": [
     {
@@ -29,6 +29,56 @@
      "stage": "proposed"
     }
    ]
+  },
+  {
+   "name": "homelab",
+   "public": true,
+   "url": "https://github.com/MWest2020/homelab",
+   "activity": {
+    "score": 50,
+    "last": "2026-12-22"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-12-22",
+    "title": "lantri: identity from the verified ID token, roles per workspace (sha-ca7a643)"
+   },
+   "in_flight": [],
+   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
+   "phases": [
+    {
+     "id": "gitops",
+     "name": "Cluster and GitOps",
+     "summary": "three nodes, ArgoCD, certificates, tunnels",
+     "state": "past"
+    },
+    {
+     "id": "ha",
+     "name": "High availability",
+     "summary": "losing one node loses no data and no service",
+     "state": "current"
+    },
+    {
+     "id": "hardened",
+     "name": "Hardened",
+     "summary": "backups proven, secrets rotated, monitoring that pages",
+     "state": "next"
+    }
+   ],
+   "phase": "High availability",
+   "progress": {
+    "done": 5,
+    "total": 6
+   },
+   "gap": [
+    {
+     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 10 Dec 2026: node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
+     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
+     "doing": false
+    }
+   ],
+   "gap_more": 0,
+   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
   },
   {
    "name": "wordsworth",
@@ -122,61 +172,11 @@
    "roadmap_url": "https://github.com/MWest2020/wordsworth/blob/main/docs/reference/roadmap.yml"
   },
   {
-   "name": "homelab",
-   "public": true,
-   "url": "https://github.com/MWest2020/homelab",
-   "activity": {
-    "score": 47,
-    "last": "2026-12-22"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-12-22",
-    "title": "lantri: image sha-c7ccfff (evaluation committed, triage-3 prompts)"
-   },
-   "in_flight": [],
-   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
-   "phases": [
-    {
-     "id": "gitops",
-     "name": "Cluster and GitOps",
-     "summary": "three nodes, ArgoCD, certificates, tunnels",
-     "state": "past"
-    },
-    {
-     "id": "ha",
-     "name": "High availability",
-     "summary": "losing one node loses no data and no service",
-     "state": "current"
-    },
-    {
-     "id": "hardened",
-     "name": "Hardened",
-     "summary": "backups proven, secrets rotated, monitoring that pages",
-     "state": "next"
-    }
-   ],
-   "phase": "High availability",
-   "progress": {
-    "done": 5,
-    "total": 6
-   },
-   "gap": [
-    {
-     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 10 Dec 2026: node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
-     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
-     "doing": false
-    }
-   ],
-   "gap_more": 0,
-   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
-  },
-  {
    "name": "nines",
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 45,
+    "score": 41,
     "last": "2026-12-22"
    },
    "recent": {
