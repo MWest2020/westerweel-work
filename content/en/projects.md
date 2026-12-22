@@ -28,16 +28,18 @@ fail-closed on any doubt.
 
 ## Bazibo — games without ads
 
-44 games for kids from about 3 to 10, without ads and without tracking.
+More than 50 games for kids aged 3 and up, without ads and without tracking.
 New in December: Planets, Feelings, the Dutch provinces as a map puzzle and
 Colour Fair for two. Also telling time, letters, puzzles, board games,
-colouring pages, dress-up and music. English, Dutch and German.
+colouring pages, dress-up and music. In English, Dutch, German, French
+and Spanish (French and Spanish still without the word games).
 
-No account, no server, no cookies. Progress stays on the device itself.
-Every game has a free part; for one euro, once, you get everything. The
+No account, no cookies. Progress stays on the device itself; only a code
+entered for the full version is counted, once
+([privacy statement](https://bazibo.nl/en/privacy/)). Every game has a free part; for one euro, once, you get everything. The
 story behind it: [Your kid is not a data cow](/en/posts/2026-11-09-your-kid-is-not-a-data-cow/).
 
-- **Play:** [bazibo.nl](https://bazibo.nl) or [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo)
+- **Play:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo) or the [App Store](https://apps.apple.com/app/id6842174422)
 - **Code:** [github.com/MWest2020/bazibo](https://github.com/MWest2020/bazibo) (MIT)
 - **Press:** [press kit](/en/bazibo-press/)
 

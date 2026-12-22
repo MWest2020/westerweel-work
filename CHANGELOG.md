@@ -5,6 +5,7 @@ All notable changes to this site. Dates are `YYYY-MM-DD`.
 ## 2026-12-22 (Bazibo: perspagina, App Store en vijf talen)
 
 - Perspagina (NL + EN): meer dan 50 spelletjes, vanaf 3 jaar, vijf talen, link naar de App Store en de nieuwe spelletjes van december. Bij privacy staat dat een ingevulde code één keer wordt geteld, met een link naar de privacyverklaring van Bazibo. De regel over de grootte is weg: die klopt niet meer.
+- Projectenpagina (NL + EN): de Bazibo-alinea noemt dezelfde aantallen, talen en de App Store. "Geen server" is vervangen door de code die één keer wordt geteld.
 
 ## 2026-12-09 (Bazibo: perspagina bijgewerkt)
 

@@ -28,17 +28,19 @@ Transit; fail-closed bij elke twijfel.
 
 ## Bazibo — spelletjes zonder reclame
 
-44 spelletjes voor kinderen van een jaar of 3 tot 10, zonder reclame en
+Meer dan 50 spelletjes voor kinderen vanaf 3 jaar, zonder reclame en
 zonder tracking. Nieuw in december: Planeten, Gevoelens, de provincies als
 kaartpuzzel en Kleurenkermis met z'n tweeën. Verder klok kijken, letters,
-puzzels, bordspellen, kleurplaten, aankleden en muziek. Nederlands, Engels
-en Duits.
+puzzels, bordspellen, kleurplaten, aankleden en muziek. In het Nederlands,
+Engels, Duits, Frans en Spaans (in het Frans en Spaans nog zonder de
+woordspelletjes).
 
-Geen account, geen server, geen cookies. De voortgang staat op het toestel
-zelf. Elk spel heeft een gratis stuk; voor één euro, eenmalig, krijg je
+Geen account, geen cookies. De voortgang staat op het toestel zelf; alleen
+een ingevulde code voor de volledige versie wordt één keer geteld
+([privacyverklaring](https://bazibo.nl/nl/privacy/)). Elk spel heeft een gratis stuk; voor één euro, eenmalig, krijg je
 alles. Het verhaal erachter: [Jouw kind is geen datakoe](/posts/2026-11-09-jouw-kind-is-geen-datakoe/).
 
-- **Spelen:** [bazibo.nl](https://bazibo.nl) of [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo)
+- **Spelen:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo) of de [App Store](https://apps.apple.com/nl/app/id6842174422)
 - **Code:** [github.com/MWest2020/bazibo](https://github.com/MWest2020/bazibo) (MIT)
 - **Pers:** [perspagina](/bazibo-pers/)
 
