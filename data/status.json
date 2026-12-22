@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:37:24+01:00",
+ "generated": "2026-12-23T00:38:05+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 142,
-    "last": "2026-12-22"
+    "score": 143,
+    "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-22",
-    "title": "Mark's visual check of 22 Dec: Code's help after a bump, Egeltje's spikes, Verhalen pictures (flags 'test')"
+    "date": "2026-12-23",
+    "title": "Glijhockey / Glide Hockey: air hockey for two on one screen or against gentle Bol (flag glijhockey, 'test')"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 54,
-    "last": "2026-12-22"
+    "score": 59,
+    "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-22",
-    "title": "keycloak: require PKCE (S256) for client lantri"
+    "date": "2026-12-23",
+    "title": "lantri: image sha-40461b2 (site mock labels)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
