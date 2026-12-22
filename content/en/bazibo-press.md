@@ -1,18 +1,18 @@
 ---
 title: "Bazibo — press kit"
 translationKey: "bazibo-pers"
-summary: "Press kit for Bazibo, ad-free games for kids aged 3 to 10: the story, the facts, screenshots and contact."
+summary: "Press kit for Bazibo, ad-free games for kids aged 3 and up: the story, the facts, screenshots and contact."
 ShowReadingTime: false
 ---
 
-**Bazibo** is a collection of 44 games for children aged 3 to 10, with no
-ads, no tracking and no account, in English, Dutch and German. It was made by
-Mark Westerweel, a Dutch site reliability engineer and father, after his son
+**Bazibo** is a collection of more than 50 games for children aged 3 and
+up, with no ads, no tracking and no account, in English, Dutch, German, French
+and Spanish. It was made by Mark Westerweel, a Dutch site reliability engineer and father, after his son
 ran into frightening ads in a free bubble-shooter game.
 
 - **Play / download:** [bazibo.nl](https://bazibo.nl) ·
   [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo) ·
-  App Store: waiting on Apple (see Platforms)
+  [App Store](https://apps.apple.com/app/id6842174422)
 - **Contact:** Mark Westerweel · [mark@westerweel.work](mailto:mark@westerweel.work) ·
   +31 6 46 38 24 93 (Netherlands, CET)
 
@@ -29,11 +29,12 @@ ran into frightening ads in a free bubble-shooter game.
   pictures.
 - **Colour Fair for two:** two children on one tablet, each at their own
   side; in the race each child gets a question of their own.
-- **German:** since 8 December Bazibo also plays in German (Settings ›
-  Language › Deutsch; a German device gets it by itself). The word games
-  follow later.
+- **App Store:** Bazibo is now in the App Store too, for iPhone and iPad.
+- **German, French and Spanish:** Bazibo now plays in five languages
+  (Settings › Language). The word games in French and Spanish follow later.
 
-Also new since early December: Word Search, a picture crossword and Dress Up.
+Also new since early December: Times Tables, Code, Connect the Dots, Grow
+Tiles, Rubber Band Board, Word Search, a picture crossword and Dress Up.
 
 ## The story
 
@@ -46,7 +47,7 @@ So he built an alternative himself. Bazibo started as one game and grew
 into a set of calm, educational games: telling time, letters, planets,
 feelings, the provinces, sorting the rubbish, a little shop, puzzles, classic
 board games such as *Tigers and Goats* from Nepal, colouring pages, dress-up
-and music. His son is the main tester, can now tell the time on the hour and
+and music. His son is the main user, can now tell the time on the hour and
 half hour, and thinks his father's job is making games for him.
 
 Mark builds Bazibo largely with AI agents that run on his own hardware at
@@ -57,14 +58,13 @@ home. The longer version, in his own words:
 
 | | |
 |---|---|
-| What | 44 games: learning, puzzles, board games, creative, action |
-| Ages | 3 to 10 |
-| Languages | English, Dutch and German (German since 8 December 2026; the word games still in English and Dutch) |
+| What | More than 50 games: learning, stories, puzzles, board games, creative, action |
+| Ages | 3 and up |
+| Languages | English, Dutch, German, French and Spanish (French and Spanish still without the word games) |
 | Price | Every game has a free part; everything for **€1, once**. No subscription, no in-app ads |
-| Privacy | No ads, no analytics, no trackers, no account, no cookies. Progress stays on the device |
-| Offline | Works without internet: the Android app always, bazibo.nl after the first visit |
-| Size | About 5 MB, no ad or analytics SDKs |
-| Platforms | Browser ([bazibo.nl](https://bazibo.nl)), also on iPhone and iPad. Android: [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo), version 1.17; the newest games come to bazibo.nl first and reach Android with the next update. iPhone and iPad: not in the Dutch App Store yet; Apple first checks the seller's details, which the EU requires (Digital Services Act) |
+| Privacy | No ads, no analytics, no trackers, no account, no cookies. Progress stays on the device. Only a code entered for the full version is counted, once ([privacy statement](https://bazibo.nl/en/privacy/)) |
+| Offline | Works without internet: the app always, bazibo.nl after the first visit |
+| Platforms | Browser ([bazibo.nl](https://bazibo.nl)), Android ([Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo)), iPhone and iPad ([App Store](https://apps.apple.com/app/id6842174422)) |
 | Source | Open source, MIT licence: [github.com/MWest2020/bazibo](https://github.com/MWest2020/bazibo) |
 | Name | *Bāzi* is Farsi for "game"; the little gazebo in the logo rhymes with it |
 | Made in | West-Friesland, the Netherlands |

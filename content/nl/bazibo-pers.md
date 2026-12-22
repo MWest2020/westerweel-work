@@ -1,18 +1,18 @@
 ---
 title: "Bazibo — perspagina"
 translationKey: "bazibo-pers"
-summary: "Persinformatie over Bazibo, spelletjes zonder reclame voor kinderen van 3 tot 10: het verhaal, de feiten, screenshots en contact."
+summary: "Persinformatie over Bazibo, spelletjes zonder reclame voor kinderen vanaf 3 jaar: het verhaal, de feiten, screenshots en contact."
 ShowReadingTime: false
 ---
 
-**Bazibo** is een verzameling van 44 spelletjes voor kinderen van 3 tot 10
-jaar, zonder reclame, zonder tracking en zonder account, in het Nederlands,
-Engels en Duits. Mark Westerweel, SRE-engineer en vader uit West-Friesland,
+**Bazibo** is een verzameling van meer dan 50 spelletjes voor kinderen
+vanaf 3 jaar, zonder reclame, zonder tracking en zonder account, in het
+Nederlands, Engels, Duits, Frans en Spaans. Mark Westerweel, SRE-engineer en vader uit West-Friesland,
 maakte het nadat zijn zoon enge reclames zag in een gratis bubbelspel.
 
 - **Spelen / downloaden:** [bazibo.nl](https://bazibo.nl) ·
   [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo) ·
-  App Store: wacht op Apple (zie Platforms)
+  [App Store](https://apps.apple.com/nl/app/id6842174422)
 - **Contact:** Mark Westerweel · [mark@westerweel.work](mailto:mark@westerweel.work) ·
   06 46 38 24 93
 
@@ -28,12 +28,12 @@ maakte het nadat zijn zoon enge reclames zag in een gratis bubbelspel.
   puzzel, met een weetje per provincie; de jongsten puzzelen met plaatjes.
 - **Kleurenkermis met z'n tweeën:** twee kinderen op één tablet, elk aan een
   eigen kant; in de wedstrijd krijgt elk kind een eigen vraag.
-- **Duits:** sinds 8 december speelt Bazibo ook in het Duits (Instellingen ›
-  Taal › Deutsch; een Duitstalig toestel krijgt het vanzelf). De
-  woordspelletjes volgen nog.
+- **App Store:** Bazibo staat nu ook in de App Store, voor iPhone en iPad.
+- **Duits, Frans en Spaans:** Bazibo speelt nu in vijf talen (Instellingen ›
+  Taal). In het Frans en Spaans volgen de woordspelletjes nog.
 
-Ook nieuw sinds begin december: Woordzoeker, een Zweedse puzzel met plaatjes
-en Aankleden.
+Ook nieuw sinds begin december: Tafels, Code, Verbind de puntjes, Groeitegels,
+Elastiekjesbord, Woordzoeker, een Zweedse puzzel met plaatjes en Aankleden.
 
 ## Het verhaal
 
@@ -46,7 +46,7 @@ Dus bouwde hij zelf een alternatief. Bazibo begon als één spel en groeide
 uit tot rustige, leerzame spelletjes: klokkijken, letters, planeten,
 gevoelens, de provincies, afval sorteren, een winkeltje, puzzels,
 bordspellen zoals *Tijgers en geitjes* uit Nepal, kleurplaten, aankleden en
-muziek. Zijn zoon is de belangrijkste tester, kan nu zelf klokkijken op hele
+muziek. Zijn zoon is de belangrijkste gebruiker, kan nu zelf klokkijken op hele
 en halve uren, en denkt dat zijn vader als werk spelletjes voor hem maakt.
 
 Mark bouwt Bazibo grotendeels met AI-agents die thuis op zijn eigen
@@ -57,14 +57,13 @@ hardware draaien. Het langere verhaal:
 
 | | |
 |---|---|
-| Wat | 44 spelletjes: leren, puzzels, bordspellen, creatief, actie |
-| Leeftijd | 3 tot 10 jaar |
-| Talen | Nederlands, Engels en Duits (Duits sinds 8 december 2026; de woordspelletjes nog in het Nederlands en Engels) |
+| Wat | Meer dan 50 spelletjes: leren, verhalen, puzzels, bordspellen, creatief, actie |
+| Leeftijd | Vanaf 3 jaar |
+| Talen | Nederlands, Engels, Duits, Frans en Spaans (in het Frans en Spaans nog zonder de woordspelletjes) |
 | Prijs | Elk spel heeft een gratis deel; alles voor **€1, eenmalig**. Geen abonnement, geen reclame |
-| Privacy | Geen reclame, geen analytics, geen trackers, geen account, geen cookies. Voortgang blijft op het toestel |
-| Offline | Werkt zonder internet: de Android-app altijd, bazibo.nl na het eerste bezoek |
-| Grootte | Ongeveer 5 MB, zonder reclame- of analytics-SDK's |
-| Platforms | Browser ([bazibo.nl](https://bazibo.nl)), ook op iPhone en iPad. Android: [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo), versie 1.17; de nieuwste spelletjes staan eerst op bazibo.nl en komen met de volgende Android-update. iPhone en iPad: nog niet in de Nederlandse App Store; Apple controleert eerst de gegevens van de aanbieder, wat in de EU verplicht is (Digital Services Act) |
+| Privacy | Geen reclame, geen analytics, geen trackers, geen account, geen cookies. Voortgang blijft op het toestel. Alleen een ingevulde code voor de volledige versie wordt één keer geteld ([privacyverklaring](https://bazibo.nl/nl/privacy/)) |
+| Offline | Werkt zonder internet: de app altijd, bazibo.nl na het eerste bezoek |
+| Platforms | Browser ([bazibo.nl](https://bazibo.nl)), Android ([Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo)), iPhone en iPad ([App Store](https://apps.apple.com/nl/app/id6842174422)) |
 | Broncode | Open source, MIT-licentie: [github.com/MWest2020/bazibo](https://github.com/MWest2020/bazibo) |
 | Naam | *Bāzi* is Farsi voor "spel"; het prieeltje (gazebo) in het logo rijmt erop |
 | Gemaakt in | West-Friesland |

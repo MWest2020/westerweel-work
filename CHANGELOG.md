@@ -2,6 +2,10 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-22 (Bazibo: perspagina, App Store en vijf talen)
+
+- Perspagina (NL + EN): meer dan 50 spelletjes, vanaf 3 jaar, vijf talen, link naar de App Store en de nieuwe spelletjes van december. Bij privacy staat dat een ingevulde code één keer wordt geteld, met een link naar de privacyverklaring van Bazibo. De regel over de grootte is weg: die klopt niet meer.
+
 ## 2026-12-09 (Bazibo: perspagina bijgewerkt)
 
 - Perspagina (NL + EN) op Marks mail van 8 december ("Pers-pagina aub up to date houden met info en screenshots. ik zie oude plaatjes en de bubbleshooter is al lang niet meer een trekpleister"): 44 spelletjes, een blok "Nieuw in december" (Planeten, Gevoelens, Kaartpuzzel met de provincies, Kleurenkermis met z'n tweeën, Duits), talen NL/EN/DE, offline, ongeveer 5 MB, Android 1.17 op Google Play (de nieuwste spelletjes eerst op bazibo.nl), en eerlijk over iOS: nog niet in de Nederlandse App Store, Apple controleert eerst de aanbieder (DSA).
