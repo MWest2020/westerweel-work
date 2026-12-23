@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:38:05+01:00",
+ "generated": "2026-12-23T02:38:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 143,
+    "score": 140,
     "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-23",
-    "title": "Glijhockey / Glide Hockey: air hockey for two on one screen or against gentle Bol (flag glijhockey, 'test')"
+    "title": "Voice 2027: plan for a guiding voice, the Dutch voice bake-off, check.py --dir"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 59,
+    "score": 61,
     "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-23",
-    "title": "lantri: image sha-40461b2 (site mock labels)"
+    "title": "lantri: product site rebuilt as a real product page (sha-d1f7c3c)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -176,7 +176,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 41,
+    "score": 37,
     "last": "2026-12-22"
    },
    "recent": {
