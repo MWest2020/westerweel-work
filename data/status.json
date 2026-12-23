@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T06:39:24+01:00",
+ "generated": "2026-12-23T10:34:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 141,
+    "score": 139,
     "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-23",
-    "title": "Roadmap: Verhalen pictures on a second look live (23 Dec 2026)"
+    "title": "Roadmap: iOS 1.20.1 live in the App Store; what Mark chose from the designs of 22 Dec"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 61,
+    "score": 63,
     "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-23",
-    "title": "lantri: product site rebuilt as a real product page (sha-d1f7c3c)"
+    "title": "roadmap: worker disk usage on 23 Dec, Keycloak groups claim and PKCE for lantri"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -72,7 +72,7 @@
    },
    "gap": [
     {
-     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 10 Dec 2026: node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
+     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 23 Dec 2026: node-01 83%, node-02 79%, node-03 79%; on 10 Dec node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
      "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
      "doing": false
     }
@@ -85,13 +85,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 49,
-    "last": "2026-12-22"
+    "score": 57,
+    "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-22",
-    "title": "openspec: archive console-share-service"
+    "date": "2026-12-23",
+    "title": "roadmap: 7 Jan readiness evidence"
    },
    "in_flight": [
     {
@@ -148,27 +148,27 @@
    ],
    "phase": "Pilot: Gooise Meren",
    "progress": {
-    "done": 6,
+    "done": 7,
     "total": 11
    },
    "gap": [
     {
-     "item": "No untokenised names left (names with particles like ter, van der): the reprocess with a count-only check is built (#449) and deployed (homelab#58); the run over the dossier is next",
-     "url": "https://github.com/MWest2020/wordsworth/pull/449",
-     "doing": false
+     "item": "Share from the console with layered anonymisation: proposals #439/#440 merged, PDF views built (#436); Mark decided the design (#416, #417, #444, defaults, 2026-11-14) and the read-gate proposal is merged (#446); the read gate is merged (#485); reveal now checks the grant first (#518 on the default of #487, in production since 2026-11-17, homelab d30c4fe); the share build split in three (#619, #631): share-recipient-read (a grant's recipient opens that document, \"Gedeeld met mij\"; #633, all four roles PASS, archived #635) and console-share-service (share and revoke under one share_id; #636, all four roles PASS, archived #637), both in production since 2026-12-22 (homelab 4cfa505, 15e1cba, factory deploys); next: console-share, the console on top (#629): its first build on 22 Dec ran out of budget and the hand-finished branch was superseded by the split (#632 closed); the architect failed it on 23 Dec on the spec delta and the missing listing/get, amended in #640, rebuilding (#627). For the demo a recipient account exists in Keycloak (sleutelgebruiker-demo, on no read list, placeholder address; credentials in OpenBao kv/homelab/wordsworth-demo-recipient)",
+     "url": "https://github.com/MWest2020/wordsworth/pull/633, https://github.com/MWest2020/wordsworth/pull/636, https://github.com/MWest2020/wordsworth/issues/629",
+     "doing": true
     },
     {
-     "item": "A redacted PDF for every reversible document in the dossier",
+     "item": "A redacted PDF for every reversible document in the dossier: 354 of 408 indexed documents have a current box map (22 Dec 2026); 54 do not, blocked by DATE_TIME 26, LOCATION 8, PERSON 6, EMAIL 5, ORGANIZATION 4, PHONE_NUMBER 1, and 4 without a recorded attempt",
      "url": "https://github.com/MWest2020/wordsworth/issues/259",
      "doing": false
     },
     {
-     "item": "Readable topics (named by the language model) and search that shows the matching passage (built in #433 and #432, in production since 2026-11-14 with homelab#58; label quality judged at the rehearsal)",
+     "item": "Readable topics (named by the language model) and search that shows the matching passage (built in #433 and #432, in production since 2026-11-14 with homelab#58). The labels were written over the Gooise Meren dossier on 22 Dec 2026 by llama3.2:3b: 17 seen, 17 labelled, 0 rejected, 0 failed, 2266 s (Job wordsworth-topic-labels-20261222); still open: Mark reads the 17 and renames the weak ones (three near-duplicates on asylum reception, two on meetings, a few odd names)",
      "url": "https://github.com/MWest2020/wordsworth/pull/433",
      "doing": false
     }
    ],
-   "gap_more": 2,
+   "gap_more": 1,
    "roadmap_url": "https://github.com/MWest2020/wordsworth/blob/main/docs/reference/roadmap.yml"
   },
   {
@@ -176,7 +176,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 33,
+    "score": 31,
     "last": "2026-12-22"
    },
    "recent": {
@@ -362,7 +362,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/ratatoskr",
    "activity": {
-    "score": 8,
+    "score": 6,
     "last": "2026-12-21"
    },
    "recent": {
