@@ -431,3 +431,55 @@ body.home .logo a::after {
   font-size: 0.9rem;
 }
 .post-content span.todo { padding: 0 0.4em; font-size: 0.85rem; }
+
+/* ---------- /code/ and /en/code/: one code for all our apps ------------
+   Same board language as /nu/: one bordered card per app, small mono tags,
+   no images, nothing from elsewhere. */
+
+.code-lead { font-size: 1.02rem; }
+.code-shape { color: var(--secondary); font-size: 0.9rem; }
+.code-apps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+.code-app {
+  border: 1px solid var(--westerweel-border);
+  border-left: 3px solid var(--westerweel-accent);
+  background: var(--westerweel-bg-elevated);
+  border-radius: 4px;
+  padding: 0.9rem 1rem 0.6rem;
+}
+.post-content .code-app h3 { margin: 0 0 0.35rem; font-size: 1.1rem; }
+.code-tag {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.4rem;
+  padding: 0 0.4rem;
+  font-size: 0.7rem;
+  font-weight: normal;
+  color: var(--westerweel-accent);
+  border: 1px solid var(--westerweel-accent);
+  border-radius: 3px;
+}
+.post-content .code-app p { margin: 0.35rem 0; }
+.code-what { color: var(--secondary); font-size: 0.9rem; }
+.code-links { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; font-size: 0.9rem; }
+.post-content .code-links a { box-shadow: none; }
+.code-links a::before { content: "→ "; color: var(--secondary); }
+.post-content .code-where {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 0.35rem 0.8rem;
+  margin: 0.7rem 0 0.4rem;
+  font-size: 0.88rem;
+}
+.post-content .code-where dt { color: var(--secondary); font-weight: normal; margin: 0; white-space: nowrap; }
+.post-content .code-where dd { margin: 0; padding: 0; }
+.code-where em { font-style: normal; color: var(--westerweel-accent); }
+.code-note { color: var(--secondary); font-size: 0.82rem; }
+@media (max-width: 480px) {
+  .post-content .code-where { grid-template-columns: 1fr; gap: 0; }
+  .post-content .code-where dd { margin-bottom: 0.5rem; }
+}

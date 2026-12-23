@@ -2,6 +2,11 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-23 (Eén code voor al onze apps)
+
+- Nieuwe pagina /code/ en /en/code/ (Mark, 23 december: "als mensen hun code opzoeken dan ook vermelden dat het bij andere apps te gebruiken is? En daar een page voor maken op westerweel.work?"): wat de Bazibo-code is, een kaart per app die de code echt neemt (Bazibo en Cortibo, met website, Google Play en App Store), waar je de code invult (letterlijke menupaden per platform), de apparatenregel (10 in Bazibo, 3 per andere app), wat te doen als hij niet werkt (hallo@bazibo.nl) en wat we bijhouden. Niet in het menu: de websites van Bazibo en Cortibo linken ernaar. Geen plaatjes, geen scripts, niets van anderen.
+- Stijl in `custom.css` (`.code-*`), zoals de kaarten op /nu/. Smoke test: beide pagina's, hreflang, geen inline stijl, niets van elders, alleen apps die de code nemen.
+
 ## 2026-12-22 (Bazibo: perspagina, App Store en vijf talen)
 
 - Perspagina (NL + EN): meer dan 50 spelletjes, vanaf 3 jaar, vijf talen, link naar de App Store en de nieuwe spelletjes van december. Bij privacy staat dat een ingevulde code één keer wordt geteld, met een link naar de privacyverklaring van Bazibo. De regel over de grootte is weg: die klopt niet meer.
