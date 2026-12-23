@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:36:24+01:00",
+ "generated": "2026-12-23T16:36:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 133,
+    "score": 136,
     "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-23",
-    "title": "Roadmap: iOS 1.20.1 live in the App Store; what Mark chose from the designs of 22 Dec"
+    "title": "Live: Glijhockey and Willekeurig per age in five more games (Mark, 23 Dec 2026)"
    },
    "in_flight": [
     {
@@ -35,7 +35,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 65,
+    "score": 63,
     "last": "2026-12-23"
    },
    "recent": {
@@ -177,12 +177,12 @@
    "url": "https://github.com/MWest2020/nines",
    "activity": {
     "score": 27,
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-22",
-    "title": "Saved games: three named slots behind the release flag saveSlots (off in production)"
+    "date": "2026-12-23",
+    "title": "Saved games live: saveSlots true in production (Mark: \"Nines saves aan.\")"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -334,13 +334,13 @@
    ],
    "phase": "Android",
    "progress": {
-    "done": 21,
-    "total": 25
+    "done": 22,
+    "total": 26
    },
    "gap": [
     {
-     "item": "Saved games on in production (saveSlots true in src/core/flags.json, the website and the apps' next version): waits on Mark's go after trying the hints preview; cloud save stays a separate decision (cloudSave, privacy)",
-     "url": "https://github.com/MWest2020/nines/blob/main/docs/how-to/preview.md",
+     "item": "Saved games in the Android and iOS apps: they carry saveSlots from flags.json with their next store build (a Play release needs Mark's word; iOS waits on his App Store Connect steps)",
+     "url": "https://github.com/MWest2020/nines/blob/main/src/core/flags.json",
      "doing": false
     },
     {
