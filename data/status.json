@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:36:25+01:00",
+ "generated": "2026-12-23T20:36:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 136,
+    "score": 133,
     "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-23",
-    "title": "Live: Glijhockey and Willekeurig per age in five more games (Mark, 23 Dec 2026)"
+    "title": "Roadmap, social and store: Glijhockey and Willekeurig live; Android 1.21.0 to Google Play (23 Dec 2026)"
    },
    "in_flight": [
     {
@@ -176,13 +176,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 27,
+    "score": 29,
     "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-23",
-    "title": "Saved games live: saveSlots true in production (Mark: \"Nines saves aan.\")"
+    "title": "The menu grouped behind the release flag menuGroups (off in production)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
@@ -334,10 +334,15 @@
    ],
    "phase": "Android",
    "progress": {
-    "done": 22,
-    "total": 26
+    "done": 23,
+    "total": 28
    },
    "gap": [
+    {
+     "item": "The grouped menu on in production (menuGroups true in src/core/flags.json): waits on Mark's decision after trying the hints preview",
+     "url": "https://github.com/MWest2020/nines/blob/main/docs/how-to/preview.md",
+     "doing": false
+    },
     {
      "item": "Saved games in the Android and iOS apps: they carry saveSlots from flags.json with their next store build (a Play release needs Mark's word; iOS waits on his App Store Connect steps)",
      "url": "https://github.com/MWest2020/nines/blob/main/src/core/flags.json",
@@ -347,14 +352,9 @@
      "item": "Progress transfer on a real Android phone: Export progress opens the system save-as screen and writes the file; Import file and QR from a picture read through the file chooser; Scan QR codes asks for the camera once, scans, and falls back after a no",
      "url": "https://github.com/MWest2020/nines/issues/20",
      "doing": false
-    },
-    {
-     "item": "Google Play's new product requirements (mail of 9 Dec 2026, deadline 15 Feb 2027): DEX 8.48 MB in vc10, under the 10 MB limit, so no R8 needed; no government seals in the app or listing; memory (RSS plus swap, bitmaps, below the P90 thresholds): the Play Developer Reporting API is on (10 Dec 2026) but Android vitals has no Nines data yet (too few users; 0 rows for memory, crash, ANR and LMK); re-check before 15 Feb 2027 (Bazibo, same WebView stack, measures 156 MB against a 1.00 GB threshold)",
-     "url": "https://github.com/MWest2020/bazibo/issues/297#issuecomment-7580676008",
-     "doing": false
     }
    ],
-   "gap_more": 1,
+   "gap_more": 2,
    "roadmap_url": "https://github.com/MWest2020/nines/blob/main/docs/reference/roadmap.yml"
   },
   {
