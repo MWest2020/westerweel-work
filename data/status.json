@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:36:25+01:00",
+ "generated": "2026-12-23T22:37:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 133,
+    "score": 134,
     "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-23",
-    "title": "Roadmap, social and store: Glijhockey and Willekeurig live; Android 1.21.0 to Google Play (23 Dec 2026)"
+    "title": "One code, said plainly: \"Deze code werkt ook in onze andere apps\" (flag code-andere-apps, test)"
    },
    "in_flight": [
     {
@@ -85,7 +85,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 61,
+    "score": 62,
     "last": "2026-12-23"
    },
    "recent": {
