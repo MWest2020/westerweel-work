@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T02:38:24+01:00",
+ "generated": "2026-12-23T06:39:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 140,
+    "score": 141,
     "last": "2026-12-23"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-23",
-    "title": "Voice 2027: plan for a guiding voice, the Dutch voice bake-off, check.py --dir"
+    "title": "Roadmap: Verhalen pictures on a second look live (23 Dec 2026)"
    },
    "in_flight": [
     {
@@ -176,7 +176,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 37,
+    "score": 33,
     "last": "2026-12-22"
    },
    "recent": {
