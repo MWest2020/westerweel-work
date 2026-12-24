@@ -8,7 +8,7 @@ ShowToc: false
 ShowBreadCrumbs: false
 ---
 
-<p class="code-lead">Heb je de volledige versie van Bazibo op de website gekocht? Dan heb je een <strong>Bazibo-code</strong>. Eén keer €1, geen abonnement. Dezelfde code opent ook de volledige versie van onze andere apps.</p>
+<p class="code-lead">Heb je de volledige versie van Bazibo op de website gekocht? Dan heb je een <strong>Bazibo-code</strong>. Eén keer €1, geen abonnement. Deze code werkt in meerdere apps van ons: hieronder zie je welke.</p>
 
 <p class="code-shape">De code begint met <code>BZB1.</code> en is 114 tekens lang. Hij staat in de mail die je na het betalen kreeg, met een link en een QR-code, en op de pagina die je na het betalen zag.</p>
 
@@ -51,7 +51,7 @@ ShowBreadCrumbs: false
 ## Op hoeveel apparaten
 
 - In **Bazibo** werkt een code op **10 apparaten**: browsers en apps samen.
-- In elk van onze **andere apps**, zoals Cortibo, op **3 apparaten** per app.
+- In elk van onze **andere apps** op **3 apparaten** per app.
 - Een code die op 50 apparaten in totaal is gebruikt, zetten we uit. Zo blijft één code van één gezin.
 
 Nieuw toestel en zit je aan het maximum? Mail ons, dan helpen we.

@@ -8,7 +8,7 @@ ShowToc: false
 ShowBreadCrumbs: false
 ---
 
-<p class="code-lead">Did you buy Bazibo's full version on the website? Then you have a <strong>Bazibo code</strong>. €1 once, no subscription. The same code also opens the full version of our other apps.</p>
+<p class="code-lead">Did you buy Bazibo's full version on the website? Then you have a <strong>Bazibo code</strong>. €1 once, no subscription. This code works in several of our apps: you can see which ones below.</p>
 
 <p class="code-shape">The code starts with <code>BZB1.</code> and is 114 characters long. It is in the email you got after paying, with a link and a QR code, and on the page you saw after paying.</p>
 
@@ -51,7 +51,7 @@ ShowBreadCrumbs: false
 ## On how many devices
 
 - In **Bazibo** a code works on **10 devices**: browsers and apps together.
-- In each of our **other apps**, such as Cortibo, on **3 devices** per app.
+- In each of our **other apps**, on **3 devices** per app.
 - A code used on 50 devices in all is switched off. That keeps one code to one family.
 
 A new device and you have reached the limit? Email us and we will help.

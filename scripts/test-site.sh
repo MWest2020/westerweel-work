@@ -160,7 +160,10 @@ for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
   assert_not_grep "$f" 'style=' "no inline style on ${f#"$PUBLIC_DIR"/} (site CSP)"
   assert_not_grep "$f" '<img|<iframe|src=https?://' "nothing loaded from elsewhere on ${f#"$PUBLIC_DIR"/}"
   assert_not_grep "$f" 'Nines|Zirabo' "only apps that take the code on ${f#"$PUBLIC_DIR"/}"
+  assert_not_grep "$f" 'zoals Cortibo|such as Cortibo' "no single app as an example on ${f#"$PUBLIC_DIR"/} (Mark, 24 Dec 2026)"
 done
+assert_grep "$PUBLIC_DIR/code/index.html"    'Deze code werkt in meerdere apps van ons' "NL lead: several apps"
+assert_grep "$PUBLIC_DIR/en/code/index.html" 'This code works in several of our apps' "EN lead: several apps"
 
 echo "==> every content file declares translationKey"
 missing_tk_count=0
