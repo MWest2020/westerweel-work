@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:37:31+01:00",
+ "generated": "2026-12-24T02:38:13+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 138,
+    "score": 141,
     "last": "2026-12-24"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-24",
-    "title": "Store: iOS 1.21.1 texts, release notes and App Store screenshots (store listing check, 23 Dec 2026)"
+    "title": "Live: Voorlezen as an option, off by default; Nathalie's CC BY credit (Mark, 23 Dec 2026: \"top. dan een post en het optioneel maken\")"
    },
    "in_flight": [
     {
@@ -122,13 +122,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 61,
-    "last": "2026-12-23"
+    "score": 59,
+    "last": "2026-12-24"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-23",
-    "title": "wordsworth: deploy c04d2e3 (share issuer check first)"
+    "date": "2026-12-24",
+    "title": "lantri: product site in six pages per language (sha-3adedc8)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -172,7 +172,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 32,
+    "score": 30,
     "last": "2026-12-24"
    },
    "recent": {
