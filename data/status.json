@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T04:38:19+01:00",
+ "generated": "2026-12-24T08:37:32+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 143,
+    "score": 145,
     "last": "2026-12-24"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-24",
-    "title": "One code, no single app named: \"Deze code werkt in meerdere apps van ons\" + Over Bazibo block (flag code-andere-apps)"
+    "title": "Roadmap: Zoek de verschillen and Voorlezen live; iOS 1.21.1 live (24 Dec 2026)"
    },
    "in_flight": [
     {
@@ -122,7 +122,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 59,
+    "score": 57,
     "last": "2026-12-24"
    },
    "recent": {
