@@ -68,4 +68,4 @@ Bought through Google Play or the App Store? That purchase works in that app, on
 
 ## What we keep
 
-Bazibo counts a code once per device at our server: only the code and a random device number the app makes itself. No account, no name and nothing about your child. Cortibo checks the code on your own device. This page sets no cookies and loads nothing from anyone else.
+Bazibo and the cortibo.nl website count a code once per device at our server: only the code and a random device number the app or website makes itself. No account, no name and nothing about your child. The Cortibo apps for Android, iPhone and iPad do not count yet: they only check the code on your own device. This page sets no cookies and loads nothing from anyone else.

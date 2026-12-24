@@ -164,6 +164,10 @@ for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
 done
 assert_grep "$PUBLIC_DIR/code/index.html"    'Deze code werkt in meerdere apps van ons' "NL lead: several apps"
 assert_grep "$PUBLIC_DIR/en/code/index.html" 'This code works in several of our apps' "EN lead: several apps"
+assert_grep "$PUBLIC_DIR/code/index.html"    'Bazibo en de website cortibo.nl tellen een code' "NL keep: cortibo.nl counts"
+assert_grep "$PUBLIC_DIR/en/code/index.html" 'Bazibo and the cortibo.nl website count a code' "EN keep: cortibo.nl counts"
+assert_grep "$PUBLIC_DIR/code/index.html"    'De Cortibo-apps voor Android, iPhone en iPad tellen nog niet mee' "NL keep: Cortibo apps not yet"
+assert_grep "$PUBLIC_DIR/en/code/index.html" 'The Cortibo apps for Android, iPhone and iPad do not count yet' "EN keep: Cortibo apps not yet"
 
 echo "==> every content file declares translationKey"
 missing_tk_count=0
