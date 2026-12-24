@@ -2,6 +2,10 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-24 (/code/: cortibo.nl telt een code)
+
+- /code/ en /en/code/, "Wat we bijhouden": de website cortibo.nl telt een code nu één keer per apparaat bij onze server, net als Bazibo (Cortibo #98, live 24 december). De Cortibo-apps voor Android, iPhone en iPad tellen nog niet mee: die controleren de code alleen op het toestel. Smoke test controleert beide zinnen.
+
 ## 2026-12-23 (Eén code voor al onze apps)
 
 - Nieuwe pagina /code/ en /en/code/ (Mark, 23 december: "als mensen hun code opzoeken dan ook vermelden dat het bij andere apps te gebruiken is? En daar een page voor maken op westerweel.work?"): wat de Bazibo-code is, een kaart per app die de code echt neemt (Bazibo en Cortibo, met website, Google Play en App Store), waar je de code invult (letterlijke menupaden per platform), de apparatenregel (10 in Bazibo, 3 per andere app), wat te doen als hij niet werkt (hallo@bazibo.nl) en wat we bijhouden. Niet in het menu: de websites van Bazibo en Cortibo linken ernaar. Geen plaatjes, geen scripts, niets van anderen.

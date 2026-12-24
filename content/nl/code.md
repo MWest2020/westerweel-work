@@ -68,4 +68,4 @@ Gekocht via Google Play of de App Store? Die aankoop werkt in die app, op elk to
 
 ## Wat we bijhouden
 
-Bazibo telt een code één keer per apparaat bij onze server: alleen de code en een willekeurig apparaatnummer dat de app zelf maakt. Geen account, geen naam en niets over je kind. Cortibo controleert de code op je eigen toestel. Deze pagina zet geen cookies en laadt niets van anderen.
+Bazibo en de website cortibo.nl tellen een code één keer per apparaat bij onze server: alleen de code en een willekeurig apparaatnummer dat de app of website zelf maakt. Geen account, geen naam en niets over je kind. De Cortibo-apps voor Android, iPhone en iPad tellen nog niet mee: die controleren de code alleen op je eigen toestel. Deze pagina zet geen cookies en laadt niets van anderen.
