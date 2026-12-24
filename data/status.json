@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T02:38:13+01:00",
+ "generated": "2026-12-24T04:38:19+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 141,
+    "score": 143,
     "last": "2026-12-24"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-24",
-    "title": "Live: Voorlezen as an option, off by default; Nathalie's CC BY credit (Mark, 23 Dec 2026: \"top. dan een post en het optioneel maken\")"
+    "title": "One code, no single app named: \"Deze code werkt in meerdere apps van ons\" + Over Bazibo block (flag code-andere-apps)"
    },
    "in_flight": [
     {
