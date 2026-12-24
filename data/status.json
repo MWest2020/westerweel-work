@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:38:24+01:00",
+ "generated": "2026-12-24T14:39:01+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 141,
+    "score": 143,
     "last": "2026-12-24"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-24",
-    "title": "Mijn code: a tile in Voor ouders with the device's own full-version code (flag code-andere-apps)"
+    "title": "CI smoke in nine shards; Kleurenwind: no white wedge on a sharp back-and-forth swipe"
    },
    "in_flight": [
     {
@@ -122,13 +122,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 56,
+    "score": 59,
     "last": "2026-12-24"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-24",
-    "title": "lantri: product site in six pages per language (sha-3adedc8)"
+    "title": "netnl: one-code line in the code mail on (MAIL_ALL_APPS=1, image sha-b7b1a7a); cortibo.nl may count a code"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -172,7 +172,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 22,
+    "score": 20,
     "last": "2026-12-24"
    },
    "recent": {
