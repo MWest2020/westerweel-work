@@ -2,6 +2,10 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-26 (/code/: alleen welke apps)
+
+- /code/ en /en/code/ op Marks mail van 25 december ("Op de /code moet enkel staan welke apps beschikbaar zijn met een bestaande code. Geen nummers noemen."): de pagina noemt nu alleen de apps waarin een bestaande code werkt (Bazibo en Cortibo, elk met een korte regel en de links naar website, Google Play en App Store) en een regel voor vragen (hallo@bazibo.nl). Weg: de prijs, de vorm van de code, de menupaden met versienummers, de apparatenregel, "In een app gekocht?", "Werkt je code niet?" en "Wat we bijhouden". Nieuwe titel "Waar je code werkt" / "Where your code works". Smoke test controleert dat geen prijs, aantal apparaten of koopwoord terugkomt.
+
 ## 2026-12-24 (/code/: cortibo.nl telt een code)
 
 - /code/ en /en/code/, "Wat we bijhouden": de website cortibo.nl telt een code nu één keer per apparaat bij onze server, net als Bazibo (Cortibo #98, live 24 december). De Cortibo-apps voor Android, iPhone en iPad tellen nog niet mee: die controleren de code alleen op het toestel. Smoke test controleert beide zinnen.

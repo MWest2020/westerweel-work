@@ -164,10 +164,10 @@ for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
 done
 assert_grep "$PUBLIC_DIR/code/index.html"    'Deze code werkt in meerdere apps van ons' "NL lead: several apps"
 assert_grep "$PUBLIC_DIR/en/code/index.html" 'This code works in several of our apps' "EN lead: several apps"
-assert_grep "$PUBLIC_DIR/code/index.html"    'Bazibo en de website cortibo.nl tellen een code' "NL keep: cortibo.nl counts"
-assert_grep "$PUBLIC_DIR/en/code/index.html" 'Bazibo and the cortibo.nl website count a code' "EN keep: cortibo.nl counts"
-assert_grep "$PUBLIC_DIR/code/index.html"    'De Cortibo-apps voor Android, iPhone en iPad tellen nog niet mee' "NL keep: Cortibo apps not yet"
-assert_grep "$PUBLIC_DIR/en/code/index.html" 'The Cortibo apps for Android, iPhone and iPad do not count yet' "EN keep: Cortibo apps not yet"
+for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
+  # Mark, 25 Dec 2026: "Op de /code moet enkel staan welke apps beschikbaar zijn met een bestaande code. Geen nummers noemen."
+  assert_not_grep "$f" '€|[0-9] ?euro|toestel|apparat|apparaten|device[^-]|koop|kocht|betal|\bbuy|bought|paying|abonnement|subscription|BZB1' "only which apps, no prices, counts or buying on ${f#"$PUBLIC_DIR"/} (Mark, 25 Dec 2026)"
+done
 
 echo "==> every content file declares translationKey"
 missing_tk_count=0
