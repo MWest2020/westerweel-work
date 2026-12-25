@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:26:24+01:00",
+ "generated": "2026-12-25T18:27:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 169,
+    "score": 165,
     "last": "2026-12-25"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-25",
-    "title": "Flipperkast round 9-10: inlanes and slingshots, a mechanic per table, skill shot, variety, 57-60 fps, code-review fixes (flipperkast, 'test')"
+    "title": "US live: en-us, app-vraag-ouder and app-code-link true; Play prices $0.99 US / €1 euro regions (Mark, 25 Dec 2026)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 71,
+    "score": 73,
     "last": "2026-12-25"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-25",
-    "title": "lantri: contradictions across topic labels, five-run evaluations, ISO 27017/27018/27701 tested (sha-c2ce06e)"
+    "title": "netnl: image sha-7103680, the code mail's copy-and-paste line (internetnl-cli #38)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
