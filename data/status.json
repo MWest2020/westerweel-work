@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T12:25:35+01:00",
+ "generated": "2026-12-25T14:25:58+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 159,
+    "score": 163,
     "last": "2026-12-25"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-25",
-    "title": "Flipperkast: small stars on the menu after a game, not three huge black shapes (flipperkast, 'test')"
+    "title": "Sections live: secties-v2 and ouders-volgorde true (Mark, 25 Dec 2026)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 67,
+    "score": 69,
     "last": "2026-12-25"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-25",
-    "title": "lantri: live site style, decided prices, norm-text access setting, NEN 7510 and BIO 1.04 packs (sha-0cb0a76)"
+    "title": "netnl: image sha-6261c69, device rows deleted after 24 months without activity (internetnl-cli #36/#37)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
