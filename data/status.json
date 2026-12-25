@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:25:58+01:00",
+ "generated": "2026-12-25T16:26:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 163,
+    "score": 169,
     "last": "2026-12-25"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-25",
-    "title": "Sections live: secties-v2 and ouders-volgorde true (Mark, 25 Dec 2026)"
+    "title": "Flipperkast round 9-10: inlanes and slingshots, a mechanic per table, skill shot, variety, 57-60 fps, code-review fixes (flipperkast, 'test')"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 69,
+    "score": 71,
     "last": "2026-12-25"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-25",
-    "title": "netnl: image sha-6261c69, device rows deleted after 24 months without activity (internetnl-cli #36/#37)"
+    "title": "lantri: contradictions across topic labels, five-run evaluations, ISO 27017/27018/27701 tested (sha-c2ce06e)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
