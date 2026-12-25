@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T18:27:24+01:00",
+ "generated": "2026-12-25T20:28:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 165,
+    "score": 167,
     "last": "2026-12-25"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-25",
-    "title": "US live: en-us, app-vraag-ouder and app-code-link true; Play prices $0.99 US / €1 euro regions (Mark, 25 Dec 2026)"
+    "title": "Flipperkast: later, a cabinet of its own per age table (roadmap todo)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 73,
+    "score": 75,
     "last": "2026-12-25"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-25",
-    "title": "netnl: image sha-7103680, the code mail's copy-and-paste line (internetnl-cli #38)"
+    "title": "lantri: annual prices EUR 690 and EUR 1,490; a rule and its breach is a minor nonconformity (sha-a99a2d5)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -172,7 +172,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 17,
+    "score": 15,
     "last": "2026-12-24"
    },
    "recent": {
