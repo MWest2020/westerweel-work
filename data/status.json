@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T02:29:57+01:00",
+ "generated": "2026-12-26T04:30:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 169,
+    "score": 173,
     "last": "2026-12-26"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-26",
-    "title": "Flipperkast after Mark's playtest: space's moon never straight back in, more to do for 6-10, ball modes Oneindig / 3 ballen (flipperkast, 'test')"
+    "title": "Flipperkast: space's moon re-arms below the middle planet; top speed after gravity (review before live)"
    },
    "in_flight": [
     {
