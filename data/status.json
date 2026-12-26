@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:30:24+01:00",
+ "generated": "2026-12-26T12:30:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 181,
+    "score": 184,
     "last": "2026-12-26"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-26",
-    "title": "Elastiekjesbord: diagonals by a drag, a pin only passed is let go (6-7 #9, 8-10 #2 and #8 were tap-only)"
+    "title": "Social: recap-2026-12-27, the Sunday recap on cream; dec-29/30/31 drafts folded into it"
    },
    "in_flight": [
     {
