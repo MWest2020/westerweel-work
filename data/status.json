@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:31:29+01:00",
+ "generated": "2026-12-26T18:32:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 195,
+    "score": 200,
     "last": "2026-12-26"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-26",
-    "title": "Speelplek: a fourth place, the farm, behind 'test' (speelplek-boerderij)"
+    "title": "Farm games 1 and 2: Dieren voeren and Eieren rapen, each behind its own 'test' flag"
    },
    "in_flight": [
     {
@@ -85,13 +85,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 65,
+    "score": 66,
     "last": "2026-12-26"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-24",
-    "title": "openspec: archive key-service-cutover-copy"
+    "date": "2026-12-26",
+    "title": "contextual-passages-and-rerank: propose + apply (default off), measured offline"
    },
    "in_flight": [
     {
