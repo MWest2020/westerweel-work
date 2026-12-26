@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:32:24+01:00",
+ "generated": "2026-12-26T20:33:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 200,
+    "score": 204,
     "last": "2026-12-26"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-26",
-    "title": "Farm games 1 and 2: Dieren voeren and Eieren rapen, each behind its own 'test' flag"
+    "title": "Groeiend plantje: big above the stars, one step per finished set ('ouders-groeien' stays 'test')"
    },
    "in_flight": [
     {
