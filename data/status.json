@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T06:30:51+01:00",
+ "generated": "2026-12-26T10:30:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 175,
+    "score": 181,
     "last": "2026-12-26"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-26",
-    "title": "Live: Rusttafel and Flipperkast (Mark, 25 and 26 Dec 2026)"
+    "title": "Elastiekjesbord: diagonals by a drag, a pin only passed is let go (6-7 #9, 8-10 #2 and #8 were tap-only)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 77,
-    "last": "2026-12-25"
+    "score": 79,
+    "last": "2026-12-26"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-25",
-    "title": "lantri: shorter site copy, no test detail, the sample called an example (sha-318456e)"
+    "date": "2026-12-26",
+    "title": "Roadmap: worker disk headroom on 26 Dec 2026"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -72,7 +72,7 @@
    },
    "gap": [
     {
-     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 23 Dec 2026: node-01 83%, node-02 79%, node-03 79%; on 10 Dec node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
+     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 26 Dec 2026: node-01 63%, node-02 73%, node-03 83%; on 23 Dec node-01 83%, node-02 79%, node-03 79%; on 10 Dec node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
      "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
      "doing": false
     }
@@ -85,8 +85,8 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 64,
-    "last": "2026-12-24"
+    "score": 65,
+    "last": "2026-12-26"
    },
    "recent": {
     "kind": "merged",
