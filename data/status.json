@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:30:25+01:00",
+ "generated": "2026-12-26T14:31:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 184,
+    "score": 192,
     "last": "2026-12-26"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-26",
-    "title": "Social: recap-2026-12-27, the Sunday recap on cream; dec-29/30/31 drafts folded into it"
+    "title": "Social: recap-2026-12-27 slide 6 \"Een eigen tafel per leeftijd\" (Flipperkast), re-rendered"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 79,
+    "score": 83,
     "last": "2026-12-26"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-26",
-    "title": "Roadmap: worker disk headroom on 26 Dec 2026"
+    "title": "lantri: masking before the model (sha-00262b0)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
