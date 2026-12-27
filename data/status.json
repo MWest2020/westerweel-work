@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T06:35:24+01:00",
+ "generated": "2026-12-27T10:28:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 216,
+    "score": 220,
     "last": "2026-12-27"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-27",
-    "title": "Farm games: Mark's feedback of 26 Dec (Dieren voeren: bigger food, a farm behind it; Eieren rapen: eggs in the basket)"
+    "title": "Roadmap: farm games merged on acceptance, 1.22.0 store check (27 Dec 2026)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 87,
+    "score": 89,
     "last": "2026-12-27"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-27",
-    "title": "wordsworth: deploy 8f4d817, /ask requires a dossier, budget ratio from production (wordsworth#656, #657)"
+    "title": "Roadmap: worker disk headroom on 27 Dec 2026"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -72,7 +72,7 @@
    },
    "gap": [
     {
-     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 26 Dec 2026: node-01 63%, node-02 73%, node-03 83%; on 23 Dec node-01 83%, node-02 79%, node-03 79%; on 10 Dec node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
+     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 27 Dec 2026: node-01 67%, node-02 77%, node-03 54%; on 26 Dec node-01 63%, node-02 73%, node-03 83%; on 23 Dec node-01 83%, node-02 79%, node-03 79%; on 10 Dec node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
      "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
      "doing": false
     }
@@ -85,13 +85,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 78,
+    "score": 80,
     "last": "2026-12-27"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-27",
-    "title": "docs: lessons from contextual retrieval; archive ask-fits-the-window and ask-requires-dossier (#652, #653)"
+    "title": "Roadmap: the cutover copy's command is in production's image (homelab#179)"
    },
    "in_flight": [
     {
