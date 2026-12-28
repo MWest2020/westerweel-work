@@ -227,7 +227,7 @@ for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
   assert_grep "$f" 'hallo@bazibo.nl' "support address on ${f#"$PUBLIC_DIR"/}"
   assert_not_grep "$f" 'style=' "no inline style on ${f#"$PUBLIC_DIR"/} (site CSP)"
   # The site's own logo in the header is the one image allowed here.
-  if sed -E 's#<img class=brand-logo src=https://westerweel\.work/brand/[^>]*>##g' "$f" | grep -qE '<img|<iframe|src=https?://'; then
+  if sed -E 's#<img class=brand-logo src=/brand/[^>]*>##g' "$f" | grep -qE '<img|<iframe|src=https?://'; then
     fail "nothing loaded from elsewhere on ${f#"$PUBLIC_DIR"/}"
   else ok "nothing loaded from elsewhere on ${f#"$PUBLIC_DIR"/}"
   fi
@@ -343,7 +343,7 @@ for f in favicon.ico favicon.svg favicon-16x16.png favicon-32x32.png apple-touch
   assert_file_exists "$PUBLIC_DIR/$f"
 done
 for page in index.html en/index.html nu/index.html en/now/index.html; do
-  assert_grep "$PUBLIC_DIR/$page" '<img class=brand-logo src=https://westerweel.work/brand/ww-lockup-horizontal-color-dark.svg alt="Westerweel Works"' "$page: logo in the header"
+  assert_grep "$PUBLIC_DIR/$page" '<img class=brand-logo src=/brand/ww-lockup-horizontal-color-dark.svg alt="Westerweel Works"' "$page: logo in the header"
   assert_grep "$PUBLIC_DIR/$page" '<link rel=icon type=image/svg\+xml href=https://westerweel.work/favicon.svg>' "$page: svg favicon linked"
 done
 for f in static/favicon.svg static/safari-pinned-tab.svg static/brand/*.svg; do

@@ -10,7 +10,7 @@ browser — navigate with the arrow keys (`←` / `→`), space for the next sli
 
 I'm available for workshops, dev sessions and talks, in Dutch or English.
 One of these talks at your event? See [speaker](/en/speaker/): format and
-language per talk, and a bio to copy. Mail
+language per talk, and a bio to copy. Email
 [mark@westerweel.work](mailto:mark@westerweel.work) with the date, the event
 and the audience.
 

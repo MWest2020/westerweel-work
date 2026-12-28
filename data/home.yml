@@ -85,7 +85,7 @@ apps:
         - { label: "Waar je code werkt", url: "/code/" }
     en:
       kicker: "For grown-ups"
-      body: "Calm puzzles and games: Honeybomb, the word game on a honeycomb, plus sudoku, crossword, word search, chess, draughts and backgammon. No ads, no account."
+      body: "Calm puzzles and games: Honeybomb, the word game on a honeycomb, plus sudoku, crosswords, word searches, chess, draughts and backgammon. No ads, no account."
       facts:
         - "Eighteen puzzles and games on cortibo.nl"
         - "Dutch, English, German, French and Spanish"
@@ -175,7 +175,7 @@ en:
   title: "Mark Westerweel · Westerweel Works"
   eyebrow: "Mark Westerweel · Westerweel Works"
   h1: "Apps and games with no ads and no tracking."
-  lead: "I'm Mark Westerweel. As Westerweel Works I make apps and games: no ads, no tracking, no account. Every game has a free part, and one euro, paid once, opens everything. By trade I'm a Site Reliability Engineer, and I give workshops and talks."
+  lead: "I'm Mark Westerweel. As Westerweel Works I make apps and games: no ads, no tracking, no account. Every game has a free part, and one euro, paid once, unlocks everything. By trade I'm a Site Reliability Engineer, and I give workshops and talks."
   cta:
     - { label: "See the apps", url: "#apps", primary: true }
     - { label: "Site reliability", url: "/en/services/" }
@@ -189,7 +189,7 @@ en:
       link: "The apps"
     - n: "2"
       title: "Site reliability"
-      text: "SLOs that start with the customer, less toil, Kubernetes and GitOps. My own platform is the proof."
+      text: "SLOs that start with the customer, cutting toil, Kubernetes and GitOps. My own platform is the proof."
       url: "/en/services/"
       link: "Site reliability"
     - n: "3"
@@ -206,22 +206,22 @@ en:
   software:
     - name: "Wordsworth"
       status: "Open source · demo"
-      text: "A document pipeline that makes government documents searchable without personal data ever reaching the index. Pseudonymisation is reversible, but only with a valid grant and the key."
+      text: "A document pipeline that makes government documents searchable without personal data ever reaching the index. Pseudonymisation is reversible, but only with a valid access grant and the key."
       links:
         - { label: "Demo with made-up data", url: "https://mwest2020.github.io/wordsworth-demo/" }
         - { label: "Code", url: "https://github.com/MWest2020/wordsworth" }
-        - { label: "More", url: "/en/projects/#wordsworth--sovereign-pii-pipeline" }
+        - { label: "More", url: "/en/projects/#wordsworth--a-sovereign-pii-pipeline" }
     - name: "Lantri"
       status: "In development · demo"
-      text: "Audit preparation for ISO 9001, ISO 27001 or NEN 7510. Lantri reads your own documents read-only, shows where they contradict each other, with the literal quote, and shows where you stand per requirement. A person decides."
+      text: "Audit preparation for ISO 9001, ISO 27001 or NEN 7510. Lantri reads your documents without changing them, shows where they contradict each other, with the exact quote, and shows where you stand on each requirement. A person decides."
       links:
-        - { label: "Interested? Mail me", url: "mailto:mark@westerweel.work?subject=Lantri" }
+        - { label: "Interested? Email me", url: "mailto:mark@westerweel.work?subject=Lantri" }
         - { label: "More", url: "/en/projects/#lantri--audit-preparation" }
   sre_title: "Site reliability"
-  sre_text: "I'm a Site Reliability Engineer at Schiphol Airport. I define SLOs that start with the customer, clear out toil and like complex systems. At home I run my own platform: a Kubernetes cluster on three mini PCs, built by hand and run through GitOps, with a runbook for every intervention."
+  sre_text: "I'm a Site Reliability Engineer at Schiphol Airport. I define SLOs that start with the customer, cut toil and like complex systems. At home I run my own platform: a Kubernetes cluster on three mini PCs, built by hand and managed with GitOps, with a runbook for every manual intervention."
   sre_points:
     - "SLOs that start with the customer"
-    - "Measuring toil and clearing it out"
+    - "Measuring toil and cutting it"
     - "Kubernetes, Argo CD and GitOps"
     - "Runbooks, and incident reports with the measured downtime"
   sre_links:
@@ -231,7 +231,7 @@ en:
   talks_title: "Workshops and talks"
   talks_text: "I'm available for workshops, dev sessions and talks, in Dutch or English. On SRE, on AI agents in operations, and on where a check belongs."
   talks_links:
-    - { label: "Workshops", text: "The decks, open in your browser", url: "/en/workshops/" }
+    - { label: "Workshops", text: "Slide decks that open in your browser", url: "/en/workshops/" }
     - { label: "Speaker", text: "Format and language per talk, and a bio", url: "/en/speaker/" }
     - { label: "Book club", text: "SRE books, a deck per book", url: "/en/bookclub/" }
   posts_title: "Latest posts"

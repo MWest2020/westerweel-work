@@ -5,14 +5,14 @@ summary: "What I make: apps and games, software for organisations, and the platf
 ---
 
 What I make, in three groups: the apps, software for organisations, and the
-platform it runs on. Common thread: open source where possible, own hardware
-where necessary, and boring-but-auditable over clever.
+platform it runs on. Common thread: open source where possible, my own
+hardware where necessary, and boring-but-auditable over clever.
 
 ## Apps and games
 
 **Bazibo** is for children from age 3: more than 50 games, with no ads and no
 tracking. **Cortibo** is for grown-ups: calm puzzles and games, also without
-ads. In both, every game has a free part, and one euro, paid once, opens
+ads. In both, every game has a free part, and one euro, paid once, unlocks
 everything. The full story is on [apps](/en/apps/).
 
 - **Bazibo:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo), [App Store](https://apps.apple.com/app/id6842174422), [code](https://github.com/MWest2020/bazibo) (MIT), [press kit](/en/bazibo-press/)
@@ -40,24 +40,24 @@ fail-closed on any doubt.
 
 ## Lantri — audit preparation
 
-Audit preparation for ISO 9001, ISO 27001 or NEN 7510, on the documents an
+Audit preparation for ISO 9001, ISO 27001 or NEN 7510, using the documents an
 organisation already has.
 
 - **Read-only.** Lantri reads your documents where they are, in Nextcloud or
   Google Drive. Nothing is changed, moved or imported.
-- **Contradictions, with the quote.** Per topic you see what your documents
-  say and where they contradict each other. Every finding carries a literal
-  quote, which code compares word for word with the source. If it is not
+- **Contradictions, with the quote.** For each topic you see what your documents
+  say and where they contradict each other. Every finding includes the exact
+  quote, checked word for word against the source by code. If it is not
   there, it does not count.
-- **Where you stand per requirement.** With what weighs most at the top, and
-  per open point what is left to do before the audit.
+- **Where you stand on each requirement.** With what matters most at the
+  top, and what is left to do for each open item before the audit.
 - **A person decides.** Lantri makes a proposal. You decide, the auditor
   confirms or disputes, and everything is in a log.
 
 **Status: in development.** Lantri runs as a demo and has been tested on
 sample documents of made-up organisations, not yet on customer documents.
 
-Interested? Mail [mark@westerweel.work](mailto:mark@westerweel.work).
+Interested? Email [mark@westerweel.work](mailto:mark@westerweel.work).
 
 ## The platform
 

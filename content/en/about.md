@@ -24,7 +24,7 @@ budgets), and the paperwork that comes with all of it.
 
 Background: contributed to Conduction's open-source apps (OpenWoo.app,
 OpenRegister, OpenConnector). Experience with infrastructure business
-cases, ArgoCD GitOps, and building agentic CI/CD pipelines.
+cases, GitOps with Argo CD, and building agentic CI/CD pipelines.
 
 ### What I believe
 
