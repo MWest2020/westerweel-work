@@ -1,82 +1,68 @@
 ---
-title: "Services"
-summary: "What I do: sovereign platforms, ISO 27001 without the paperwork, and AI agents in operations."
+title: "Site reliability"
+summary: "My work as a Site Reliability Engineer: SLOs that start with the customer, less toil, Kubernetes and GitOps. Plus workshops and talks."
+description: "My work as a Site Reliability Engineer: SLOs that start with the customer, less toil, Kubernetes and GitOps. Plus workshops and talks."
 translationKey: "services"
 ---
 
-Infrastructure for Dutch organisations that take sovereignty seriously.
-Three things I can help you with:
+I'm a Site Reliability Engineer at Schiphol Airport. I also give workshops
+and talks about the craft. This is what I work on and what you can ask me
+for.
 
-## Sovereign platforms
+## What I look at
 
-**For whom:** organisations that want their platform in their own hands:
-from managed Kubernetes to their own hardware, or a cluster nobody dares
-to touch any more.
+- **SLOs that start with the customer.** First what the customer notices,
+  then what the server measures.
+- **Clearing out toil.** Manual work that keeps coming back and produces
+  nothing: measure it, automate it or drop it.
+- **Complex systems.** An outage rarely has one cause. I write down what
+  happened and how long it lasted, without blaming anyone.
+- **Kubernetes and GitOps.** Argo CD rolls out what is in git. What is not in
+  git does not exist.
+- **Runbooks.** One per intervention, so the second time does not depend on
+  my memory.
 
-**What you get:**
+## Proof: my own platform
 
-- Kubernetes: setting up, running, or taking over an existing cluster.
-- Migrations: managed K8s to bare-metal or on-prem, and back.
-- GitOps with ArgoCD: from loose YAML to a clean app-of-apps structure.
-- Proxmox virtualisation: for when Kubernetes is overkill — more often
-  than you'd think.
+At home I run a Kubernetes cluster on three mini PCs, built by hand and run
+through GitOps. My own projects run on it, with PostgreSQL, an object store
+and a key vault. Every intervention has a runbook, and an outage gets a
+report with the measured downtime. The code and the runbooks are public: see
+[Homelab](/en/projects/#homelab--the-iron-under-everything) on the projects
+page.
 
-**Proof:** my own platform: a Kubernetes cluster on three mini PCs, built
-by hand and run through GitOps, with a runbook for every intervention. See
-[Homelab](/en/projects/#homelab--the-iron-under-everything) on the
-projects page.
+What I read about the craft I discuss in the [book club](/en/bookclub/):
+Becoming SRE, Platform Engineering and Observability Engineering, with a deck
+per book.
 
-## ISO 27001 without the paperwork
+## Workshops and talks
 
-**For whom:** organisations with ISO 27001, or on their way to it, where
-the documentation and the practice have drifted apart.
+I'm available for workshops, dev sessions and talks, in Dutch or English.
 
-**What you get:**
+- [Workshops](/en/workshops/): the decks, open in your browser.
+- [Speaker](/en/speaker/): format and language per talk, and a bio to copy.
 
-- Existing controls under critical review: drop what doesn't work,
-  capture what does.
-- No paperwork for paperwork's sake — documentation follows practice,
-  not the other way around.
-- Agentic handiwork where it fits: RCAs, non-conformities and audit
-  trail automated where it can be, human-in-the-loop where it must be.
+## Earlier work
 
-**Proof:** documentation that stays alive, with gates that block
-unverified changes: from 63 findings to zero. See
-[Documentation that lies is worse than no documentation](/en/posts/2026-07-14-living-documentation-with-gates-and-agents/).
+Before I started at Schiphol I spent years doing platform work for Dutch
+organisations. The knowledge is still there, and what I wrote about it
+stays up:
 
-## AI agents in operations
+- **Your own platform.** Setting up or taking over Kubernetes, migrations
+  between managed and your own hardware, GitOps with Argo CD, Proxmox for
+  when Kubernetes is too much.
+- **ISO 27001 where the documentation follows the practice.** The proof: from
+  63 findings to zero, in
+  [Documentation that lies is worse than no documentation](/en/posts/2026-07-14-living-documentation-with-gates-and-agents/).
+- **AI agents in operations.** An agent starts at the knowledge base, and
+  what it must not do is enforced with hooks, permissions and CI. See
+  [Context is everything](/en/posts/2026-11-04-context-is-everything/).
+- **Funding.** MIT applications, Innovation Budget Digital Government and
+  WBSO (Dutch innovation and R&D schemes), with the technical substantiation.
 
-**For whom:** teams that want to use AI agents in operations without them
-guessing or working outside their boundaries.
+## Contact
 
-**What you get:**
-
-- Context: the agent starts at the knowledge base, not at the model.
-- Knowledge bases: documentation with an owner, a review date and
-  provenance, so an agent cites instead of guesses.
-- Guardrails: what an agent must not do is enforced with hooks,
-  permissions and CI, not asked for in a prompt.
-
-**Proof:** [Context is everything](/en/posts/2026-11-04-context-is-everything/):
-from an MCP that sends agents to the knowledge base to SREna, a local SRE
-agent.
-
-## Also
-
-- **Funding:** MIT applications (the Dutch SME innovation scheme for
-  regions and top sectors), Innovation Budget Digital Government and WBSO
-  (Dutch R&D tax credit): written and shepherded, with a technical
-  substantiation that survives the RVO review.
-- **SRE:** SLOs that start with the customer, and killing toil.
-- **Speaking:** talks and dev sessions on SRE, AI agents and context. See
-  [speaker](/en/speaker/).
-
-## Availability
-
-By the day, by the project, or as an interim.
-
-Remote from North Holland, on site when needed.
-
-I think, I test, I do. For code: spec-driven development.
-
-Email [mark@westerweel.work](mailto:mark@westerweel.work).
+A workshop or a talk? Mail
+[mark@westerweel.work](mailto:mark@westerweel.work) with the date, the event
+and the audience. A well-defined assignment around SRE or a platform is
+possible too, by arrangement.

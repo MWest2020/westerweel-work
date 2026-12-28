@@ -1,11 +1,24 @@
 ---
 title: "Projecten"
 translationKey: "projecten"
-summary: "Eigen projecten: soevereine tooling, een agent-ecosysteem op eigen hardware, en meetbaar internet."
+summary: "Wat ik maak: apps en spellen, software voor organisaties, en het platform waar het op draait."
 ---
 
-Eigen werk, naast het consultancy-werk. Gemene deler: open source waar het
-kan, eigen hardware waar het moet, en saai-maar-auditeerbaar boven slim.
+Wat ik maak, in drie groepen: de apps, software voor organisaties, en het
+platform waar het op draait. Gemene deler: open source waar het kan, eigen
+hardware waar het moet, en saai-maar-auditeerbaar boven slim.
+
+## Apps en spellen
+
+**Bazibo** is voor kinderen vanaf 3 jaar: meer dan 50 spelletjes, zonder
+reclame en zonder tracking. **Cortibo** is voor volwassenen: rustige puzzels
+en spellen, ook zonder reclame. In allebei heeft elk spel een gratis deel en
+gaat voor één euro, eenmalig, alles open. Alles erover staat op
+[apps](/apps/).
+
+- **Bazibo:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo), [App Store](https://apps.apple.com/nl/app/id6842174422), [code](https://github.com/MWest2020/bazibo) (MIT), [perspagina](/bazibo-pers/)
+- **Cortibo:** [cortibo.nl](https://cortibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.zirabo), [App Store](https://apps.apple.com/app/id6849249517)
+- Het verhaal erachter: [Jouw kind is geen datakoe](/posts/2026-11-09-jouw-kind-is-geen-datakoe/)
 
 ## Wordsworth — soevereine PII-straat
 
@@ -26,23 +39,31 @@ Transit; fail-closed bij elke twijfel.
 - **Demo (synthetische data):** [mwest2020.github.io/wordsworth-demo](https://mwest2020.github.io/wordsworth-demo/)
 - **Code:** [github.com/MWest2020/wordsworth](https://github.com/MWest2020/wordsworth) (MIT)
 
-## Bazibo — spelletjes zonder reclame
+## Lantri — auditvoorbereiding
 
-Meer dan 50 spelletjes voor kinderen vanaf 3 jaar, zonder reclame en
-zonder tracking. Nieuw in december: Planeten, Gevoelens, de provincies als
-kaartpuzzel en Kleurenkermis met z'n tweeën. Verder klok kijken, letters,
-puzzels, bordspellen, kleurplaten, aankleden en muziek. In het Nederlands,
-Engels, Duits, Frans en Spaans (in het Frans en Spaans nog zonder de
-woordspelletjes).
+Voorbereiding op een audit voor ISO 9001, ISO 27001 of NEN 7510, op de
+documenten die een organisatie al heeft.
 
-Geen account, geen cookies. De voortgang staat op het toestel zelf; alleen
-een ingevulde code voor de volledige versie wordt één keer geteld
-([privacyverklaring](https://bazibo.nl/nl/privacy/)). Elk spel heeft een gratis stuk; voor één euro, eenmalig, krijg je
-alles. Het verhaal erachter: [Jouw kind is geen datakoe](/posts/2026-11-09-jouw-kind-is-geen-datakoe/).
+- **Alleen-lezen.** Lantri leest je documenten waar ze staan, in Nextcloud of
+  Google Drive. Er wordt niets gewijzigd, verplaatst of geïmporteerd.
+- **Tegenstrijdigheden met het citaat erbij.** Je ziet per onderwerp wat je
+  documenten zeggen en waar ze elkaar tegenspreken. Bij elke bevinding staat
+  een letterlijk citaat, dat code woord voor woord met de bron vergelijkt.
+  Staat het er niet, dan telt het niet.
+- **Per eis hoe je ervoor staat.** Met wat het zwaarst weegt bovenaan, en per
+  open punt wat je voor de audit nog moet doen.
+- **Een mens beslist.** Lantri doet een voorstel. Jij beslist, de auditor
+  bevestigt of bestrijdt, en alles staat in een logboek.
 
-- **Spelen:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo) of de [App Store](https://apps.apple.com/nl/app/id6842174422)
-- **Code:** [github.com/MWest2020/bazibo](https://github.com/MWest2020/bazibo) (MIT)
-- **Pers:** [perspagina](/bazibo-pers/)
+**Stand: in ontwikkeling.** Lantri draait als demo en is getest op
+voorbeelddocumenten van verzonnen organisaties, nog niet op documenten van
+klanten.
+
+Interesse? Mail [mark@westerweel.work](mailto:mark@westerweel.work).
+
+## Het platform
+
+Waar het bovenstaande op draait, en hoe ik ermee werk.
 
 ## Ratatoskr — en het patroon erachter
 

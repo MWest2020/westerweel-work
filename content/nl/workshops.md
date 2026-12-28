@@ -9,8 +9,14 @@ in je browser — navigeer met de pijltjestoetsen (`←` / `→`), spatie voor d
 volgende slide, `F` voor fullscreen. Op mobiel: tik rechts voor verder, links
 voor terug.
 
-Een van deze talks op je evenement? Zie [spreker](/spreker/): per talk de
-lengte, het niveau en de taal, en een bio om over te nemen.
+Ik ben beschikbaar voor workshops, dev-sessies en talks, in het Nederlands of
+het Engels. Een van deze talks op je evenement? Zie [spreker](/spreker/): per
+talk de vorm en de taal, en een bio om over te nemen. Mail
+[mark@westerweel.work](mailto:mark@westerweel.work) met datum, evenement en
+doelgroep.
+
+Wat ik over SRE lees, staat in de [boekenclub](/boekenclub/): per boek een
+deck.
 
 ## Decks
 

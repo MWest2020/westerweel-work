@@ -73,14 +73,14 @@ hardware draaien. Het langere verhaal:
 Vrij te gebruiken bij berichtgeving over Bazibo. Gemaakt op bazibo.nl in
 december 2026. Klik voor het volledige formaat (1170 × 2532).
 
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:1rem 0">
-  <a href="/press/bazibo/nl/planeten.png"><img src="/press/bazibo/nl/planeten.png" alt="Planeten: de zon met drie banen en lege plekken voor de aarde, Mars en Saturnus" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/nl/gevoelens.png"><img src="/press/bazibo/nl/gevoelens.png" alt="Gevoelens: hoe voelt Blokje zich? Drie gezichtjes om uit te kiezen" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/nl/kleurenkermis-twee.png"><img src="/press/bazibo/nl/kleurenkermis-twee.png" alt="Kleurenkermis met twee spelers op één tablet, elk aan een eigen kant" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/nl/kaartpuzzel.png"><img src="/press/bazibo/nl/kaartpuzzel.png" alt="Kaartpuzzel: de provincies van Nederland, met plaatjes voor de jongsten" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/nl/aankleden.png"><img src="/press/bazibo/nl/aankleden.png" alt="Aankleden: Bol met jurk, kroon en vlindervleugels" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/de/start.png"><img src="/press/bazibo/de/start.png" alt="Het startscherm van Bazibo in het Duits" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/nl/start.png"><img src="/press/bazibo/nl/start.png" alt="Het startscherm van Bazibo met de leerspelletjes" loading="lazy" style="width:100%;border-radius:8px"></a>
+<div class="press-shots">
+  <a href="/press/bazibo/nl/planeten.png"><img src="/press/bazibo/nl/planeten.png" alt="Planeten: de zon met drie banen en lege plekken voor de aarde, Mars en Saturnus" loading="lazy"></a>
+  <a href="/press/bazibo/nl/gevoelens.png"><img src="/press/bazibo/nl/gevoelens.png" alt="Gevoelens: hoe voelt Blokje zich? Drie gezichtjes om uit te kiezen" loading="lazy"></a>
+  <a href="/press/bazibo/nl/kleurenkermis-twee.png"><img src="/press/bazibo/nl/kleurenkermis-twee.png" alt="Kleurenkermis met twee spelers op één tablet, elk aan een eigen kant" loading="lazy"></a>
+  <a href="/press/bazibo/nl/kaartpuzzel.png"><img src="/press/bazibo/nl/kaartpuzzel.png" alt="Kaartpuzzel: de provincies van Nederland, met plaatjes voor de jongsten" loading="lazy"></a>
+  <a href="/press/bazibo/nl/aankleden.png"><img src="/press/bazibo/nl/aankleden.png" alt="Aankleden: Bol met jurk, kroon en vlindervleugels" loading="lazy"></a>
+  <a href="/press/bazibo/de/start.png"><img src="/press/bazibo/de/start.png" alt="Het startscherm van Bazibo in het Duits" loading="lazy"></a>
+  <a href="/press/bazibo/nl/start.png"><img src="/press/bazibo/nl/start.png" alt="Het startscherm van Bazibo met de leerspelletjes" loading="lazy"></a>
 </div>
 
 Een foto van Mark en meer beeld zijn op aanvraag beschikbaar.

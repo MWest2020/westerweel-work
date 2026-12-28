@@ -84,10 +84,11 @@ overneemt.
 
 Waar ik graag over praat, ook buiten de talks hierboven:
 
-- AI-agents in operations: context, kennisbanken, guardrails, evaluatie.
-- Soevereine infrastructuur: Kubernetes, Proxmox, GitOps, eigen ijzer.
-- Compliance die de praktijk volgt: ISO 27001, levende documentatie.
 - SRE: SLO's die bij de klant beginnen, toil opruimen.
+- AI-agents in operations: context, kennisbanken, guardrails, evaluatie.
+- Eigen infrastructuur: Kubernetes, Proxmox, GitOps, eigen ijzer.
+- Apps bouwen zonder reclame en zonder tracking, grotendeels met AI-agents.
+- Compliance die de praktijk volgt: ISO 27001, levende documentatie.
 
 ## Bio
 
@@ -95,10 +96,10 @@ Voor organisatoren, om over te nemen.
 
 **Kort**
 
-> Mark Westerweel is Site Reliability Engineer bij Schiphol. Hij bouwt
-> infrastructuur voor Nederlandse organisaties die soevereiniteit serieus
-> nemen, en zoekt uit hoe AI-agents veilig kunnen meedraaien in operations.
-> Hij schrijft op westerweel.work.
+> Mark Westerweel is Site Reliability Engineer bij Schiphol en maakt als
+> Westerweel Works apps en spellen zonder reclame en zonder tracking. Hij
+> zoekt uit hoe AI-agents veilig kunnen meedraaien in operations. Hij schrijft
+> op westerweel.work.
 
 **Lang**
 
@@ -108,7 +109,9 @@ Voor organisatoren, om over te nemen.
 > multi-tenant Kubernetes, Nextcloud op schaal, ISO 27001-trajecten en
 > subsidieaanvragen.
 >
-> Naast zijn werk bouwt hij een agent-ecosysteem op eigen hardware: een met de
+> Als Westerweel Works maakt hij apps en spellen zonder reclame en zonder
+> tracking, zoals Bazibo voor kinderen. Daarnaast bouwt hij een
+> agent-ecosysteem op eigen hardware: een met de
 > hand opgebouwd Kubernetes-cluster, agents die code bouwen in een kooi, en
 > SREna, een SRE-agent die volledig lokaal draait. Hij is Claude Certified
 > Architect (Foundation) en een van GitHub's eerste 5.000 agentic AI

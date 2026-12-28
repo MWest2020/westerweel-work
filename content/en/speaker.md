@@ -84,10 +84,11 @@ the moment CI/CD takes over.
 
 What I like to talk about, also beyond the talks above:
 
-- AI agents in operations: context, knowledge bases, guardrails, evaluation.
-- Sovereign infrastructure: Kubernetes, Proxmox, GitOps, own hardware.
-- Compliance that follows practice: ISO 27001, living documentation.
 - SRE: SLOs that start with the customer, killing toil.
+- AI agents in operations: context, knowledge bases, guardrails, evaluation.
+- Your own infrastructure: Kubernetes, Proxmox, GitOps, own hardware.
+- Building apps with no ads and no tracking, largely with AI agents.
+- Compliance that follows practice: ISO 27001, living documentation.
 
 ## Bio
 
@@ -95,10 +96,10 @@ For organisers, to copy as is.
 
 **Short**
 
-> Mark Westerweel is a Site Reliability Engineer at Schiphol Airport. He
-> builds infrastructure for Dutch organisations that take sovereignty
-> seriously, and works out how AI agents can safely take part in operations.
-> He writes at westerweel.work.
+> Mark Westerweel is a Site Reliability Engineer at Schiphol Airport and, as
+> Westerweel Works, makes apps and games with no ads and no tracking. He
+> works out how AI agents can safely take part in operations. He writes at
+> westerweel.work.
 
 **Long**
 
@@ -107,7 +108,9 @@ For organisers, to copy as is.
 > and around Common Ground and the Dutch municipal landscape: multi-tenant
 > Kubernetes, Nextcloud at scale, ISO 27001 work and grant applications.
 >
-> Next to his work he builds an agent ecosystem on his own hardware: a
+> As Westerweel Works he makes apps and games with no ads and no tracking,
+> such as Bazibo for children. He also builds an agent ecosystem on his own
+> hardware: a
 > Kubernetes cluster built by hand, agents that build code inside a cage, and
 > SREna, an SRE agent that runs entirely locally. He is a Claude Certified
 > Architect (Foundation) and one of GitHub's first 5,000 agentic AI

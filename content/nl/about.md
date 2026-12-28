@@ -7,12 +7,16 @@ translationKey: "about"
 
 Mark Westerweel. 42, Noord-Holland, soms Ameland.
 
-Ik neem freelance opdrachten en talks aan: zie [diensten](/diensten/) en
-[spreker](/spreker/).
+Als Westerweel Works maak ik apps en spellen zonder reclame en zonder
+tracking: [Bazibo](https://bazibo.nl) voor kinderen en
+[Cortibo](https://cortibo.nl) voor volwassenen. Zie [apps](/apps/).
 
 Op dit moment ben ik Site Reliability Engineer bij Schiphol: ik definieer
 SLO's die bij de klant beginnen, ruim toil op en word verliefd op complexe
-systemen.
+systemen. Zie [site reliability](/diensten/).
+
+Ik geef workshops en talks: zie [workshops](/workshops/) en
+[spreker](/spreker/).
 
 Daarvoor werkte ik jaren in en rond Common Ground en het Nederlands gemeentelijk
 landschap. Platform- en DevOps-werk: multi-tenant Kubernetes, Nextcloud

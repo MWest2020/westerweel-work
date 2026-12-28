@@ -28,3 +28,18 @@ De boekcovers op de site zijn typografisch: geen uitgeverscover, geen dierlogo.
 Het woordmerk is gezet in Fraunces (Undercase Type, Phaedra Charles en Flavia Zimbardi) en
 IBM Plex Mono (IBM, Mike Abbink met Bold Monday), allebei SIL Open Font License 1.1. De letters
 zijn omgezet naar paden; de fontbestanden zelf staan niet in deze repository.
+
+## Lettertypes van de site (`static/fonts/`)
+
+Fraunces 600 (The Fraunces Project Authors) en IBM Plex Mono 500 (IBM Corp.), allebei
+SIL Open Font License 1.1; de licenties staan ernaast (`Fraunces-OFL.txt`,
+`IBM-Plex-Mono-OFL.txt`). De bestanden komen uit de pakketten `@fontsource/fraunces` en
+`@fontsource/ibm-plex-mono` (Latin-subset) en worden vanaf de site zelf geladen.
+
+## App-tegels (`assets/apps/`)
+
+Iconen en screenshots zijn kopieën van de eigen store-assets van de apps, gemaakt door
+Westerweel Works: Bazibo uit `MWest2020/bazibo` (`web/icons/icon-512.png`,
+`store/screenshots/<taal>/play-phone-1080x1920/`; het Bazibo-merk is CC0, zie daar
+`design/brand/LICENSES.md`) en Cortibo uit `MWest2020/zirabo` (`store/play-icon-512.png`,
+`store/screenshots/<taal>/phone/`). Bij een nieuwe storeversie opnieuw kopiëren.

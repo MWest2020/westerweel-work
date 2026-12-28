@@ -1,0 +1,105 @@
+{{- /*
+  The home page: who, the three lines (apps, site reliability, workshops and
+  talks), the app tiles, software, and the latest posts. Replaces PaperMod's
+  list.html for the home page only. All text is in data/home.yml, per language;
+  no inline styles or scripts (site CSP).
+*/ -}}
+{{- define "main" }}
+{{- $lang := .Lang }}
+{{- $t := index site.Data.home $lang }}
+<div class="home">
+
+<section class="home-hero" aria-labelledby="home-h1">
+  <p class="eyebrow">{{ $t.eyebrow }}</p>
+  <h1 id="home-h1">{{ $t.h1 }}</h1>
+  <p class="home-lead">{{ $t.lead }}</p>
+  <p class="home-cta">
+    {{- range $t.cta }}
+    <a class="btn{{ if .primary }} btn-primary{{ end }}" href="{{ .url }}">{{ .label }}</a>
+    {{- end }}
+  </p>
+</section>
+
+<section class="home-lines" aria-labelledby="home-lines-h">
+  <h2 id="home-lines-h" class="visually-hidden">{{ $t.lines_label }}</h2>
+  <ol class="lines">
+    {{- range $t.lines }}
+    <li class="line">
+      <span class="line-n" aria-hidden="true">{{ .n }}</span>
+      <h3 class="line-title"><a href="{{ .url }}">{{ .title }}</a></h3>
+      <p>{{ .text }}</p>
+    </li>
+    {{- end }}
+  </ol>
+</section>
+
+<section class="home-section" id="apps" aria-labelledby="home-apps-h">
+  <h2 id="home-apps-h">{{ $t.apps_title }}</h2>
+  <p class="section-intro">{{ $t.apps_intro }}</p>
+  <div class="app-cards">
+    {{- range site.Data.home.apps }}
+    {{ partial "app-card.html" (dict "app" . "lang" $lang "level" 3) }}
+    {{- end }}
+  </div>
+  <p class="section-foot">{{ $t.apps_more }} <a href="{{ $t.apps_all.url }}">{{ $t.apps_all.label }}</a></p>
+</section>
+
+<section class="home-section" id="software" aria-labelledby="home-software-h">
+  <h2 id="home-software-h">{{ $t.software_title }}</h2>
+  <p class="section-intro">{{ $t.software_intro }}</p>
+  <div class="soft-cards">
+    {{- range $t.software }}
+    <article class="soft-card">
+      <h3>{{ .name }}</h3>
+      <p class="soft-status">{{ .status }}</p>
+      <p>{{ .text }}</p>
+      <p class="soft-links">
+        {{- range $i, $l := .links }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}"{{ if hasPrefix $l.url "http" }} rel="noopener"{{ end }}>{{ $l.label }}</a>{{ end -}}
+      </p>
+    </article>
+    {{- end }}
+  </div>
+</section>
+
+<section class="home-section home-split" id="sre" aria-labelledby="home-sre-h">
+  <div>
+    <h2 id="home-sre-h">{{ $t.sre_title }}</h2>
+    <p>{{ $t.sre_text }}</p>
+    <p class="link-row">
+      {{- range $i, $l := $t.sre_links }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>{{ end -}}
+    </p>
+  </div>
+  <ul class="tick-list">
+    {{- range $t.sre_points }}
+    <li>{{ . }}</li>
+    {{- end }}
+  </ul>
+</section>
+
+<section class="home-section" id="workshops" aria-labelledby="home-talks-h">
+  <h2 id="home-talks-h">{{ $t.talks_title }}</h2>
+  <p class="section-intro">{{ $t.talks_text }}</p>
+  <ul class="door-list">
+    {{- range $t.talks_links }}
+    <li><a class="door" href="{{ .url }}"><span class="door-label">{{ .label }}</span><span class="door-text">{{ .text }}</span></a></li>
+    {{- end }}
+  </ul>
+</section>
+
+<section class="home-section" id="posts" aria-labelledby="home-posts-h">
+  <h2 id="home-posts-h">{{ $t.posts_title }}</h2>
+  <ul class="post-rows">
+    {{- range first 3 (where site.RegularPages "Section" "posts") }}
+    <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time> <a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{- end }}
+  </ul>
+  <p class="section-foot"><a href="{{ $t.posts_all.url }}">{{ $t.posts_all.label }}</a></p>
+</section>
+
+<section class="home-section home-contact" id="contact" aria-labelledby="home-contact-h">
+  <h2 id="home-contact-h">{{ $t.contact_title }}</h2>
+  <p>{{ $t.contact_text }} <a href="mailto:mark@westerweel.work">mark@westerweel.work</a></p>
+</section>
+
+</div>
+{{- end }}

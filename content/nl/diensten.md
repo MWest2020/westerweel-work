@@ -1,81 +1,70 @@
 ---
-title: "Diensten"
+title: "Site reliability"
 url: "/diensten/"
-summary: "Wat ik doe: soevereine platforms, ISO 27001 zonder papierwinkel, en AI-agents in operations."
+summary: "Mijn werk als Site Reliability Engineer: SLO's die bij de klant beginnen, toil opruimen, Kubernetes en GitOps. Met workshops en talks."
+description: "Mijn werk als Site Reliability Engineer: SLO's die bij de klant beginnen, toil opruimen, Kubernetes en GitOps. Met workshops en talks."
 translationKey: "services"
 ---
 
-Infrastructuur voor Nederlandse organisaties die soevereiniteit serieus
-nemen. Drie dingen waar ik je mee kan helpen:
+Ik ben Site Reliability Engineer bij Schiphol. Daarnaast geef ik workshops en
+talks over het vak. Dit is waar ik mee bezig ben en waar je me voor kunt
+vragen.
 
-## Soevereine platforms
+## Waar ik op let
 
-**Voor wie:** organisaties die hun platform in eigen hand willen hebben: van
-managed Kubernetes naar eigen ijzer, of een cluster dat niemand meer durft
-aan te raken.
+- **SLO's die bij de klant beginnen.** Eerst wat de klant merkt, dan pas wat
+  de server meet.
+- **Toil opruimen.** Handwerk dat terugkomt en niets oplevert: meten,
+  automatiseren of schrappen.
+- **Complexe systemen.** Een storing heeft zelden één oorzaak. Ik schrijf op
+  wat er gebeurde en hoe lang het duurde, zonder schuldige.
+- **Kubernetes en GitOps.** Argo CD rolt uit wat in git staat. Wat niet in
+  git staat, bestaat niet.
+- **Runbooks.** Per ingreep één, zodat de tweede keer niet van mijn geheugen
+  afhangt.
 
-**Wat je krijgt:**
+## Bewijs: mijn eigen platform
 
-- Kubernetes: opzetten, draaien, of een bestaand cluster overnemen.
-- Migraties: managed K8s naar bare-metal of on-premises, en andersom.
-- GitOps met ArgoCD: van losse YAML naar een nette app-of-apps structuur.
-- Proxmox-virtualisatie: voor wanneer Kubernetes overkill is — vaker
-  dan je denkt.
-
-**Bewijs:** mijn eigen platform: een Kubernetes-cluster op drie mini-pc's,
-met de hand opgebouwd en beheerd via GitOps, met een runbook per ingreep.
-Zie [Homelab](/projecten/#homelab--het-ijzer-onder-alles) op de
+Thuis draait een Kubernetes-cluster op drie mini-pc's, met de hand opgebouwd
+en beheerd via GitOps. Daarop draaien mijn eigen projecten, met PostgreSQL,
+een object-store en een sleutelkluis. Elke ingreep heeft een runbook, en een
+storing krijgt een verslag met de gemeten uitval. De code en de runbooks zijn
+openbaar: zie [Homelab](/projecten/#homelab--het-ijzer-onder-alles) op de
 projectenpagina.
 
-## ISO 27001 zonder papierwinkel
+Wat ik over het vak lees, bespreek ik in de [boekenclub](/boekenclub/):
+Becoming SRE, Platform Engineering en Observability Engineering, per boek een
+deck.
 
-**Voor wie:** organisaties met ISO 27001, of op weg ernaartoe, waar de
-documentatie en de praktijk uit elkaar zijn gegroeid.
+## Workshops en talks
 
-**Wat je krijgt:**
+Ik ben beschikbaar voor workshops, dev-sessies en talks, in het Nederlands of
+het Engels.
 
-- Bestaande controls kritisch onder de loep: schrappen wat niet werkt,
-  vastleggen wat wel klopt.
-- Geen onnodige papierhandel — documentatie volgt de praktijk,
-  niet omgekeerd.
-- Agentic handwerk waar het past: RCA's, non-conformities en audit-trail
-  geautomatiseerd waar het kan, mens-in-de-loop waar het moet.
+- [Workshops](/workshops/): de decks, open in je browser.
+- [Spreker](/spreker/): per talk de vorm en de taal, en een bio om over te
+  nemen.
 
-**Bewijs:** documentatie die levend blijft, met gates die ongeteste
-wijzigingen tegenhouden: van 63 bevindingen naar nul. Zie
-[Documentatie die liegt is erger dan geen documentatie](/posts/2026-07-14-levende-documentatie-met-gates-en-agents/).
+## Eerder werk
 
-## AI-agents in operations
+Voor ik bij Schiphol begon, deed ik jaren platformwerk voor Nederlandse
+organisaties. De kennis is er nog, en wat ik erover schreef blijft staan:
 
-**Voor wie:** teams die AI-agents in beheer willen inzetten, zonder dat die
-gaan gokken of buiten hun grenzen werken.
+- **Eigen platforms.** Kubernetes opzetten of overnemen, migraties tussen
+  managed en eigen hardware, GitOps met Argo CD, Proxmox voor wanneer
+  Kubernetes te veel is.
+- **ISO 27001 waarbij de documentatie de praktijk volgt.** Het bewijs: van 63
+  bevindingen naar nul, in
+  [Documentatie die liegt is erger dan geen documentatie](/posts/2026-07-14-levende-documentatie-met-gates-en-agents/).
+- **AI-agents in operations.** Een agent begint bij de kennisbank, en wat hij
+  niet mag, wordt afgedwongen met hooks, permissions en de CI. Zie
+  [Context is alles](/posts/2026-11-04-context-is-alles/).
+- **Subsidies.** MIT-aanvragen, Innovatiebudget Digitale Overheid en WBSO,
+  met de technische onderbouwing erbij.
 
-**Wat je krijgt:**
+## Contact
 
-- Context: de agent begint bij de kennisbank, niet bij het model.
-- Kennisbanken: documentatie met eigenaar, reviewdatum en herkomst, zodat
-  een agent citeert in plaats van gokt.
-- Guardrails: wat een agent niet mag, wordt afgedwongen met hooks,
-  permissions en de CI, niet gevraagd in een prompt.
-
-**Bewijs:** [Context is alles](/posts/2026-11-04-context-is-alles/): van een
-MCP die agents naar de kennisbank stuurt naar SREna, een lokale SRE-agent.
-
-## Ook
-
-- **Subsidies:** MIT-aanvragen (MKB-innovatiestimulering Regio en
-  Topsectoren), Innovatiebudget Digitale Overheid en WBSO: schrijven en
-  begeleiden, met een technische onderbouwing die de RVO-toets doorstaat.
-- **SRE:** SLO's die bij de klant beginnen, en toil opruimen.
-- **Spreken:** talks en dev-sessies over SRE, AI-agents en context. Zie
-  [spreker](/spreker/).
-
-## Beschikbaarheid
-
-Per dag, per project, of als interim.
-
-Op afstand vanuit Noord-Holland, op locatie als het moet.
-
-Ik denk, ik test, ik doe. Voor code: spec-driven development.
-
-Mail [mark@westerweel.work](mailto:mark@westerweel.work).
+Een workshop of een talk? Mail
+[mark@westerweel.work](mailto:mark@westerweel.work) met datum, evenement en
+doelgroep. Een afgebakende opdracht rond SRE of een platform kan ook, in
+overleg.

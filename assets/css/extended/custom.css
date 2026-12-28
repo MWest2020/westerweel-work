@@ -1,23 +1,37 @@
-/* westerweel.work — terminal/hacker overlay on PaperMod.
+/* westerweel.work: the Westerweel Works look on PaperMod.
    Loaded automatically by PaperMod from assets/css/extended/.
    Theme updates won't touch this file. */
 
-/* ---------- Color palette ----------------------------------------------
-   Dark base, phosphor-green accent. Adjusted for long-form readability:
-   not pure #00FF00 (too aggressive at 16px body size). */
+/* ---------- Colour palette ---------------------------------------------
+   The brand colours of brand/README.md on a dark ground (the site is dark
+   only): ink as the ground, paper as the text, light sea green as the accent.
+   Coral is the fifth tile of the logo and never a colour for text; here it
+   only marks small shapes (a list dot, the number of a line).
+   Contrast on the ground #111a2e (WCAG): text 14.6, muted 8.0, accent 7.1,
+   visited 7.5. On the raised ground #1a2742: text 12.6, muted 6.9, accent 6.1. */
 
 :root {
-  --westerweel-bg:           #0d1117;   /* near-black, slight blue tint */
-  --westerweel-bg-elevated:  #161b22;   /* code blocks, hover states */
-  --westerweel-border:       #30363d;
-  --westerweel-text:         #c9d1d9;   /* off-white, easy on eyes */
-  --westerweel-text-muted:   #8b949e;
-  --westerweel-accent:       #3fb950;   /* phosphor green, dimmed */
-  --westerweel-accent-hover: #56d364;
-  --westerweel-link-visited: #58a6ff;   /* keeps visited links distinguishable */
+  --ww-ink:    #1c2b4a;
+  --ww-coral:  #e9705b;
+  --ww-sea:    #5fb3a6;
+  --ww-paper:  #f5f0e6;
+
+  --westerweel-bg:           #111a2e;   /* ink, deepened */
+  --westerweel-bg-elevated:  #1a2742;   /* cards, code blocks, hover states */
+  --westerweel-border:       #33446b;
+  --westerweel-text:         #ebe6da;   /* paper, a little dimmed for long reads */
+  --westerweel-text-muted:   #a9b4c9;
+  --westerweel-accent:       #5fb3a6;   /* sea light */
+  --westerweel-accent-hover: #8fd3c7;
+  --westerweel-link-visited: #9db8e8;
+
+  --ww-serif: "Fraunces", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --ww-sans:  system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ww-mono:  "IBM Plex Mono", ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, "DejaVu Sans Mono", monospace;
 }
 
 /* Override PaperMod's dark theme variables */
+:root[data-theme="dark"],
 .dark {
   --theme:           var(--westerweel-bg);
   --entry:           var(--westerweel-bg-elevated);
@@ -32,27 +46,48 @@
 }
 
 /* ---------- Typography --------------------------------------------------
-   System mono stack — no external fonts, no FOUT, no privacy leak. */
+   The two faces of the logo, served from the site itself (static/fonts/,
+   SIL OFL 1.1): Fraunces 600 for headings, IBM Plex Mono 500 for the menu and
+   small labels. Body text is the system's own sans: nothing to download.
+   font-display: swap, so text shows at once in the fallback face. */
 
-body {
-  font-family: ui-monospace, "SF Mono", "Cascadia Code", "Source Code Pro",
-               Menlo, Consolas, "DejaVu Sans Mono", monospace;
-  font-size: 15px;
-  line-height: 1.7;
-  font-feature-settings: "calt", "liga";
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/fraunces-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
 }
 
-/* Headings: slightly tighter, more presence */
+body {
+  font-family: var(--ww-sans);
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+pre, code, kbd, samp {
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+}
+
 h1, h2, h3, h4, h5, h6 {
+  font-family: var(--ww-serif);
   font-weight: 600;
   letter-spacing: -0.01em;
+  line-height: 1.2;
 }
 
 h1 { font-size: 1.7rem; }
 h2 { font-size: 1.35rem; margin-top: 2em; }
 h3 { font-size: 1.1rem;  margin-top: 1.5em; }
 
-/* ---------- Links: phosphor green accent -------------------------------- */
+/* ---------- Links: sea-green accent -------------------------------- */
 
 .post-content a,
 .first-entry a,
@@ -60,7 +95,7 @@ h3 { font-size: 1.1rem;  margin-top: 1.5em; }
 a {
   color: var(--westerweel-accent);
   text-decoration: none;
-  border-bottom: 1px dotted var(--westerweel-accent);
+  border-bottom: 1px solid color-mix(in srgb, var(--westerweel-accent) 45%, transparent);
   transition: color .15s ease, border-color .15s ease;
 }
 
@@ -102,10 +137,12 @@ a:hover {
   .logo a .brand-logo { height: 28px; }
 }
 
-/* Menu items: terminal-prompt feel */
+/* Menu items: the mono face of the logo */
 .menu a {
   color: var(--westerweel-text-muted);
-  font-size: 0.9rem;
+  font-family: var(--ww-mono);
+  font-weight: 500;
+  font-size: 0.82rem;
   padding: 0.3em 0.6em;
   border-radius: 3px;
   transition: color .15s ease, background-color .15s ease;
@@ -168,7 +205,7 @@ a:hover {
 /* ---------- Post content ------------------------------------------------ */
 
 .post-title {
-  font-size: 1.8rem;
+  font-size: 2.2rem;
   margin-bottom: 0.3em;
 }
 
@@ -223,7 +260,7 @@ a:hover {
   color: var(--westerweel-accent);
 }
 
-/* ---------- Selection: green highlight, BBS-style ----------------------- */
+/* ---------- Selection ----------------------- */
 
 ::selection {
   background: var(--westerweel-accent);
@@ -400,22 +437,6 @@ a:hover {
 .bc-next { margin-top: 2rem; }
 .bc-next h2 { font-size: 1.1rem; margin-bottom: 0.3rem; }
 
-/* Home: one line under the intro that points at /diensten/ and /spreker/
-   (and /en/services/, /en/speaker/). Set in hugo.toml homeInfoParams. */
-.cta { margin: 1.2em 0; }
-.home-info .cta-link {
-  display: inline-block;
-  margin: 0.5em 0.6em 0 0;
-  padding: 0.25em 0.9em;
-  border: 1px solid var(--westerweel-accent);
-  border-radius: 4px;
-}
-.home-info .cta-link::after { content: " \2192"; }
-.home-info .cta-link:hover {
-  background: var(--westerweel-bg-elevated);
-  border-color: var(--westerweel-accent-hover);
-}
-
 /* Placeholders that wait on Mark (headshot, past talks, availability).
    Easy to spot in a preview, easy to grep: class="todo". */
 .post-content .todo {
@@ -478,3 +499,202 @@ a:hover {
   .post-content .code-where { grid-template-columns: 1fr; gap: 0; }
   .post-content .code-where dd { margin-bottom: 0.5rem; }
 }
+
+/* ---------- Buttons (home, app cards) -----------------------------------
+   A link that is a way out: the app's website, a store, the next page. */
+a.btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.35em 1em;
+  border: 1px solid var(--westerweel-accent);
+  border-radius: 8px;
+  font-family: var(--ww-mono);
+  font-weight: 500;
+  font-size: 0.86rem;
+  color: var(--westerweel-accent);
+  background: transparent;
+  transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+}
+a.btn:hover {
+  background: var(--westerweel-bg-elevated);
+  border-color: var(--westerweel-accent-hover);
+  color: var(--westerweel-accent-hover);
+}
+a.btn-primary {
+  background: var(--westerweel-accent);
+  color: var(--westerweel-bg);
+}
+a.btn-primary:hover {
+  background: var(--westerweel-accent-hover);
+  color: var(--westerweel-bg);
+}
+a:focus-visible, summary:focus-visible, button:focus-visible {
+  outline: 2px solid var(--ww-paper);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ---------- Home (layouts/index.html) ----------------------------------
+   Wider than a reading page: the app cards need the room. */
+.main:has(> .home) { max-width: calc(1040px + var(--gap) * 2); }
+.home { color: var(--westerweel-text); }
+.home p { margin: 0 0 0.9em; }
+.home h2 { font-size: 1.7rem; margin: 0 0 0.4em; }
+.home h3 { font-size: 1.2rem; margin: 0; }
+
+.eyebrow, .app-kicker, .soft-status {
+  font-family: var(--ww-mono);
+  font-weight: 500;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  color: var(--westerweel-accent);
+}
+
+.home-hero { padding: 2.2rem 0 1.2rem; max-width: 46rem; }
+.home-hero .eyebrow { margin-bottom: 0.9rem; }
+.home-hero h1 {
+  font-size: clamp(2.1rem, 5.2vw, 3.3rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.1rem;
+  color: var(--ww-paper);
+  text-wrap: balance;
+}
+.home-lead { font-size: 1.14rem; line-height: 1.6; color: var(--westerweel-text); max-width: 40rem; }
+.home-cta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.4rem !important; }
+
+/* The three lines. */
+.lines {
+  list-style: none; margin: 1.6rem 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
+}
+.line {
+  position: relative;
+  border-top: 2px solid var(--westerweel-border);
+  padding: 0.9rem 0 0;
+}
+.line:first-child { border-top-color: var(--ww-coral); }
+.line-n {
+  display: block;
+  font-family: var(--ww-mono); font-weight: 500; font-size: 0.8rem;
+  color: var(--westerweel-text-muted);
+  margin-bottom: 0.3rem;
+}
+.line-title a { color: var(--ww-paper); border-bottom: 0; }
+.line-title a::after { content: " \2192"; color: var(--westerweel-accent); }
+.line-title a:hover { color: var(--westerweel-accent-hover); }
+.line p { color: var(--westerweel-text-muted); font-size: 0.97rem; margin: 0.4rem 0 0; }
+
+.home-section { margin-top: 4rem; }
+.section-intro { color: var(--westerweel-text-muted); max-width: 40rem; }
+.section-foot { margin-top: 1.2rem !important; color: var(--westerweel-text-muted); }
+
+/* App cards: text left, three store screenshots right. */
+.app-cards { display: grid; gap: 1.2rem; margin-top: 1.4rem; }
+.app-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 1.6rem;
+  align-items: center;
+  background: var(--westerweel-bg-elevated);
+  border: 1px solid var(--westerweel-border);
+  border-radius: 16px;
+  padding: 1.6rem;
+}
+.app-head { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 0.9rem; }
+.app-icon { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+.app-card .app-name { font-size: 1.6rem; margin: 0; color: var(--ww-paper); }
+.app-kicker { margin: 0.1rem 0 0 !important; }
+.app-body { margin: 0 0 0.8em; }
+.app-facts { list-style: none; margin: 0 0 1.1rem; padding: 0; font-size: 0.95rem; color: var(--westerweel-text-muted); }
+.app-facts li { padding-left: 1.1rem; position: relative; margin: 0.15rem 0; }
+.app-facts li::before {
+  content: ""; position: absolute; left: 0; top: 0.62em;
+  width: 0.42rem; height: 0.42rem; border-radius: 1px;
+  background: var(--ww-coral); transform: rotate(45deg);
+}
+.app-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 0.7rem !important; }
+.app-more { font-size: 0.9rem; color: var(--westerweel-text-muted); margin: 0 !important; }
+.app-shots {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7rem;
+}
+.app-shots img {
+  display: block; width: 100%; height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--westerweel-border);
+  background: var(--ww-paper);
+}
+/* In a reading page (/apps/) the card is one column. */
+.post-content h2 { font-size: 1.5rem; }
+.post-content a.btn { box-shadow: none; }
+.post-content .app-card { grid-template-columns: 1fr; }
+.post-content .app-card .app-name { margin: 0; }
+.post-content .app-card ul { padding: 0; }
+.post-content .app-card img { margin: 0; }
+.post-content .app-card .app-icon { border-radius: 14px; }
+.post-content .app-facts li { margin: 0.15rem 0; }
+
+/* Software: two plain cards. */
+.soft-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; margin-top: 1.2rem; }
+.soft-card {
+  border: 1px solid var(--westerweel-border);
+  border-radius: 16px;
+  padding: 1.3rem 1.4rem;
+}
+.soft-card h3 { font-size: 1.35rem; color: var(--ww-paper); }
+.soft-status { margin: 0.15rem 0 0.7rem !important; }
+.soft-links { font-size: 0.95rem; margin: 0 !important; }
+
+/* Site reliability: text beside a short list. */
+.home-split { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 2rem; align-items: start; }
+.tick-list {
+  list-style: none; margin: 0.4rem 0 0; padding: 1.1rem 1.3rem;
+  border-left: 2px solid var(--westerweel-accent);
+  background: var(--westerweel-bg-elevated);
+  border-radius: 0 12px 12px 0;
+  font-family: var(--ww-mono); font-weight: 500; font-size: 0.86rem;
+}
+.tick-list li { margin: 0.45rem 0; }
+.link-row { color: var(--westerweel-text-muted); }
+
+/* Workshops and talks: three doors. */
+.door-list { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+a.door {
+  display: block; height: 100%;
+  border: 1px solid var(--westerweel-border);
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  color: var(--westerweel-text);
+}
+a.door:hover { border-color: var(--westerweel-accent); background: var(--westerweel-bg-elevated); color: var(--westerweel-text); }
+.door-label { display: block; font-family: var(--ww-serif); font-weight: 600; font-size: 1.2rem; color: var(--ww-paper); }
+.door-label::after { content: " \2192"; color: var(--westerweel-accent); }
+.door-text { display: block; color: var(--westerweel-text-muted); font-size: 0.95rem; margin-top: 0.2rem; }
+
+.post-rows { list-style: none; margin: 0.8rem 0 0; padding: 0; }
+.post-rows li { padding: 0.55rem 0; border-top: 1px solid var(--westerweel-border); display: flex; gap: 1rem; align-items: baseline; }
+.post-rows li:last-child { border-bottom: 1px solid var(--westerweel-border); }
+.post-rows time { font-family: var(--ww-mono); font-weight: 500; font-size: 0.8rem; color: var(--westerweel-text-muted); flex: none; }
+
+.home-contact { margin-bottom: 1rem; }
+
+@media (max-width: 860px) {
+  .app-card { grid-template-columns: 1fr; padding: 1.2rem; }
+  .home-split { grid-template-columns: 1fr; gap: 1rem; }
+}
+@media (max-width: 700px) {
+  .lines, .soft-cards, .door-list { grid-template-columns: 1fr; }
+  .home-section { margin-top: 3rem; }
+  .home-hero { padding-top: 1.2rem; }
+  .post-rows li { flex-direction: column; gap: 0.1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+/* Press pages: the screenshot grid (was inline styles, which the CSP blocks). */
+.press-shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 1rem 0; }
+.post-content .press-shots a { box-shadow: none; border-bottom: 0; }
+.post-content .press-shots img { width: 100%; border-radius: 8px; margin: 0; }

@@ -1,0 +1,6 @@
+{{- /* The app cards of data/home.yml, for /apps/ and /en/apps/. */ -}}
+<div class="app-cards">
+{{- range site.Data.home.apps }}
+{{ partial "app-card.html" (dict "app" . "lang" $.Page.Lang "level" 2) }}
+{{- end }}
+</div>

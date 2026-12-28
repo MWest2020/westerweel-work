@@ -1,11 +1,23 @@
 ---
 title: "Projects"
 translationKey: "projecten"
-summary: "Personal projects: sovereign tooling, an agent ecosystem on my own hardware, and measurable internet standards."
+summary: "What I make: apps and games, software for organisations, and the platform it runs on."
 ---
 
-Personal work, next to the consulting. Common thread: open source where
-possible, own hardware where necessary, and boring-but-auditable over clever.
+What I make, in three groups: the apps, software for organisations, and the
+platform it runs on. Common thread: open source where possible, own hardware
+where necessary, and boring-but-auditable over clever.
+
+## Apps and games
+
+**Bazibo** is for children from age 3: more than 50 games, with no ads and no
+tracking. **Cortibo** is for grown-ups: calm puzzles and games, also without
+ads. In both, every game has a free part, and one euro, paid once, opens
+everything. The full story is on [apps](/en/apps/).
+
+- **Bazibo:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo), [App Store](https://apps.apple.com/app/id6842174422), [code](https://github.com/MWest2020/bazibo) (MIT), [press kit](/en/bazibo-press/)
+- **Cortibo:** [cortibo.nl](https://cortibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.zirabo), [App Store](https://apps.apple.com/app/id6849249517)
+- The story behind it: [Your kid is not a data cow](/en/posts/2026-11-09-your-kid-is-not-a-data-cow/)
 
 ## Wordsworth — a sovereign PII pipeline
 
@@ -26,22 +38,30 @@ fail-closed on any doubt.
 - **Demo (synthetic data):** [mwest2020.github.io/wordsworth-demo](https://mwest2020.github.io/wordsworth-demo/)
 - **Code:** [github.com/MWest2020/wordsworth](https://github.com/MWest2020/wordsworth) (MIT)
 
-## Bazibo — games without ads
+## Lantri — audit preparation
 
-More than 50 games for kids aged 3 and up, without ads and without tracking.
-New in December: Planets, Feelings, the Dutch provinces as a map puzzle and
-Colour Fair for two. Also telling time, letters, puzzles, board games,
-colouring pages, dress-up and music. In English, Dutch, German, French
-and Spanish (French and Spanish still without the word games).
+Audit preparation for ISO 9001, ISO 27001 or NEN 7510, on the documents an
+organisation already has.
 
-No account, no cookies. Progress stays on the device itself; only a code
-entered for the full version is counted, once
-([privacy statement](https://bazibo.nl/en/privacy/)). Every game has a free part; for one euro, once, you get everything. The
-story behind it: [Your kid is not a data cow](/en/posts/2026-11-09-your-kid-is-not-a-data-cow/).
+- **Read-only.** Lantri reads your documents where they are, in Nextcloud or
+  Google Drive. Nothing is changed, moved or imported.
+- **Contradictions, with the quote.** Per topic you see what your documents
+  say and where they contradict each other. Every finding carries a literal
+  quote, which code compares word for word with the source. If it is not
+  there, it does not count.
+- **Where you stand per requirement.** With what weighs most at the top, and
+  per open point what is left to do before the audit.
+- **A person decides.** Lantri makes a proposal. You decide, the auditor
+  confirms or disputes, and everything is in a log.
 
-- **Play:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo) or the [App Store](https://apps.apple.com/app/id6842174422)
-- **Code:** [github.com/MWest2020/bazibo](https://github.com/MWest2020/bazibo) (MIT)
-- **Press:** [press kit](/en/bazibo-press/)
+**Status: in development.** Lantri runs as a demo and has been tested on
+sample documents of made-up organisations, not yet on customer documents.
+
+Interested? Mail [mark@westerweel.work](mailto:mark@westerweel.work).
+
+## The platform
+
+What all of the above runs on, and how I work with it.
 
 ## Ratatoskr — and the pattern behind it
 
