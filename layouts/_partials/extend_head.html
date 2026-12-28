@@ -28,3 +28,7 @@
 }
 </script>
 {{- end }}
+
+{{- /* Westerweel Works icon as SVG, for browsers that take one. The .ico, the PNGs,
+       the apple-touch-icon and the mask-icon are linked by the theme and live in static/. */}}
+<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | absURL }}">

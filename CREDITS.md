@@ -22,3 +22,9 @@ Lettertype: Cormorant Garamond (Christian Thalmann), SIL Open Font License 1.1, 
 `static/boekenclub/assets/fonts/OFL.txt`. Overgenomen uit tree-presentations.
 
 De boekcovers op de site zijn typografisch: geen uitgeverscover, geen dierlogo.
+
+## Logo (`brand/`, `static/brand/`, favicons)
+
+Het woordmerk is gezet in Fraunces (Undercase Type, Phaedra Charles en Flavia Zimbardi) en
+IBM Plex Mono (IBM, Mike Abbink met Bold Monday), allebei SIL Open Font License 1.1. De letters
+zijn omgezet naar paden; de fontbestanden zelf staan niet in deze repository.

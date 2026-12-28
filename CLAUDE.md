@@ -40,7 +40,9 @@ After a fresh clone, theme submodule must be initialized: `git submodule update 
 
 - `layouts/_partials/extend_footer.html` — adds the cookie-banner easter egg (extension point provided by PaperMod, not a fork).
 - `layouts/_partials/extend_head.html` — Person JSON-LD on home + about pages, with `sameAs` to GitHub/LinkedIn. SEO entity-recognition signal. Extension point provided by PaperMod, not a fork.
-- `layouts/_partials/header.html` — full copy of the theme header with one block patched so the language toggle links to the current page's translation (`.Translations`) instead of the language home (`site.Home.Translations`). Re-sync when bumping the theme submodule.
+- `layouts/_partials/header.html` — full copy of the theme header with two blocks patched: the language toggle links to the current page's translation (`.Translations`) instead of the language home (`site.Home.Translations`), and the logo link shows the Westerweel Works lockup (`static/brand/`) instead of the site title as text. Re-sync when bumping the theme submodule.
+
+**Logo and favicons.** The masters and the usage note are in `brand/` (not published by Hugo); `static/` holds copies of the files the site serves (favicons in the root, header logo in `static/brand/`). The theme links the `.ico`, PNG, apple-touch and mask icons by their default names; `extend_head.html` adds the SVG icon.
 
 **Archetype drives new-post frontmatter.** `archetypes/posts.md` is the template used by `hugo new content/...`. Posts are `draft: true` by default; flip to `false` to publish.
 
