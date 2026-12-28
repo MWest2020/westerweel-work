@@ -158,7 +158,11 @@ for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
   assert_grep "$f" 'id=app-cortibo' "Cortibo card on ${f#"$PUBLIC_DIR"/}"
   assert_grep "$f" 'hallo@bazibo.nl' "support address on ${f#"$PUBLIC_DIR"/}"
   assert_not_grep "$f" 'style=' "no inline style on ${f#"$PUBLIC_DIR"/} (site CSP)"
-  assert_not_grep "$f" '<img|<iframe|src=https?://' "nothing loaded from elsewhere on ${f#"$PUBLIC_DIR"/}"
+  # The site's own logo in the header is the one image allowed here.
+  if sed -E 's#<img class=brand-logo src=https://westerweel\.work/brand/[^>]*>##g' "$f" | grep -qE '<img|<iframe|src=https?://'; then
+    fail "nothing loaded from elsewhere on ${f#"$PUBLIC_DIR"/}"
+  else ok "nothing loaded from elsewhere on ${f#"$PUBLIC_DIR"/}"
+  fi
   assert_not_grep "$f" 'Nines|Zirabo' "only apps that take the code on ${f#"$PUBLIC_DIR"/}"
   assert_not_grep "$f" 'zoals Cortibo|such as Cortibo' "no single app as an example on ${f#"$PUBLIC_DIR"/} (Mark, 24 Dec 2026)"
 done
@@ -264,6 +268,28 @@ while IFS= read -r old; do
   else fail "stale name '$old' (data/renames.yml): $hits"
   fi
 done < <(sed -n 's/^[[:space:]]*-[[:space:]]*old:[[:space:]]*//p' data/renames.yml | tr -d '"')
+
+echo "==> Logo and favicons (brand/)"
+for f in favicon.ico favicon.svg favicon-16x16.png favicon-32x32.png apple-touch-icon.png safari-pinned-tab.svg \
+         brand/ww-lockup-horizontal-color-dark.svg brand/ww-mark-color-dark.svg; do
+  assert_file_exists "$PUBLIC_DIR/$f"
+done
+for page in index.html en/index.html nu/index.html en/now/index.html; do
+  assert_grep "$PUBLIC_DIR/$page" '<img class=brand-logo src=https://westerweel.work/brand/ww-lockup-horizontal-color-dark.svg alt="Westerweel Works"' "$page: logo in the header"
+  assert_grep "$PUBLIC_DIR/$page" '<link rel=icon type=image/svg\+xml href=https://westerweel.work/favicon.svg>' "$page: svg favicon linked"
+done
+for f in static/favicon.svg static/safari-pinned-tab.svg static/brand/*.svg; do
+  assert_not_grep "$f" '<style|style=|<script' "$f has no inline style or script (CSP)"
+done
+for pair in favicon/favicon.ico:favicon.ico favicon/favicon.svg:favicon.svg favicon/favicon-16x16.png:favicon-16x16.png \
+            favicon/favicon-32x32.png:favicon-32x32.png favicon/apple-touch-icon.png:apple-touch-icon.png \
+            favicon/safari-pinned-tab.svg:safari-pinned-tab.svg \
+            svg/ww-lockup-horizontal-color-dark.svg:brand/ww-lockup-horizontal-color-dark.svg \
+            svg/ww-mark-color-dark.svg:brand/ww-mark-color-dark.svg; do
+  if cmp -s "brand/${pair%%:*}" "static/${pair##*:}"; then ok "static/${pair##*:} equals its master in brand/"
+  else fail "static/${pair##*:} differs from brand/${pair%%:*}"
+  fi
+done
 
 echo
 echo "==> $PASS passed, $FAIL failed"

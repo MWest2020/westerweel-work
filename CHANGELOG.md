@@ -2,6 +2,13 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-28 (Logo Westerweel Works)
+
+- Logo op Marks mail van 28 december ("Agy 3 voor logo, woordmerk voor de typografie"): het tegel-W (vier tegels, de vijfde koraalrode wordt nog gelegd) met `westerweel` in Fraunces en `works` in IBM Plex Mono. Nieuwe map `brand/` met de SVG-masters (alleen beeldmerk, woordmerk, horizontaal en gestapeld; kleur licht en donker, mono, zwart, wit), PNG's, favicons en een gebruiksnotitie (`brand/README.md`).
+- Kop van de site: het logo in plaats van "$ westerweel.work" met de knipperende cursor; onder 350 px breed alleen het beeldmerk. De "$" voor de taalwissel is daarmee ook weg. Dit geldt voor alle pagina's, ook /nu/ (daar is alleen de kop geraakt).
+- Favicon, apple-touch-icon en mask-icon: de site had er geen (404 op /favicon.ico). Nu `favicon.ico`, `favicon.svg`, 16 en 32 px PNG, `apple-touch-icon.png` en `safari-pinned-tab.svg` in `static/`.
+- Smoke test: het logo staat in de kop van beide talen en van /nu/, de faviconbestanden bestaan en de kopieën in `static/` zijn gelijk aan de masters.
+
 ## 2026-12-26 (/code/: alleen welke apps)
 
 - /code/ en /en/code/ op Marks mail van 25 december ("Op de /code moet enkel staan welke apps beschikbaar zijn met een bestaande code. Geen nummers noemen."): de pagina noemt nu alleen de apps waarin een bestaande code werkt (Bazibo en Cortibo, elk met een korte regel en de links naar website, Google Play en App Store) en een regel voor vragen (hallo@bazibo.nl). Weg: de prijs, de vorm van de code, de menupaden met versienummers, de apparatenregel, "In een app gekocht?", "Werkt je code niet?" en "Wat we bijhouden". Nieuwe titel "Waar je code werkt" / "Where your code works". Smoke test controleert dat geen prijs, aantal apparaten of koopwoord terugkomt.

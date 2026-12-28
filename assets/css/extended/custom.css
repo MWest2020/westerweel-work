@@ -87,24 +87,19 @@ a:hover {
   color: var(--westerweel-text);
 }
 
-.logo a::before {
-  content: "$ ";
-  color: var(--westerweel-accent);
-  font-weight: normal;
+.logo a .brand-logo {
+  display: block;
+  height: 30px;
+  width: auto;
+  border-radius: 0;
 }
 
-/* Blinking cursor after the logo — subtle, only on home */
-.home-info .logo a::after,
-body.home .logo a::after {
-  content: "_";
-  color: var(--westerweel-accent);
-  animation: blink 1.2s step-end infinite;
-  margin-left: 2px;
+@media (max-width: 420px) {
+  .logo a .brand-logo { height: 24px; }
 }
 
-@keyframes blink {
-  0%, 50%  { opacity: 1; }
-  51%, 100% { opacity: 0; }
+@media (max-width: 349px) {
+  .logo a .brand-logo { height: 28px; }
 }
 
 /* Menu items: terminal-prompt feel */

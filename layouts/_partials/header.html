@@ -1,7 +1,7 @@
 {{/*
   Override of PaperMod's themes/PaperMod/layouts/_partials/header.html.
 
-  Only change: the language toggle in the header used to link to the
+  First change: the language toggle in the header used to link to the
   *home page* in the other language (`site.Home.Translations`), regardless
   of which page the visitor was on. With translationKey-paired content,
   we'd rather flip to the equivalent page in the other language.
@@ -10,6 +10,10 @@
     - Use the current page's .Translations if it has any.
     - Otherwise fall back to site.Home.Translations (e.g. for tag pages
       that have no per-language counterpart).
+
+  Second change (2026-12-28): the logo link shows the Westerweel Works
+  lockup (static/brand/, dark variant: the site is dark only) instead of
+  the site title as text. The title stays in the link's `title`.
 
   Everything else is verbatim from PaperMod. Re-sync this file when
   bumping the PaperMod submodule.
@@ -44,7 +48,13 @@
                 {{- else if hasPrefix site.Params.label.iconSVG "<svg" }}
                     {{ site.Params.label.iconSVG | safeHTML }}
                 {{- end -}}
-                {{- $label_text -}}
+                {{- /* Patched: the Westerweel Works lockup instead of the site title as text.
+                       Source of the file: brand/svg/ (see brand/README.md). */}}
+                <picture>
+                    {{- /* Under 350 px the lockup would push the language toggle to a second line: mark only. */}}
+                    <source media="(max-width: 349px)" srcset="{{ "brand/ww-mark-color-dark.svg" | absURL }}" width="56" height="30">
+                    <img class="brand-logo" src="{{ "brand/ww-lockup-horizontal-color-dark.svg" | absURL }}" alt="Westerweel Works" width="248" height="30">
+                </picture>
             </a>
             {{- end }}
 
