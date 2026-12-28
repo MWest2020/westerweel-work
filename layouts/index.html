@@ -13,15 +13,27 @@
 <div class="home">
 
 <section class="home-hero" aria-labelledby="home-h1">
-  <p class="eyebrow">{{ $t.eyebrow }}</p>
-  <h1 id="home-h1">{{ $t.h1 }}</h1>
-  <p class="home-lead">{{ $t.lead }}</p>
-  <p class="home-cta">
-    {{- range $t.cta }}
-    <a class="btn{{ if .primary }} btn-primary btn-big{{ end }}" href="{{ .url | safeURL }}">{{ .label }}</a>
+  <div class="hero-text">
+    <p class="eyebrow">{{ $t.eyebrow }}</p>
+    <h1 id="home-h1">{{ $t.h1 }}</h1>
+    <p class="home-lead">{{ $t.lead }}</p>
+    <p class="home-cta">
+      {{- range $t.cta }}
+      <a class="btn{{ if .primary }} btn-primary btn-big{{ end }}" href="{{ .url | safeURL }}">{{ .label }}</a>
+      {{- end }}
+    </p>
+    <p class="cta-note">{{ $t.cta_note }}</p>
+  </div>
+  {{- /* Two screenshots of the shipped apps: the proof, in the first screen. Not lazy: they are above the fold. */}}
+  <ul class="hero-shots">
+    {{- range $i, $f := slice (printf "apps/bazibo/%s-1-start.png" $lang) (printf "apps/cortibo/%s-2-honeybomb.png" $lang) }}
+    {{- with resources.Get $f }}
+    {{- $small := .Resize "270x webp q82" }}
+    {{- $big := .Resize "540x webp q82" }}
+    <li><img src="{{ $small.RelPermalink }}" srcset="{{ $small.RelPermalink }} 270w, {{ $big.RelPermalink }} 540w" sizes="(max-width: 860px) 40vw, 200px" width="{{ $small.Width }}" height="{{ $small.Height }}" alt="{{ index $t.hero_alts $i }}" decoding="async"></li>
     {{- end }}
-  </p>
-  <p class="cta-note">{{ $t.cta_note }}</p>
+    {{- end }}
+  </ul>
 </section>
 
 <section class="home-section" id="aanbod" aria-labelledby="home-offer-h">
@@ -47,6 +59,7 @@
     {{- end }}
   </div>
   <p class="section-foot">{{ $t.apps_more }} <a href="{{ $t.apps_all.url }}">{{ $t.apps_all.label }}</a></p>
+  <p class="section-cta"><a class="btn btn-primary btn-big" href="{{ $t.apps_cta.url | safeURL }}">{{ $t.apps_cta.label }}</a></p>
 </section>
 
 <section class="home-section" id="werkwijze" aria-labelledby="home-how-h">

@@ -53,6 +53,10 @@ Een app toevoegen: een blok onder `apps:` in `data/home.yml`, het icoon als
 bewering moet na te gaan zijn (bovenaan `data/home.yml` staat waar elke
 vandaan komt).
 
+Een samenwerking tonen: een regel in `data/partners.yml` met `approved: true`,
+pas nadat de partner schriftelijk akkoord is (naam en logo). Zonder goedgekeurde
+regel toont de homepage de strook niet.
+
 De lettertypes van het logo (Fraunces, IBM Plex Mono) staan in `static/fonts/`
 en worden vanaf de site zelf geladen, nooit van een ander.
 

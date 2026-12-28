@@ -2,6 +2,18 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-29 (Westerweel Works als studio, met calls to action)
+
+Op Marks mail van 28 december na de eerste preview ("Is het duidelijk? Call to actions? Wat doet Westerweel Works. Straks een carrousel met samenwerkingen. […] een professionele uitstraling en klanten binnen harken. Mobiele apps en straks voor Lantri."). Dit vervangt de homepage van de ronde hieronder; de rest daarvan blijft gelden.
+
+- **Positionering**: Westerweel Works is de studio die mobiele apps en spellen bouwt, voor mezelf en voor klanten. De homepage opent met "Ik bouw mobiele apps en spellen. Ook die van jou.", twee screenshots van de eigen apps en één hoofdknop. De drie gelijke lijnen zijn weg: site reliability en workshops staan lager, onder "Naast de studio".
+- **Calls to action**: "Laat je app bouwen" (bovenaan en na de apps) en "Mail me over je app" (na de werkwijze), een knop voor een workshop en "Houd me op de hoogte" bij Lantri. Allemaal mailto-links met een ingevuld onderwerp en, voor de app, drie vragen in de mail. Het adres staat leesbaar bij de eerste knop. Geen formulier, geen planner, niets van anderen. Dezelfde knoppen op /apps/, /workshops/ en bij Lantri op /projecten/.
+- **Wat je krijgt**: vier punten (Android, iPhone, iPad en web; geen tracking; toegankelijk; meertalig en offline), elk met de plek waar je het in een eigen app kunt nakijken. Geen klanten, prijzen of aantallen: die zijn er niet om na te gaan.
+- **Hoe het werkt**: gesprek, prototype, stores, onderhoud. Beschreven zoals ik aan de eigen apps werk; terugdraaien zonder verlies staat er alleen voor het web, want alleen daar is het vastgelegd.
+- **Samenwerkingen**: een strook op de homepage die alleen toont wat in `data/partners.yml` op `approved: true` staat. Er staat nog niets in, dus er wordt niets getoond, ook geen kop. Een naam komt pas in dat bestand na een schriftelijk ja van de partner: de repository is openbaar.
+- **Lantri** staat als "Binnenkort · nu een demo" onder "Voor organisaties", vóór Wordsworth.
+- **Smoke test**: de eerste knop is de hoofdknop, die drie keer terugkomt; het adres staat erbij; geen formulier of planner; de volgorde van de secties; vier punten met elk een bewijs; vier stappen; en de strook samenwerkingen toont precies wat is goedgekeurd (ook met een proefbouw met één goedgekeurde en één niet-goedgekeurde regel).
+
 ## 2026-12-28 (Site herzien: apps, site reliability, workshops)
 
 Op Marks bericht van 28 december ("mijn westerweel.work site herzien en aanpassen aan mijn activiteiten. voornamelijk dus app bouwer nu en site reliability. ook beschikbaar voor workshops"; later: "lantri zeker wel alvast noemen").

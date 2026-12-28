@@ -41,6 +41,6 @@ What is in these apps can be in yours: Android, iPhone, iPad and web, no
 tracking, accessible, in several languages and offline. How I work is on the
 [home page](/en/#werkwijze). Email me what you want to make and who it is for.
 
-<p class="cta-row"><a class="btn btn-primary btn-big" href="mailto:mark@westerweel.work?subject=A%20conversation%20about%20an%20app">Plan a conversation</a></p>
+<p class="cta-row"><a class="btn btn-primary btn-big" href="mailto:mark@westerweel.work?subject=A%20conversation%20about%20an%20app">Email me about your app</a></p>
 
 Questions about an app or about your code? Email **hallo@bazibo.nl**.

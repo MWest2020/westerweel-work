@@ -8,8 +8,9 @@
 #   - Header lang-menu links to the current page's translation, not the
 #     home page (regression test for the "switch to EN goes to /en/" bug).
 #   - Cookie-banner partial is included on both language homes.
-#   - The home page tells the three lines (apps, site reliability, workshops
-#     and talks) with the app tiles, and names no unreleased project.
+#   - The home page says what the studio does, with the calls to action
+#     (mailto only), the offer with its proof, the app tiles and the steps,
+#     and shows a collaboration only when it is approved.
 #
 # It does NOT exercise JavaScript, does NOT hit the live site, and does
 # NOT validate HTML beyond grep-level pattern matches. Run from repo root:
@@ -140,19 +141,20 @@ assert_not_grep "$PUBLIC_DIR/en/index.html" 'Ik bouw'                           
 for pair in "index.html:" "en/index.html:/en"; do
   f="$PUBLIC_DIR/${pair%%:*}"; pre="${pair##*:}"; name="${pair%%:*}"
   # The primary call to action is the first button of the page and a mailto with a subject.
-  if grep -o '<a class="btn[^>]*>' "$f" | head -1 | grep -q 'btn-primary btn-big" href="mailto:mark@westerweel.work?subject='; then ok "$name: the first button is the primary call to action (mailto with a subject)"
+  if (grep -oE '<a class="?btn[^>]*>' "$f" || true) | head -1 | grep -q 'btn-primary btn-big" href="mailto:mark@westerweel.work?subject='; then ok "$name: the first button is the primary call to action (mailto with a subject)"
   else fail "$name: the first button is not the primary mailto call to action"; fi
-  n=$(grep -o 'btn-primary btn-big" href="mailto:mark@westerweel.work?subject=' "$f" | wc -l)
-  if [[ "$n" -ge 2 ]]; then ok "$name: the call to action is repeated ($n times)"; else fail "$name: the call to action appears $n times, expected 2 or more"; fi
+  n=$( (grep -o 'btn-primary btn-big" href="mailto:mark@westerweel.work?subject=' "$f" || true) | wc -l)
+  if [[ "$n" -ge 3 ]]; then ok "$name: the call to action is repeated ($n times)"; else fail "$name: the call to action appears $n times, expected 3 or more (hero, after the apps, the band)"; fi
+  assert_grep "$f" 'class=cta-note>[^<]*mark@westerweel.work' "$name: the address is readable beside the first call to action"
   assert_grep "$f" 'subject=Lantri'   "$name: a Lantri keep-me-posted mailto"
   assert_grep "$f" 'subject=Workshop' "$name: a workshop mailto"
   assert_not_grep "$f" '<form|<input|calendly|cal\.com|typeform' "$name: no form and no scheduling service"
   # The order is the story: the offer, the apps as proof, how it works, then the rest.
   if tr '\n' ' ' < "$f" | grep -qE 'id=aanbod.*id=apps.*id=werkwijze.*id=software.*id=sre.*id=workshops'; then ok "$name: offer, apps, how it works, software, then SRE and workshops"
   else fail "$name: the sections are not in the agreed order"; fi
-  n=$(grep -o '<li class=offer-item>' "$f" | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: four offer points"; else fail "$name: $n offer points, expected 4"; fi
-  n=$(grep -o '<p class=offer-proof>' "$f" | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: every offer point names its proof"; else fail "$name: $n proofs, expected 4"; fi
-  n=$(grep -o '<li class=step>' "$f" | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: four steps"; else fail "$name: $n steps, expected 4"; fi
+  n=$( (grep -o '<li class=offer-item>' "$f" || true) | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: four offer points"; else fail "$name: $n offer points, expected 4"; fi
+  n=$( (grep -o '<p class=offer-proof>' "$f" || true) | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: every offer point names its proof"; else fail "$name: $n proofs, expected 4"; fi
+  n=$( (grep -o '<li class=step>' "$f" || true) | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: four steps"; else fail "$name: $n steps, expected 4"; fi
   assert_grep "$f" 'id=app-bazibo'  "$name: Bazibo tile"
   assert_grep "$f" 'id=app-cortibo' "$name: Cortibo tile"
   assert_grep "$f" 'href=https://bazibo.nl/'  "$name: links bazibo.nl"
@@ -160,7 +162,7 @@ for pair in "index.html:" "en/index.html:/en"; do
   assert_grep "$f" "href=$pre/(boekenclub|bookclub)/" "$name: links the book club"
   assert_grep "$f" "href=$pre/workshops/"             "$name: links workshops"
   shots=$(grep -oE '<img( class=app-icon)? src=/apps/[a-z]*/[^ ]*\.webp' "$f" | wc -l)
-  if [[ "$shots" -eq 8 ]]; then ok "$name: two icons and six screenshots, served from the site"; else fail "$name: $shots app images, expected 8"; fi
+  if [[ "$shots" -eq 10 ]]; then ok "$name: two icons and eight screenshots (two in the hero), served from the site"; else fail "$name: $shots app images, expected 10"; fi
   while IFS= read -r img; do
     if [[ -f "$PUBLIC_DIR$img" ]]; then :; else fail "$name: image $img missing"; fi
   done < <(grep -o '/apps/[a-z]*/[^ ">]*\.webp' "$f" | sort -u)
@@ -174,13 +176,22 @@ for pair in "index.html:" "en/index.html:/en"; do
   else ok "$name loads nothing from elsewhere"; fi
 done
 # Collaborations: shown only when approved (data/partners.yml). No approved entry: nothing rendered.
-approved=$( (grep -E '^[[:space:]]+approved:[[:space:]]*true' data/partners.yml || true) | wc -l)
+approved=$( (grep -E '^[[:space:]]*(-[[:space:]]+)?approved:[[:space:]]*(true|yes|on)[[:space:]]*(#.*)?$' data/partners.yml || true) | wc -l)
 for f in "$PUBLIC_DIR/index.html" "$PUBLIC_DIR/en/index.html"; do
   shown=$( (grep -o '<li class=partner>' "$f" || true) | wc -l)
   if [[ "$shown" -eq "$approved" ]]; then ok "${f#"$PUBLIC_DIR"/}: $shown collaborations shown, $approved approved"
   else fail "${f#"$PUBLIC_DIR"/}: $shown collaborations shown but $approved approved"; fi
   if [[ "$approved" -eq 0 ]]; then assert_not_grep "$f" 'id=samenwerkingen|home-partners-h' "${f#"$PUBLIC_DIR"/}: no empty collaborations strip"; fi
 done
+# The filter itself: a build with one approved and one unapproved entry shows only the first.
+fx=$(mktemp -d)
+mkdir -p "$fx/data" && cp data/*.yml data/*.json "$fx/data/"
+printf 'partners:\n  - name: "Fixture Shown"\n    approved: true\n  - name: "Fixture Hidden"\n    approved: false\n  - name: "Fixture Unmarked"\n' > "$fx/data/partners.yml"
+if HUGO_DATADIR="$fx/data" "$HUGO_BIN" --quiet --minify -d "$fx/out" >/dev/null 2>&1; then
+  if grep -q 'Fixture Shown' "$fx/out/index.html" && ! grep -qE 'Fixture Hidden|Fixture Unmarked' "$fx/out/index.html"; then ok "collaborations: only the approved fixture entry is rendered"
+  else fail "collaborations: the approved filter does not hold"; fi
+else fail "collaborations: the fixture build failed"; fi
+rm -rf "$fx"
 # Menu: apps first.
 assert_grep "$PUBLIC_DIR/index.html"    'id=menu.*href=https://westerweel.work/apps/.*href=https://westerweel.work/diensten/.*href=https://westerweel.work/workshops/'          "NL menu: apps, sre, workshops"
 assert_grep "$PUBLIC_DIR/en/index.html" 'id=menu.*href=https://westerweel.work/en/apps/.*href=https://westerweel.work/en/services/.*href=https://westerweel.work/en/workshops/' "EN menu: apps, sre, workshops"
@@ -209,7 +220,7 @@ echo "==> only public projects are named; Lantri without a link to its site"
 # (one name per line, a regular expression each). Without the file the check is skipped.
 PRIVATE_NAMES_FILE="${PRIVATE_NAMES_FILE:-$HOME/.config/westerweel-work/private-names.txt}"
 if [[ -s "$PRIVATE_NAMES_FILE" ]]; then
-  hits=$(grep -rliE -f "$PRIVATE_NAMES_FILE" content data/home.yml layouts hugo.toml i18n 2>/dev/null || true)
+  hits=$(grep -rliE -f "$PRIVATE_NAMES_FILE" content data/home.yml data/partners.yml layouts hugo.toml i18n 2>/dev/null || true)
   if [[ -z "$hits" ]]; then ok "no name from the private list in content, data, layouts or config"
   else fail "a name from the private list appears in: $(echo $hits)"; fi
 else

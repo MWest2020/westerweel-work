@@ -11,7 +11,7 @@
   <ul class="partners">
     {{- range . }}
     <li class="partner">
-      {{- $logo := "" }}{{ with .logo }}{{ $logo = resources.Get . }}{{ end }}
+      {{- $logo := "" }}{{ with .logo }}{{ $logo = resources.Get . }}{{ if not $logo }}{{ errorf "data/partners.yml: logo %q not found under assets/" . }}{{ end }}{{ end }}
       {{- if .url }}<a class="partner-link" href="{{ .url }}" rel="noopener">{{ end }}
       {{- with $logo }}<img class="partner-logo" src="{{ .RelPermalink }}" alt="" width="120" height="48" loading="lazy" decoding="async">{{ end }}
       <span class="partner-name">{{ .name }}</span>

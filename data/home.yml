@@ -10,14 +10,16 @@
 #            and English; the store apps have fewer games and Dutch and English only,
 #            and the card says so).
 #   Counting a code: Bazibo's and Cortibo's privacy policies.
-#   Wordsworth  its README (PostgreSQL, OpenSearch, Ollama, S3) and the public demo.
+#   Wordsworth  its README and the public demo.
 #   Lantri   docs/reference/site-claims.md in its repository (C01-C06, C22, C33, C43)
 #            and the README's "Status: demo". Nothing about how it is built inside,
 #            no norm text, no link to its site (login only).
 #   The offer (what you get, how it works): each point names its proof in a shipped
 #            app. Bazibo: README and AGENTS.md (Capacitor for Android and iOS, the
 #            store purchase, offline, the strict CSP, screen readers and axe-core,
-#            the acceptance site, promote, kill and roll back). No client, price or
+#            the acceptance site, promote, kill and roll back: rolling back without
+#            loss is documented for the website, so the text says "on the web").
+#            No client, price or
 #            number is named: there is none to check.
 # Only projects that are public are named here.
 
@@ -76,9 +78,9 @@ apps:
       body: "Rustige puzzels en spellen: Honeybomb, het woordspel op een honingraat, en verder sudoku, kruiswoord, woordzoeker, schaak, dammen en backgammon. Zonder reclame, zonder tracking, zonder account."
       facts:
         - "Achttien puzzels en spellen op cortibo.nl, in vijf talen (Honeybomb in het Nederlands en Engels)"
-        - "De apps in de winkels lopen achter: minder spellen, en alleen Nederlands en Engels"
         - "In elk spel gratis het makkelijkste niveau; alles voor €1, eenmalig"
         - "Een code van de website werkt ook in Bazibo"
+        - "In de stores nu nog minder spellen, in het Nederlands en Engels"
       alts:
         - "Cortibo, het beginscherm: Honeybomb, Woordzoeker, Kruiswoord en Woordraden"
         - "Cortibo, Honeybomb: woorden vegen op een honingraat"
@@ -95,9 +97,9 @@ apps:
       body: "Calm puzzles and games: Honeybomb, the word game on a honeycomb, plus sudoku, crosswords, word searches, chess, draughts and backgammon. No ads, no tracking, no account."
       facts:
         - "Eighteen puzzles and games on cortibo.nl, in five languages (Honeybomb in Dutch and English)"
-        - "The store apps are behind: fewer games, and Dutch and English only"
         - "The easiest level of every game is free; everything for €1, once"
         - "A code from the website also works in Bazibo"
+        - "Fewer games in the stores for now, in Dutch and English"
       alts:
         - "Cortibo, the home screen: Honeybomb, Word search, Crossword and Word guess"
         - "Cortibo, Honeybomb: swiping words on a honeycomb"
@@ -111,30 +113,31 @@ apps:
         - { label: "Where your code works", url: "/en/code/" }
 
 nl:
+  hero_alts: ["Bazibo, het beginscherm", "Cortibo, Honeybomb"]
   eyebrow: "Westerweel Works · de studio van Mark Westerweel"
   h1: "Ik bouw mobiele apps en spellen. Ook die van jou."
   lead: "Mijn eigen apps staan in Google Play en de App Store en draaien op het web, zonder reclame en zonder tracking. Zo bouw ik ook jouw app: van eerste gesprek tot in de stores, en daarna het onderhoud."
   cta:
-    - { label: "Laat je app bouwen", url: "mailto:mark@westerweel.work?subject=App%20laten%20bouwen", primary: true }
+    - { label: "Laat je app bouwen", url: "mailto:mark@westerweel.work?subject=App%20laten%20bouwen&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AWanneer%20moet%20het%20af%20zijn%3F", primary: true }
     - { label: "Bekijk mijn apps", url: "#apps" }
-  cta_note: "Je mailt mij rechtstreeks. Geen formulier, geen tussenpersoon."
+  cta_note: "Je mailt mij rechtstreeks: mark@westerweel.work. Geen formulier, geen tussenpersoon."
   offer_title: "Wat je krijgt"
-  offer_intro: "Alles hieronder zit al in mijn eigen apps. Je kunt het vandaag nakijken."
+  offer_intro: "Dit zit al in mijn eigen apps. Bij elk punt staat waar je het ziet."
   offer:
     - title: "Android, iPhone, iPad en web"
       text: "Eén app, die in Google Play en de App Store staat en ook in de browser draait."
       proof: "Bazibo en Cortibo staan in beide stores en op het web."
     - title: "Geen tracking"
-      text: "Geen reclame, geen analytics, geen SDK's van derden. De app doet geen verzoeken naar anderen."
-      proof: "In Bazibo dwingt een Content Security Policy dat af; de code is openbaar."
+      text: "Geen reclame, geen analytics, geen trackers. De app praat alleen met wat nodig is, zoals de store voor een aankoop."
+      proof: "In Bazibo blokkeert een Content Security Policy verzoeken naar andere servers dan de mijne; de code is openbaar."
     - title: "Toegankelijk"
       text: "Echte knoppen met namen voor schermlezers, zichtbare focus, minder beweging als je daarom vraagt."
-      proof: "Bazibo wordt bij elke wijziging automatisch op toegankelijkheid getest."
+      proof: "Bij elke wijziging aan Bazibo draait een automatische toegankelijkheidstest."
     - title: "Meertalig en offline"
       text: "Nederlands en Engels vanaf de eerste versie, meer talen als het nodig is. De app werkt ook zonder internet."
       proof: "Bazibo draait op bazibo.nl in acht talen en werkt offline."
   apps_title: "Het bewijs: mijn eigen apps"
-  apps_intro: "Ik verdien niets aan je aandacht of je gegevens. Je betaalt één keer een euro, of niets."
+  apps_intro: "Twee apps die ik heb bedacht, gebouwd en uitgebracht. Installeer ze en oordeel zelf."
   apps_more: "Meer is in de maak."
   apps_all: { label: "Alles over de apps", url: "/apps/" }
   how_title: "Hoe het werkt"
@@ -147,10 +150,11 @@ nl:
     - title: "Stores"
       text: "Ik bouw de Android- en iOS-app, regel de storepagina's en de beoordeling door Google en Apple, en zet de app live als jij het zegt."
     - title: "Onderhoud"
-      text: "Updates gaan eerst naar een testversie. Gaat er live iets mis, dan draai ik het terug zonder dat gebruikers iets kwijtraken."
+      text: "Updates gaan eerst naar een testversie. Gaat er op het web iets mis, dan zet ik de vorige versie terug en blijft de voortgang bewaard. In de stores breng ik een herstelde versie uit."
   band_title: "Een app in gedachten?"
-  band_text: "Mail me wat je wilt maken en voor wie. Je krijgt antwoord van mij, en dan plannen we een gesprek."
-  band_cta: { label: "Plan een gesprek", url: "mailto:mark@westerweel.work?subject=Gesprek%20over%20een%20app" }
+  band_text: "Mail wat je wilt maken en voor wie naar mark@westerweel.work. Ik antwoord zelf, en dan plannen we een gesprek."
+  apps_cta: { label: "Laat je app bouwen", url: "mailto:mark@westerweel.work?subject=App%20laten%20bouwen&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AWanneer%20moet%20het%20af%20zijn%3F" }
+  band_cta: { label: "Mail me over je app", url: "mailto:mark@westerweel.work?subject=Gesprek%20over%20een%20app&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AWanneer%20moet%20het%20af%20zijn%3F" }
   partners_title: "Samenwerkingen"
   software_title: "Voor organisaties"
   software_intro: "Naast de apps bouw ik software voor organisaties. Lantri komt binnenkort."
@@ -168,9 +172,9 @@ nl:
         - { label: "Demo met verzonnen data", url: "https://mwest2020.github.io/wordsworth-demo/" }
         - { label: "Code", url: "https://github.com/MWest2020/wordsworth" }
         - { label: "Meer", url: "/projecten/#wordsworth--soevereine-pii-straat" }
-  also_title: "Ook: site reliability en workshops"
+  also_title: "Naast de studio: site reliability en workshops"
   sre_title: "Site reliability"
-  sre_text: "Ik ben Site Reliability Engineer bij Schiphol. Thuis draait mijn eigen platform: een Kubernetes-cluster op drie mini-pc's, beheerd via GitOps, met een runbook per ingreep."
+  sre_text: "Naast de studio ben ik Site Reliability Engineer bij Schiphol. Thuis beheer ik mijn eigen Kubernetes-platform via GitOps, met een runbook per ingreep."
   sre_links:
     - { label: "Wat ik doe in site reliability", url: "/diensten/" }
     - { label: "Het platform", url: "/projecten/#homelab--het-ijzer-onder-alles" }
@@ -187,30 +191,31 @@ nl:
   contact_text: "Een app, een workshop of een vraag?"
 
 en:
+  hero_alts: ["Bazibo, the home screen", "Cortibo, Honeybomb"]
   eyebrow: "Westerweel Works · Mark Westerweel's studio"
   h1: "I build mobile apps and games. Yours too."
   lead: "My own apps are on Google Play and the App Store and run on the web, with no ads and no tracking. I build your app the same way: from the first conversation to the stores, and the maintenance after that."
   cta:
-    - { label: "Have your app built", url: "mailto:mark@westerweel.work?subject=Having%20an%20app%20built", primary: true }
+    - { label: "Have your app built", url: "mailto:mark@westerweel.work?subject=Having%20an%20app%20built&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AWhen%20should%20it%20be%20done%3F", primary: true }
     - { label: "See my apps", url: "#apps" }
-  cta_note: "You email me directly. No form, no go-between."
+  cta_note: "You email me directly: mark@westerweel.work. No form, no go-between."
   offer_title: "What you get"
-  offer_intro: "Everything below is already in my own apps. You can check it today."
+  offer_intro: "This is already in my own apps. Each point says where to see it."
   offer:
     - title: "Android, iPhone, iPad and web"
       text: "One app, on Google Play and the App Store, that also runs in the browser."
       proof: "Bazibo and Cortibo are in both stores and on the web."
     - title: "No tracking"
-      text: "No ads, no analytics, no third-party SDKs. The app makes no requests to anyone else."
-      proof: "In Bazibo a Content Security Policy enforces it; the code is public."
+      text: "No ads, no analytics, no trackers. The app only talks to what it needs, such as the store for a purchase."
+      proof: "In Bazibo a Content Security Policy blocks requests to servers other than mine; the code is public."
     - title: "Accessible"
       text: "Real buttons with names for screen readers, visible focus, less motion when you ask for it."
-      proof: "Bazibo is tested for accessibility automatically with every change."
+      proof: "An automated accessibility test runs on every change to Bazibo."
     - title: "Multilingual and offline"
       text: "Dutch and English from the first version, more languages when needed. The app also works without internet."
       proof: "Bazibo runs in eight languages on bazibo.nl and works offline."
   apps_title: "The proof: my own apps"
-  apps_intro: "I earn nothing from your attention or your data. You pay one euro once, or nothing."
+  apps_intro: "Two apps I designed, built and released. Install them and judge for yourself."
   apps_more: "More is on the way."
   apps_all: { label: "All about the apps", url: "/en/apps/" }
   how_title: "How it works"
@@ -223,10 +228,11 @@ en:
     - title: "Stores"
       text: "I build the Android and iOS apps, handle the store pages and the review by Google and Apple, and put the app live when you say so."
     - title: "Maintenance"
-      text: "Updates go to a test version first. If something breaks in production, I roll it back without users losing anything."
+      text: "Updates go to a test version first. If something breaks on the web, I put the previous version back and progress is kept. In the stores I release a fixed version."
   band_title: "Got an app in mind?"
-  band_text: "Email me what you want to make and who it is for. I answer myself, and then we plan a conversation."
-  band_cta: { label: "Plan a conversation", url: "mailto:mark@westerweel.work?subject=A%20conversation%20about%20an%20app" }
+  band_text: "Email what you want to make and who it is for to mark@westerweel.work. I answer myself, and then we plan a conversation."
+  apps_cta: { label: "Have your app built", url: "mailto:mark@westerweel.work?subject=Having%20an%20app%20built&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AWhen%20should%20it%20be%20done%3F" }
+  band_cta: { label: "Email me about your app", url: "mailto:mark@westerweel.work?subject=A%20conversation%20about%20an%20app&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AWhen%20should%20it%20be%20done%3F" }
   partners_title: "Collaborations"
   software_title: "For organisations"
   software_intro: "Besides the apps I build software for organisations. Lantri is coming soon."
@@ -244,9 +250,9 @@ en:
         - { label: "Demo with made-up data", url: "https://mwest2020.github.io/wordsworth-demo/" }
         - { label: "Code", url: "https://github.com/MWest2020/wordsworth" }
         - { label: "More", url: "/en/projects/#wordsworth--a-sovereign-pii-pipeline" }
-  also_title: "Also: site reliability and workshops"
+  also_title: "Besides the studio: site reliability and workshops"
   sre_title: "Site reliability"
-  sre_text: "I'm a Site Reliability Engineer at Schiphol Airport. At home I run my own platform: a Kubernetes cluster on three mini PCs, managed with GitOps, with a runbook for every manual intervention."
+  sre_text: "Besides the studio I'm a Site Reliability Engineer at Schiphol Airport. At home I run my own Kubernetes platform with GitOps, with a runbook for every manual intervention."
   sre_links:
     - { label: "What I do in site reliability", url: "/en/services/" }
     - { label: "The platform", url: "/en/projects/#homelab--the-iron-under-everything" }

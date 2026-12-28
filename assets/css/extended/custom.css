@@ -558,7 +558,15 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   color: var(--westerweel-accent);
 }
 
-.home-hero { padding: 3rem 0 1.5rem; max-width: 48rem; }
+.home-hero {
+  padding: 3rem 0 1.5rem;
+  display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); gap: 2.5rem; align-items: center;
+}
+.hero-shots { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+.hero-shots li:nth-child(2) { margin-top: 2.2rem; }
+.hero-shots img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--westerweel-border); background: var(--westerweel-bg-elevated); }
+.home-cta .btn { min-height: 52px; }
+.section-cta { margin-top: 1.2rem !important; }
 .home-hero .eyebrow { margin-bottom: 0.9rem; }
 .home-hero h1 {
   font-size: clamp(2.2rem, 5.6vw, 3.7rem);
@@ -572,11 +580,11 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
 .home-cta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.4rem !important; }
 
 /* The primary call to action: bigger than any other button on the page. */
-a.btn-big { min-height: 52px; padding: 0.5em 1.4em; font-size: 0.98rem; border-radius: 10px; }
+a.btn-big { min-height: 52px; padding: 0.5em 1.4em; font-family: var(--ww-sans); font-weight: 600; font-size: 1.02rem; border-radius: 10px; }
 .cta-note { color: var(--westerweel-text-muted); font-size: 0.9rem; margin-top: 0.8rem !important; }
 
 /* What you get: four points, each with its proof in a shipped app. */
-.offer { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.offer { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem 2.2rem; }
 .offer-item { border-top: 2px solid var(--westerweel-border); padding-top: 0.9rem; }
 .offer-item h3 { font-size: 1.15rem; color: var(--ww-paper); margin-bottom: 0.4rem; }
 .offer-item p { font-size: 0.97rem; margin: 0 0 0.5rem; }
@@ -738,12 +746,14 @@ a.door:hover { border-color: var(--westerweel-accent); background: var(--westerw
 .now-projects h2, .now-projects h3 { font-family: inherit; }
 
 @media (max-width: 980px) {
-  .offer, .steps { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: repeat(2, 1fr); }
 }
-@media (max-width: 520px) {
+@media (max-width: 620px) {
   .offer, .steps { grid-template-columns: 1fr; }
 }
 @media (max-width: 860px) {
+  .home-hero { grid-template-columns: 1fr; gap: 1.5rem; }
+  .hero-shots { max-width: 22rem; }
   .app-card { grid-template-columns: 1fr; padding: 1.2rem; }
   .home-split { grid-template-columns: 1fr; gap: 1rem; }
 }
@@ -759,7 +769,7 @@ a.door:hover { border-color: var(--westerweel-accent); background: var(--westerw
 @media (max-width: 700px) {
   .soft-cards, .door-list { grid-template-columns: 1fr; }
   .cta-band { padding: 1.3rem; }
-  .cta-band .btn-big, .home-cta .btn-big { width: 100%; justify-content: center; }
+  .cta-band .btn-big, .home-cta .btn, .section-cta .btn { width: 100%; justify-content: center; }
   .home-section { margin-top: 3rem; }
   .home-hero { padding-top: 1.2rem; }
   .post-rows li { flex-direction: column; gap: 0.1rem; }
