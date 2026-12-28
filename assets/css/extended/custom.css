@@ -558,47 +558,67 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   color: var(--westerweel-accent);
 }
 
-.home-hero { padding: 2.2rem 0 1.2rem; max-width: 46rem; }
+.home-hero { padding: 3rem 0 1.5rem; max-width: 48rem; }
 .home-hero .eyebrow { margin-bottom: 0.9rem; }
 .home-hero h1 {
-  font-size: clamp(2.1rem, 5.2vw, 3.3rem);
+  font-size: clamp(2.2rem, 5.6vw, 3.7rem);
   line-height: 1.08;
   letter-spacing: -0.02em;
   margin: 0 0 1.1rem;
   color: var(--ww-paper);
   text-wrap: balance;
 }
-.home-lead { font-size: 1.14rem; line-height: 1.6; color: var(--westerweel-text); max-width: 40rem; }
+.home-lead { font-size: 1.2rem; line-height: 1.55; color: var(--westerweel-text); max-width: 40rem; }
 .home-cta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.4rem !important; }
 
-/* The three lines. */
-.lines {
-  list-style: none; margin: 1.6rem 0 0; padding: 0;
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
-}
-.line {
-  border-top: 2px solid var(--westerweel-border);
-  padding: 0.9rem 0 0;
-}
-/* The coral tile of the logo, small, before the number. */
-.line-n::before {
-  content: ""; display: inline-block;
-  width: 0.45rem; height: 0.45rem; margin-right: 0.5rem;
-  background: var(--ww-coral); border-radius: 1px; transform: rotate(45deg) translateY(-1px);
-}
-.line-n {
-  display: block;
-  font-family: var(--ww-mono); font-weight: 500; font-size: 0.8rem;
-  color: var(--westerweel-text-muted);
-  margin-bottom: 0.3rem;
-}
-.line-title a { color: var(--ww-paper); border-bottom: 0; }
-.line-title a { display: inline-block; padding: 0.5rem 0; }
-.line-title a::after { content: " \2192"; content: " \2192" / ""; color: var(--westerweel-accent); }
-.line-title a:hover { color: var(--westerweel-accent-hover); }
-.line p { color: var(--westerweel-text-muted); font-size: 0.97rem; margin: 0; }
+/* The primary call to action: bigger than any other button on the page. */
+a.btn-big { min-height: 52px; padding: 0.5em 1.4em; font-size: 0.98rem; border-radius: 10px; }
+.cta-note { color: var(--westerweel-text-muted); font-size: 0.9rem; margin-top: 0.8rem !important; }
 
-.home-section { margin-top: 4rem; scroll-margin-top: 1.5rem; }
+/* What you get: four points, each with its proof in a shipped app. */
+.offer { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.offer-item { border-top: 2px solid var(--westerweel-border); padding-top: 0.9rem; }
+.offer-item h3 { font-size: 1.15rem; color: var(--ww-paper); margin-bottom: 0.4rem; }
+.offer-item p { font-size: 0.97rem; margin: 0 0 0.5rem; }
+.offer-proof { color: var(--westerweel-text-muted); font-size: 0.88rem !important; padding-left: 1.1rem; position: relative; }
+.offer-proof::before {
+  content: ""; position: absolute; left: 0; top: 0.55em;
+  width: 0.42rem; height: 0.42rem; border-radius: 1px;
+  background: var(--ww-coral); transform: rotate(45deg);
+}
+
+/* How it works: four numbered steps. */
+.steps { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; counter-reset: none; }
+.step { background: var(--westerweel-bg-elevated); border: 1px solid var(--westerweel-border); border-radius: 14px; padding: 1.1rem 1.2rem; }
+.step-n {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2rem; height: 2rem; border-radius: 50%;
+  border: 1px solid var(--westerweel-accent); color: var(--westerweel-accent);
+  font-family: var(--ww-mono); font-weight: 500; font-size: 0.9rem; margin-bottom: 0.7rem;
+}
+.step h3 { font-size: 1.15rem; color: var(--ww-paper); margin-bottom: 0.35rem; }
+.step p { font-size: 0.95rem; color: var(--westerweel-text-muted); margin: 0; }
+
+/* The band that repeats the call to action. */
+.cta-band {
+  margin-top: 3rem; padding: 1.6rem 1.8rem;
+  display: flex; flex-wrap: wrap; gap: 1.2rem 2rem; align-items: center; justify-content: space-between;
+  background: var(--ww-ink); border: 1px solid var(--westerweel-accent); border-radius: 16px;
+}
+.cta-band h2 { font-size: 1.5rem; margin: 0 0 0.3rem; color: var(--ww-paper); }
+.cta-band p { margin: 0; max-width: 34rem; }
+
+/* Collaborations: only rendered when an entry is approved (data/partners.yml). */
+.partners { list-style: none; margin: 1.2rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem; }
+.partner { border: 1px solid var(--westerweel-border); border-radius: 12px; padding: 1rem 1.2rem; min-width: 12rem; flex: 1 1 14rem; }
+a.partner-link { display: flex; align-items: center; gap: 0.8rem; border-bottom: 0; color: var(--ww-paper); min-height: 48px; }
+.partner-logo { height: 48px; width: auto; max-width: 140px; object-fit: contain; }
+.partner-name { font-family: var(--ww-serif); font-weight: 600; font-size: 1.15rem; color: var(--ww-paper); }
+.partner-what { display: block; color: var(--westerweel-text-muted); font-size: 0.93rem; margin-top: 0.3rem; }
+
+.soft-cta { margin: 0.2rem 0 0.4rem !important; }
+
+.home-section { margin-top: 4.5rem; scroll-margin-top: 1.5rem; }
 /* Rows of plain links (privacy, code, more): room for a finger. */
 .app-more a, .soft-links a, .link-row a, .section-foot a, .post-rows a, .home-contact a {
   display: inline-block; padding: 0.6rem 0;
@@ -717,6 +737,12 @@ a.door:hover { border-color: var(--westerweel-accent); background: var(--westerw
 }
 .now-projects h2, .now-projects h3 { font-family: inherit; }
 
+@media (max-width: 980px) {
+  .offer, .steps { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+  .offer, .steps { grid-template-columns: 1fr; }
+}
 @media (max-width: 860px) {
   .app-card { grid-template-columns: 1fr; padding: 1.2rem; }
   .home-split { grid-template-columns: 1fr; gap: 1rem; }
@@ -731,7 +757,9 @@ a.door:hover { border-color: var(--westerweel-accent); background: var(--westerw
   .app-shots li { scroll-snap-align: start; }
 }
 @media (max-width: 700px) {
-  .lines, .soft-cards, .door-list { grid-template-columns: 1fr; }
+  .soft-cards, .door-list { grid-template-columns: 1fr; }
+  .cta-band { padding: 1.3rem; }
+  .cta-band .btn-big, .home-cta .btn-big { width: 100%; justify-content: center; }
   .home-section { margin-top: 3rem; }
   .home-hero { padding-top: 1.2rem; }
   .post-rows li { flex-direction: column; gap: 0.1rem; }
@@ -744,3 +772,7 @@ a.door:hover { border-color: var(--westerweel-accent); background: var(--westerw
 .press-shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 1rem 0; }
 .post-content .press-shots a { box-shadow: none; border-bottom: 0; }
 .post-content .press-shots img { width: 100%; border-radius: 8px; margin: 0; }
+
+/* A call to action inside a reading page (/apps/, /diensten/, /workshops/). */
+.post-content p.cta-row { margin: 1.4rem 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.post-content a.btn-primary { color: var(--westerweel-bg); }

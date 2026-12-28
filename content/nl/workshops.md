@@ -15,6 +15,8 @@ talk de vorm en de taal, en een bio om over te nemen. Mail
 [mark@westerweel.work](mailto:mark@westerweel.work) met datum, evenement en
 doelgroep.
 
+<p class="cta-row"><a class="btn" href="mailto:mark@westerweel.work?subject=Workshop%20of%20talk">Vraag een workshop aan</a></p>
+
 Wat ik over SRE lees, staat in de [boekenclub](/boekenclub/): per boek een
 deck.
 

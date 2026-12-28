@@ -60,7 +60,7 @@ documenten die een organisatie al heeft.
 voorbeelddocumenten van verzonnen organisaties, nog niet op documenten van
 klanten.
 
-Interesse? Mail [mark@westerweel.work](mailto:mark@westerweel.work).
+<p class="cta-row"><a class="btn" href="mailto:mark@westerweel.work?subject=Lantri%3A%20houd%20me%20op%20de%20hoogte">Houd me op de hoogte</a></p>
 
 ## Het platform
 

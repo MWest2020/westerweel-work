@@ -58,7 +58,7 @@ organisation already has.
 **Status: in development.** Lantri runs as a demo and has been tested on
 sample documents of made-up organisations, not yet on customer documents.
 
-Interested? Email [mark@westerweel.work](mailto:mark@westerweel.work).
+<p class="cta-row"><a class="btn" href="mailto:mark@westerweel.work?subject=Lantri%3A%20keep%20me%20posted">Keep me posted</a></p>
 
 ## The platform
 

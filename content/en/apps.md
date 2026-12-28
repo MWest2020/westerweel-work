@@ -6,8 +6,12 @@ description: "The apps by Westerweel Works: Bazibo for children and Cortibo for 
 ShowReadingTime: false
 ---
 
-As Westerweel Works I make apps and games. The deal is the same for every
-app:
+Westerweel Works is my studio for mobile apps and games. These are my own
+apps. I build yours the same way.
+
+<p class="cta-row"><a class="btn btn-primary btn-big" href="mailto:mark@westerweel.work?subject=Having%20an%20app%20built">Have your app built</a></p>
+
+The deal is the same for every app of mine:
 
 - **No ads.** Not in the free version and not in the full one.
 - **No tracking, no account.** They contain no analytics, trackers or
@@ -30,5 +34,13 @@ I explain why I do it this way in
 ## More on the way
 
 More apps are coming. They will be listed here once you can play them.
+
+## Having an app built
+
+What is in these apps can be in yours: Android, iPhone, iPad and web, no
+tracking, accessible, in several languages and offline. How I work is on the
+[home page](/en/#werkwijze). Email me what you want to make and who it is for.
+
+<p class="cta-row"><a class="btn btn-primary btn-big" href="mailto:mark@westerweel.work?subject=A%20conversation%20about%20an%20app">Plan a conversation</a></p>
 
 Questions about an app or about your code? Email **hallo@bazibo.nl**.

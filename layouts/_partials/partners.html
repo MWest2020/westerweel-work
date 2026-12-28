@@ -1,0 +1,24 @@
+{{- /*
+  The strip "Samenwerkingen" / "Collaborations" on the home page.
+  Renders only entries of data/partners.yml with `approved: true`; with none,
+  it renders nothing at all (no heading, no empty box). Call with
+  (dict "title" <heading> "lang" "nl"|"en").
+*/ -}}
+{{- $shown := where (site.Data.partners.partners | default slice) "approved" true -}}
+{{- with $shown }}
+<section class="home-section" id="samenwerkingen" aria-labelledby="home-partners-h">
+  <h2 id="home-partners-h">{{ $.title }}</h2>
+  <ul class="partners">
+    {{- range . }}
+    <li class="partner">
+      {{- $logo := "" }}{{ with .logo }}{{ $logo = resources.Get . }}{{ end }}
+      {{- if .url }}<a class="partner-link" href="{{ .url }}" rel="noopener">{{ end }}
+      {{- with $logo }}<img class="partner-logo" src="{{ .RelPermalink }}" alt="" width="120" height="48" loading="lazy" decoding="async">{{ end }}
+      <span class="partner-name">{{ .name }}</span>
+      {{- if .url }}</a>{{ end }}
+      {{- with index (.what | default dict) $.lang }}<span class="partner-what">{{ . }}</span>{{ end }}
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}

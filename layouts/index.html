@@ -1,8 +1,11 @@
 {{- /*
-  The home page: who, the three lines (apps, site reliability, workshops and
-  talks) in that order, then software and the latest posts. Replaces PaperMod's
-  list.html for the home page only. All text is in data/home.yml, per language;
-  no inline styles or scripts (site CSP).
+  The home page of Westerweel Works: what the studio does (mobile apps and
+  games, also for clients) and what to do next, then the proof (the shipped
+  apps), how it works, collaborations (only approved ones, see
+  _partials/partners.html), software for organisations, and, second in rank,
+  site reliability and workshops. Replaces PaperMod's list.html for the home
+  page only. All text is in data/home.yml, per language; no inline styles or
+  scripts (site CSP). Every call to action is a mailto: no form, no third party.
 */ -}}
 {{- define "main" }}
 {{- $lang := .Lang }}
@@ -15,22 +18,24 @@
   <p class="home-lead">{{ $t.lead }}</p>
   <p class="home-cta">
     {{- range $t.cta }}
-    <a class="btn{{ if .primary }} btn-primary{{ end }}" href="{{ .url }}">{{ .label }}</a>
+    <a class="btn{{ if .primary }} btn-primary btn-big{{ end }}" href="{{ .url | safeURL }}">{{ .label }}</a>
     {{- end }}
   </p>
+  <p class="cta-note">{{ $t.cta_note }}</p>
 </section>
 
-<section class="home-lines" aria-labelledby="home-lines-h">
-  <h2 id="home-lines-h" class="visually-hidden">{{ $t.lines_label }}</h2>
-  <ol class="lines">
-    {{- range $t.lines }}
-    <li class="line">
-      <span class="line-n" aria-hidden="true">{{ .n }}</span>
-      <h3 class="line-title"><a href="{{ .url }}">{{ .title }}</a></h3>
+<section class="home-section" id="aanbod" aria-labelledby="home-offer-h">
+  <h2 id="home-offer-h">{{ $t.offer_title }}</h2>
+  <p class="section-intro">{{ $t.offer_intro }}</p>
+  <ul class="offer">
+    {{- range $t.offer }}
+    <li class="offer-item">
+      <h3>{{ .title }}</h3>
       <p>{{ .text }}</p>
+      <p class="offer-proof">{{ .proof }}</p>
     </li>
     {{- end }}
-  </ol>
+  </ul>
 </section>
 
 <section class="home-section" id="apps" aria-labelledby="home-apps-h">
@@ -44,30 +49,29 @@
   <p class="section-foot">{{ $t.apps_more }} <a href="{{ $t.apps_all.url }}">{{ $t.apps_all.label }}</a></p>
 </section>
 
-<section class="home-section home-split" id="sre" aria-labelledby="home-sre-h">
-  <div>
-    <h2 id="home-sre-h">{{ $t.sre_title }}</h2>
-    <p>{{ $t.sre_text }}</p>
-    <p class="link-row">
-      {{- range $i, $l := $t.sre_links }}{{ if $i }}<span class="sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>{{ end -}}
-    </p>
-  </div>
-  <ul class="tick-list">
-    {{- range $t.sre_points }}
-    <li>{{ . }}</li>
+<section class="home-section" id="werkwijze" aria-labelledby="home-how-h">
+  <h2 id="home-how-h">{{ $t.how_title }}</h2>
+  <p class="section-intro">{{ $t.how_intro }}</p>
+  <ol class="steps">
+    {{- range $i, $s := $t.how }}
+    <li class="step">
+      <span class="step-n" aria-hidden="true">{{ add $i 1 }}</span>
+      <h3>{{ $s.title }}</h3>
+      <p>{{ $s.text }}</p>
+    </li>
     {{- end }}
-  </ul>
+  </ol>
 </section>
 
-<section class="home-section" id="workshops" aria-labelledby="home-talks-h">
-  <h2 id="home-talks-h">{{ $t.talks_title }}</h2>
-  <p class="section-intro">{{ $t.talks_text }}</p>
-  <ul class="door-list">
-    {{- range $t.talks_links }}
-    <li><a class="door" href="{{ .url }}"><span class="door-label">{{ .label }}</span> <span class="door-text">{{ .text }}</span></a></li>
-    {{- end }}
-  </ul>
+<section class="cta-band" aria-labelledby="home-band-h">
+  <div>
+    <h2 id="home-band-h">{{ $t.band_title }}</h2>
+    <p>{{ $t.band_text }}</p>
+  </div>
+  <a class="btn btn-primary btn-big" href="{{ $t.band_cta.url | safeURL }}">{{ $t.band_cta.label }}</a>
 </section>
+
+{{ partial "partners.html" (dict "title" $t.partners_title "lang" $lang) }}
 
 <section class="home-section" id="software" aria-labelledby="home-software-h">
   <h2 id="home-software-h">{{ $t.software_title }}</h2>
@@ -78,11 +82,35 @@
       <h3>{{ .name }}</h3>
       <p class="soft-status">{{ .status }}</p>
       <p>{{ .text }}</p>
+      {{- with .cta }}
+      <p class="soft-cta"><a class="btn" href="{{ .url | safeURL }}">{{ .label }}</a></p>
+      {{- end }}
       <p class="soft-links">
         {{- range $i, $l := .links }}{{ if $i }}<span class="sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $l.url }}"{{ if hasPrefix $l.url "http" }} rel="noopener"{{ end }}>{{ $l.label }}</a>{{ end -}}
       </p>
     </article>
     {{- end }}
+  </div>
+</section>
+
+<section class="home-section" id="ook" aria-labelledby="home-also-h">
+  <h2 id="home-also-h">{{ $t.also_title }}</h2>
+  <div class="soft-cards">
+    <article class="soft-card" id="sre">
+      <h3>{{ $t.sre_title }}</h3>
+      <p>{{ $t.sre_text }}</p>
+      <p class="soft-links">
+        {{- range $i, $l := $t.sre_links }}{{ if $i }}<span class="sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>{{ end -}}
+      </p>
+    </article>
+    <article class="soft-card" id="workshops">
+      <h3>{{ $t.talks_title }}</h3>
+      <p>{{ $t.talks_text }}</p>
+      <p class="soft-cta"><a class="btn" href="{{ $t.talks_cta.url | safeURL }}">{{ $t.talks_cta.label }}</a></p>
+      <p class="soft-links">
+        {{- range $i, $l := $t.talks_links }}{{ if $i }}<span class="sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>{{ end -}}
+      </p>
+    </article>
   </div>
 </section>
 

@@ -14,6 +14,8 @@ language per talk, and a bio to copy. Email
 [mark@westerweel.work](mailto:mark@westerweel.work) with the date, the event
 and the audience.
 
+<p class="cta-row"><a class="btn" href="mailto:mark@westerweel.work?subject=Workshop%20or%20talk">Ask for a workshop</a></p>
+
 What I read about SRE is in the [book club](/en/bookclub/): a deck per book.
 
 ## Decks

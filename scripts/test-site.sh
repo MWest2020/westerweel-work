@@ -125,25 +125,34 @@ assert_grep "$PUBLIC_DIR/en/about/index.html"    'lang-menu[^<]*<li>[^<]*<a href
 echo "==> spreker (NL) and speaker (EN): paired, linked from home"
 assert_grep "$PUBLIC_DIR/spreker/index.html"    'hreflang=en href=https://westerweel.work/en/speaker/' "spreker -> en/speaker hreflang"
 assert_grep "$PUBLIC_DIR/en/speaker/index.html" 'hreflang=nl href=https://westerweel.work/spreker/'    "en/speaker -> spreker hreflang"
-assert_grep "$PUBLIC_DIR/index.html"            'class=door href=/spreker/'                             "NL home links to /spreker/"
-assert_grep "$PUBLIC_DIR/en/index.html"         'class=door href=/en/speaker/'                          "EN home links to /en/speaker/"
+assert_grep "$PUBLIC_DIR/index.html"            'href=/spreker/'                                        "NL home links to /spreker/"
+assert_grep "$PUBLIC_DIR/en/index.html"         'href=/en/speaker/'                                     "EN home links to /en/speaker/"
 assert_not_grep "$PUBLIC_DIR/index.html"        'SRE engineer'                                          "no 'SRE engineer' on NL home"
 
 echo "==> cookie banner partial included"
 assert_grep "$PUBLIC_DIR/index.html"    'cookie-term' "NL home includes cookie banner partial"
 assert_grep "$PUBLIC_DIR/en/index.html" 'cookie-term' "EN home includes cookie banner partial"
 
-echo "==> home: the three lines, app tiles, per language (layouts/index.html, data/home.yml)"
-assert_grep     "$PUBLIC_DIR/index.html"    'Apps en spellen zonder reclame' "NL home headline is Dutch"
-assert_grep     "$PUBLIC_DIR/en/index.html" 'Apps and games with no ads'     "EN home headline is English"
-assert_not_grep "$PUBLIC_DIR/en/index.html" 'Apps en spellen'                "EN home is NOT Dutch"
+echo "==> home: what the studio does, the calls to action, the proof (layouts/index.html, data/home.yml)"
+assert_grep     "$PUBLIC_DIR/index.html"    '<h1 id=home-h1>Ik bouw mobiele apps en spellen' "NL home headline is Dutch"
+assert_grep     "$PUBLIC_DIR/en/index.html" '<h1 id=home-h1>I build mobile apps and games'   "EN home headline is English"
+assert_not_grep "$PUBLIC_DIR/en/index.html" 'Ik bouw'                                        "EN home is NOT Dutch"
 for pair in "index.html:" "en/index.html:/en"; do
   f="$PUBLIC_DIR/${pair%%:*}"; pre="${pair##*:}"; name="${pair%%:*}"
-  n=$(grep -o '<li class=line>' "$f" | wc -l)
-  if [[ "$n" -eq 3 ]]; then ok "$name: three lines"; else fail "$name: $n lines, expected 3"; fi
-  # The order is the story: apps first, then site reliability, then workshops and talks.
-  if grep -qE "class=line-title><a href=$pre/apps/.*class=line-title><a href=$pre/(diensten|services)/.*class=line-title><a href=$pre/workshops/" "$f"; then ok "$name: apps, site reliability, workshops in that order"
-  else fail "$name: the three lines are not apps, site reliability, workshops in that order"; fi
+  # The primary call to action is the first button of the page and a mailto with a subject.
+  if grep -o '<a class="btn[^>]*>' "$f" | head -1 | grep -q 'btn-primary btn-big" href="mailto:mark@westerweel.work?subject='; then ok "$name: the first button is the primary call to action (mailto with a subject)"
+  else fail "$name: the first button is not the primary mailto call to action"; fi
+  n=$(grep -o 'btn-primary btn-big" href="mailto:mark@westerweel.work?subject=' "$f" | wc -l)
+  if [[ "$n" -ge 2 ]]; then ok "$name: the call to action is repeated ($n times)"; else fail "$name: the call to action appears $n times, expected 2 or more"; fi
+  assert_grep "$f" 'subject=Lantri'   "$name: a Lantri keep-me-posted mailto"
+  assert_grep "$f" 'subject=Workshop' "$name: a workshop mailto"
+  assert_not_grep "$f" '<form|<input|calendly|cal\.com|typeform' "$name: no form and no scheduling service"
+  # The order is the story: the offer, the apps as proof, how it works, then the rest.
+  if tr '\n' ' ' < "$f" | grep -qE 'id=aanbod.*id=apps.*id=werkwijze.*id=software.*id=sre.*id=workshops'; then ok "$name: offer, apps, how it works, software, then SRE and workshops"
+  else fail "$name: the sections are not in the agreed order"; fi
+  n=$(grep -o '<li class=offer-item>' "$f" | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: four offer points"; else fail "$name: $n offer points, expected 4"; fi
+  n=$(grep -o '<p class=offer-proof>' "$f" | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: every offer point names its proof"; else fail "$name: $n proofs, expected 4"; fi
+  n=$(grep -o '<li class=step>' "$f" | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: four steps"; else fail "$name: $n steps, expected 4"; fi
   assert_grep "$f" 'id=app-bazibo'  "$name: Bazibo tile"
   assert_grep "$f" 'id=app-cortibo' "$name: Cortibo tile"
   assert_grep "$f" 'href=https://bazibo.nl/'  "$name: links bazibo.nl"
@@ -164,7 +173,15 @@ for pair in "index.html:" "en/index.html:/en"; do
   elif grep -qE '<iframe|<object|<embed' "$f"; then fail "$name embeds something"
   else ok "$name loads nothing from elsewhere"; fi
 done
-# Menu: the three lines first.
+# Collaborations: shown only when approved (data/partners.yml). No approved entry: nothing rendered.
+approved=$( (grep -E '^[[:space:]]+approved:[[:space:]]*true' data/partners.yml || true) | wc -l)
+for f in "$PUBLIC_DIR/index.html" "$PUBLIC_DIR/en/index.html"; do
+  shown=$( (grep -o '<li class=partner>' "$f" || true) | wc -l)
+  if [[ "$shown" -eq "$approved" ]]; then ok "${f#"$PUBLIC_DIR"/}: $shown collaborations shown, $approved approved"
+  else fail "${f#"$PUBLIC_DIR"/}: $shown collaborations shown but $approved approved"; fi
+  if [[ "$approved" -eq 0 ]]; then assert_not_grep "$f" 'id=samenwerkingen|home-partners-h' "${f#"$PUBLIC_DIR"/}: no empty collaborations strip"; fi
+done
+# Menu: apps first.
 assert_grep "$PUBLIC_DIR/index.html"    'id=menu.*href=https://westerweel.work/apps/.*href=https://westerweel.work/diensten/.*href=https://westerweel.work/workshops/'          "NL menu: apps, sre, workshops"
 assert_grep "$PUBLIC_DIR/en/index.html" 'id=menu.*href=https://westerweel.work/en/apps/.*href=https://westerweel.work/en/services/.*href=https://westerweel.work/en/workshops/' "EN menu: apps, sre, workshops"
 

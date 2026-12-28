@@ -1,0 +1,18 @@
+# Collaborations, for the strip "Samenwerkingen" on the home page
+# (layouts/_partials/partners.html).
+#
+# An entry is shown only when it has `approved: true`, and that is set only
+# after the partner has agreed in writing to be shown, logo included. Until
+# then an entry does not belong in this file at all: the repository is public.
+# With no approved entry the strip is not rendered: no heading, no empty box.
+#
+# Shape of an entry:
+#   - name: "Name of the partner"
+#     what:
+#       nl: "Eén regel over wat we samen deden"
+#       en: "One line about what we did together"
+#     url: "https://example.org/"          # optional
+#     logo: "partners/name.svg"            # optional, a file under assets/
+#     approved: true
+#     approved_on: "2027-01-15"            # the date of the partner's yes
+partners: []
