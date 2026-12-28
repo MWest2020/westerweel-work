@@ -15,8 +15,8 @@ Op dit moment ben ik Site Reliability Engineer bij Schiphol: ik definieer
 SLO's die bij de klant beginnen, ruim toil op en word verliefd op complexe
 systemen. Zie [site reliability](/diensten/).
 
-Ik geef workshops en talks: zie [workshops](/workshops/) en
-[spreker](/spreker/).
+Ik neem freelance opdrachten en talks aan, en geef workshops: zie
+[workshops](/workshops/) en [spreker](/spreker/).
 
 Daarvoor werkte ik jaren in en rond Common Ground en het Nederlands gemeentelijk
 landschap. Platform- en DevOps-werk: multi-tenant Kubernetes, Nextcloud

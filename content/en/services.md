@@ -3,11 +3,12 @@ title: "Site reliability"
 summary: "My work as a Site Reliability Engineer: SLOs that start with the customer, cutting toil, Kubernetes and GitOps. Plus workshops and talks."
 description: "My work as a Site Reliability Engineer: SLOs that start with the customer, cutting toil, Kubernetes and GitOps. Plus workshops and talks."
 translationKey: "services"
+ShowReadingTime: false
 ---
 
-I'm a Site Reliability Engineer at Schiphol Airport. I also give workshops
-and talks about the craft. This is what I work on and what you can approach me
-for.
+I'm a Site Reliability Engineer at Schiphol Airport. I'm also available for
+workshops and talks about the craft, and by arrangement for a well-defined
+project. This is what I work on.
 
 ## What I look at
 

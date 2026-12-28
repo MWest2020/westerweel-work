@@ -14,12 +14,13 @@ dezelfde:
   trackers of cookies. Wat je speelt, blijft op je toestel.
 - **Eén euro, eenmalig.** Elk spel heeft een gratis deel. Voor één euro gaat
   alles open, zonder abonnement.
-- **Eén code voor alles.** Een code die je voor de ene app kocht, werkt ook
-  in de andere. Op [/code/](/code/) staat in welke apps.
+- **Eén code voor alles.** Een code van de website werkt in Bazibo en in
+  Cortibo. Waar precies, staat op [waar je code werkt](/code/).
 
-Eén ding wordt wel geteld: een code voor de volledige versie. Vul je er een
-in, dan wordt die één keer geteld, met een willekeurig nummer voor je toestel.
-Zo weet ik op hoeveel toestellen een code werkt. De details staan in de
+Eén ding wordt wel geteld: een code voor de volledige versie. In Bazibo en op
+cortibo.nl wordt een ingevulde code één keer per toestel geteld, met een
+willekeurig nummer voor dat toestel. Zo weet ik op hoeveel toestellen een code
+is gebruikt. De Cortibo-app telt niet. De details staan in de
 privacyverklaring van elke app.
 
 Waarom ik het zo doe, staat in

@@ -7,8 +7,9 @@
    only): ink as the ground, paper as the text, light sea green as the accent.
    Coral is the fifth tile of the logo and never a colour for text; here it
    only marks small shapes (a list dot, the number of a line).
-   Contrast on the ground #111a2e (WCAG): text 14.6, muted 8.0, accent 7.1,
-   visited 7.5. On the raised ground #1a2742: text 12.6, muted 6.9, accent 6.1. */
+   Contrast on the ground #111a2e (WCAG): text 13.9, muted 8.3, accent 7.0,
+   visited 8.6, coral 5.7. On the raised ground #1a2742: text 11.9, muted 7.1,
+   accent 6.0, coral 4.9. */
 
 :root {
   --ww-ink:    #1c2b4a;
@@ -31,6 +32,10 @@
 }
 
 /* Override PaperMod's dark theme variables */
+/* The site is dark only: set on :root too, so it holds without the theme's
+   attribute or class. */
+:root { color-scheme: dark; }
+:root,
 :root[data-theme="dark"],
 .dark {
   --theme:           var(--westerweel-bg);
@@ -79,6 +84,7 @@ pre, code, kbd, samp {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--ww-serif);
   font-weight: 600;
+  font-synthesis: none;
   letter-spacing: -0.01em;
   line-height: 1.2;
 }
@@ -155,7 +161,6 @@ a:hover {
 
 .menu a.active {
   color: var(--westerweel-accent);
-  font-weight: 600;
 }
 
 /* ---------- Home page --------------------------------------------------- */
@@ -517,11 +522,12 @@ a.btn {
   transition: background-color .15s ease, color .15s ease, border-color .15s ease;
 }
 a.btn:hover {
-  background: var(--westerweel-bg-elevated);
+  background: color-mix(in srgb, var(--westerweel-accent) 16%, transparent);
   border-color: var(--westerweel-accent-hover);
   color: var(--westerweel-accent-hover);
 }
-a.btn-primary {
+a.btn-primary,
+a.btn-primary:visited {
   background: var(--westerweel-accent);
   color: var(--westerweel-bg);
 }
@@ -546,6 +552,7 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
 .eyebrow, .app-kicker, .soft-status {
   font-family: var(--ww-mono);
   font-weight: 500;
+  font-synthesis: none;
   font-size: 0.8rem;
   letter-spacing: 0.02em;
   color: var(--westerweel-accent);
@@ -570,11 +577,15 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
 }
 .line {
-  position: relative;
   border-top: 2px solid var(--westerweel-border);
   padding: 0.9rem 0 0;
 }
-.line:first-child { border-top-color: var(--ww-coral); }
+/* The coral tile of the logo, small, before the number. */
+.line-n::before {
+  content: ""; display: inline-block;
+  width: 0.45rem; height: 0.45rem; margin-right: 0.5rem;
+  background: var(--ww-coral); border-radius: 1px; transform: rotate(45deg) translateY(-1px);
+}
 .line-n {
   display: block;
   font-family: var(--ww-mono); font-weight: 500; font-size: 0.8rem;
@@ -582,11 +593,23 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   margin-bottom: 0.3rem;
 }
 .line-title a { color: var(--ww-paper); border-bottom: 0; }
-.line-title a::after { content: " \2192"; color: var(--westerweel-accent); }
+.line-title a { display: inline-block; padding: 0.5rem 0; }
+.line-title a::after { content: " \2192"; content: " \2192" / ""; color: var(--westerweel-accent); }
 .line-title a:hover { color: var(--westerweel-accent-hover); }
-.line p { color: var(--westerweel-text-muted); font-size: 0.97rem; margin: 0.4rem 0 0; }
+.line p { color: var(--westerweel-text-muted); font-size: 0.97rem; margin: 0; }
 
-.home-section { margin-top: 4rem; }
+.home-section { margin-top: 4rem; scroll-margin-top: 1.5rem; }
+/* Rows of plain links (privacy, code, more): room for a finger. */
+.app-more a, .soft-links a, .link-row a, .section-foot a, .post-rows a, .home-contact a {
+  display: inline-block; padding: 0.6rem 0;
+  /* The underline stays at the text, not under the padding. */
+  border-bottom: 0;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--westerweel-accent) 45%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+.sep { color: var(--westerweel-text-muted); }
 .section-intro { color: var(--westerweel-text-muted); max-width: 40rem; }
 .section-foot { margin-top: 1.2rem !important; color: var(--westerweel-text-muted); }
 
@@ -624,7 +647,7 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   display: block; width: 100%; height: auto;
   border-radius: 12px;
   border: 1px solid var(--westerweel-border);
-  background: var(--ww-paper);
+  background: var(--westerweel-bg);
 }
 /* In a reading page (/apps/) the card is one column. */
 .post-content h2 { font-size: 1.5rem; }
@@ -654,9 +677,14 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   border-left: 2px solid var(--westerweel-accent);
   background: var(--westerweel-bg-elevated);
   border-radius: 0 12px 12px 0;
-  font-family: var(--ww-mono); font-weight: 500; font-size: 0.86rem;
+  font-size: 0.97rem;
 }
-.tick-list li { margin: 0.45rem 0; }
+.tick-list li { margin: 0.45rem 0; padding-left: 1.1rem; position: relative; }
+.tick-list li::before {
+  content: ""; position: absolute; left: 0; top: 0.62em;
+  width: 0.42rem; height: 0.42rem; border-radius: 1px;
+  background: var(--ww-coral); transform: rotate(45deg);
+}
 .link-row { color: var(--westerweel-text-muted); }
 
 /* Workshops and talks: three doors. */
@@ -670,19 +698,37 @@ a.door {
 }
 a.door:hover { border-color: var(--westerweel-accent); background: var(--westerweel-bg-elevated); color: var(--westerweel-text); }
 .door-label { display: block; font-family: var(--ww-serif); font-weight: 600; font-size: 1.2rem; color: var(--ww-paper); }
-.door-label::after { content: " \2192"; color: var(--westerweel-accent); }
+.door-label::after { content: " \2192"; content: " \2192" / ""; color: var(--westerweel-accent); }
 .door-text { display: block; color: var(--westerweel-text-muted); font-size: 0.95rem; margin-top: 0.2rem; }
 
 .post-rows { list-style: none; margin: 0.8rem 0 0; padding: 0; }
-.post-rows li { padding: 0.55rem 0; border-top: 1px solid var(--westerweel-border); display: flex; gap: 1rem; align-items: baseline; }
+.post-rows li { padding: 0; border-top: 1px solid var(--westerweel-border); display: flex; gap: 1rem; align-items: baseline; }
 .post-rows li:last-child { border-bottom: 1px solid var(--westerweel-border); }
 .post-rows time { font-family: var(--ww-mono); font-weight: 500; font-size: 0.8rem; color: var(--westerweel-text-muted); flex: none; }
 
 .home-contact { margin-bottom: 1rem; }
 
+/* /nu/ and /en/now/ keep the type they were designed in (a dense status
+   board in the system mono, 15px): only the shared colours and the header
+   follow the new look. The board itself belongs to the dashboard-builder. */
+.now-projects, .now-also {
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", "Source Code Pro", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+  font-size: 15px;
+}
+.now-projects h2, .now-projects h3 { font-family: inherit; }
+
 @media (max-width: 860px) {
   .app-card { grid-template-columns: 1fr; padding: 1.2rem; }
   .home-split { grid-template-columns: 1fr; gap: 1rem; }
+}
+/* On a phone three screenshots side by side are too small to read: a strip
+   to swipe through, two in view. */
+@media (max-width: 540px) {
+  .app-shots {
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 46%;
+    overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.4rem;
+  }
+  .app-shots li { scroll-snap-align: start; }
 }
 @media (max-width: 700px) {
   .lines, .soft-cards, .door-list { grid-template-columns: 1fr; }
@@ -691,7 +737,7 @@ a.door:hover { border-color: var(--westerweel-accent); background: var(--westerw
   .post-rows li { flex-direction: column; gap: 0.1rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
+  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
 
 /* Press pages: the screenshot grid (was inline styles, which the CSP blocks). */

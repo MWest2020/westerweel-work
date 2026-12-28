@@ -33,15 +33,15 @@
       {{- end }}
     </p>
     <p class="app-more">
-      {{- range $i, $l := $t.more }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}"{{ if hasPrefix $l.url "http" }} rel="noopener"{{ end }}>{{ $l.label }}</a>{{ end -}}
+      {{- range $i, $l := $t.more }}{{ if $i }}<span class="sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $l.url }}"{{ if hasPrefix $l.url "http" }} rel="noopener"{{ end }}>{{ $l.label }}</a>{{ end -}}
     </p>
   </div>
-  <ul class="app-shots">
+  <ul class="app-shots" tabindex="0" aria-label="{{ $app.name }}: screenshots">
     {{- range $i, $s := $app.shots }}
     {{- with resources.Get (printf "apps/%s/%s-%s.png" $app.id $lang $s) }}
     {{- $small := .Resize "270x webp q82" }}
     {{- $big := .Resize "540x webp q82" }}
-    <li><img src="{{ $small.RelPermalink }}" srcset="{{ $small.RelPermalink }} 270w, {{ $big.RelPermalink }} 540w" sizes="(max-width: 600px) 30vw, 180px" width="{{ $small.Width }}" height="{{ $small.Height }}" alt="{{ index $t.alts $i }}" loading="lazy" decoding="async"></li>
+    <li><img src="{{ $small.RelPermalink }}" srcset="{{ $small.RelPermalink }} 270w, {{ $big.RelPermalink }} 540w" sizes="(max-width: 540px) 45vw, (max-width: 860px) 30vw, 180px" width="{{ $small.Width }}" height="{{ $small.Height }}" alt="{{ index $t.alts $i }}" loading="lazy" decoding="async"></li>
     {{- end }}
     {{- end }}
   </ul>

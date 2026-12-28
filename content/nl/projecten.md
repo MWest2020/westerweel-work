@@ -1,18 +1,18 @@
 ---
 title: "Projecten"
 translationKey: "projecten"
-summary: "Wat ik maak: apps en spellen, software voor organisaties, en het platform waar het op draait."
+summary: "Wat ik maak: apps en spellen, software voor organisaties, en mijn eigen platform."
 ---
 
-Wat ik maak, in drie groepen: de apps, software voor organisaties, en het
-platform waar het op draait. Gemene deler: open source waar het kan, eigen
+Wat ik maak, in drie groepen: de apps, software voor organisaties, en mijn
+eigen platform. Gemene deler: open source waar het kan, eigen
 hardware waar het moet, en saai-maar-auditeerbaar boven slim.
 
 ## Apps en spellen
 
 **Bazibo** is voor kinderen vanaf 3 jaar: meer dan 50 spelletjes, zonder
 reclame en zonder tracking. **Cortibo** is voor volwassenen: rustige puzzels
-en spellen, ook zonder reclame. In allebei heeft elk spel een gratis deel en
+en spellen, ook zonder reclame en zonder tracking. In allebei heeft elk spel een gratis deel en
 gaat voor één euro, eenmalig, alles open. Alles erover staat op
 [apps](/apps/).
 
@@ -47,9 +47,10 @@ documenten die een organisatie al heeft.
 - **Alleen-lezen.** Lantri leest je documenten waar ze staan, in Nextcloud of
   Google Drive. Er wordt niets gewijzigd, verplaatst of geïmporteerd.
 - **Tegenstrijdigheden met het citaat erbij.** Je ziet per onderwerp wat je
-  documenten zeggen en waar ze elkaar tegenspreken. Bij elke bevinding staat
-  een letterlijk citaat, dat code woord voor woord met de bron vergelijkt.
-  Staat het er niet, dan telt het niet.
+  documenten zeggen en waar ze elkaar tegenspreken. Bij een bevinding staat
+  het letterlijke citaat, of de melding dat er niets is gevonden. Code
+  vergelijkt elk citaat woord voor woord met de bron; staat het er niet, dan
+  telt het niet.
 - **Per eis hoe je ervoor staat.** Met wat het zwaarst weegt bovenaan, en per
   open punt wat je voor de audit nog moet doen.
 - **Een mens beslist.** Lantri doet een voorstel. Jij beslist, de auditor
@@ -63,7 +64,8 @@ Interesse? Mail [mark@westerweel.work](mailto:mark@westerweel.work).
 
 ## Het platform
 
-Waar het bovenstaande op draait, en hoe ik ermee werk.
+Waar Wordsworth, Lantri en mijn agents op draaien, en hoe ik ermee werk. De
+apps draaien er niet op: die staan bij een hoster.
 
 ## Ratatoskr — en het patroon erachter
 
@@ -102,7 +104,7 @@ strakke afspraken. Het schaalt niet naar duizend man — het hoeft maar naar
 
 ## Homelab — het ijzer onder alles
 
-Alles hierboven draait op drie mini-pc's thuis: een Kubernetes-cluster dat
+Dat platform staat op drie mini-pc's thuis: een Kubernetes-cluster dat
 met de hand is opgebouwd ("the hard way"), zodat elk onderdeel begrepen is in
 plaats van geërfd. Het cluster wordt beheerd via **GitOps**: Argo CD rolt uit
 wat in git staat, en wat niet in git staat, bestaat niet. Secrets staan

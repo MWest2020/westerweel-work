@@ -1,6 +1,6 @@
 {{- /*
   The home page: who, the three lines (apps, site reliability, workshops and
-  talks), the app tiles, software, and the latest posts. Replaces PaperMod's
+  talks) in that order, then software and the latest posts. Replaces PaperMod's
   list.html for the home page only. All text is in data/home.yml, per language;
   no inline styles or scripts (site CSP).
 */ -}}
@@ -44,29 +44,12 @@
   <p class="section-foot">{{ $t.apps_more }} <a href="{{ $t.apps_all.url }}">{{ $t.apps_all.label }}</a></p>
 </section>
 
-<section class="home-section" id="software" aria-labelledby="home-software-h">
-  <h2 id="home-software-h">{{ $t.software_title }}</h2>
-  <p class="section-intro">{{ $t.software_intro }}</p>
-  <div class="soft-cards">
-    {{- range $t.software }}
-    <article class="soft-card">
-      <h3>{{ .name }}</h3>
-      <p class="soft-status">{{ .status }}</p>
-      <p>{{ .text }}</p>
-      <p class="soft-links">
-        {{- range $i, $l := .links }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}"{{ if hasPrefix $l.url "http" }} rel="noopener"{{ end }}>{{ $l.label }}</a>{{ end -}}
-      </p>
-    </article>
-    {{- end }}
-  </div>
-</section>
-
 <section class="home-section home-split" id="sre" aria-labelledby="home-sre-h">
   <div>
     <h2 id="home-sre-h">{{ $t.sre_title }}</h2>
     <p>{{ $t.sre_text }}</p>
     <p class="link-row">
-      {{- range $i, $l := $t.sre_links }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>{{ end -}}
+      {{- range $i, $l := $t.sre_links }}{{ if $i }}<span class="sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>{{ end -}}
     </p>
   </div>
   <ul class="tick-list">
@@ -81,9 +64,26 @@
   <p class="section-intro">{{ $t.talks_text }}</p>
   <ul class="door-list">
     {{- range $t.talks_links }}
-    <li><a class="door" href="{{ .url }}"><span class="door-label">{{ .label }}</span><span class="door-text">{{ .text }}</span></a></li>
+    <li><a class="door" href="{{ .url }}"><span class="door-label">{{ .label }}</span> <span class="door-text">{{ .text }}</span></a></li>
     {{- end }}
   </ul>
+</section>
+
+<section class="home-section" id="software" aria-labelledby="home-software-h">
+  <h2 id="home-software-h">{{ $t.software_title }}</h2>
+  <p class="section-intro">{{ $t.software_intro }}</p>
+  <div class="soft-cards">
+    {{- range $t.software }}
+    <article class="soft-card">
+      <h3>{{ .name }}</h3>
+      <p class="soft-status">{{ .status }}</p>
+      <p>{{ .text }}</p>
+      <p class="soft-links">
+        {{- range $i, $l := .links }}{{ if $i }}<span class="sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $l.url }}"{{ if hasPrefix $l.url "http" }} rel="noopener"{{ end }}>{{ $l.label }}</a>{{ end -}}
+      </p>
+    </article>
+    {{- end }}
+  </div>
 </section>
 
 <section class="home-section" id="posts" aria-labelledby="home-posts-h">

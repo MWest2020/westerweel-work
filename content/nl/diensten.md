@@ -4,11 +4,12 @@ url: "/diensten/"
 summary: "Mijn werk als Site Reliability Engineer: SLO's die bij de klant beginnen, toil opruimen, Kubernetes en GitOps. Met workshops en talks."
 description: "Mijn werk als Site Reliability Engineer: SLO's die bij de klant beginnen, toil opruimen, Kubernetes en GitOps. Met workshops en talks."
 translationKey: "services"
+ShowReadingTime: false
 ---
 
-Ik ben Site Reliability Engineer bij Schiphol. Daarnaast geef ik workshops en
-talks over het vak. Dit is waar ik mee bezig ben en waar je me voor kunt
-vragen.
+Ik ben Site Reliability Engineer bij Schiphol. Daarnaast ben ik beschikbaar
+voor workshops en talks over het vak, en in overleg voor een afgebakende
+opdracht. Dit is waar ik mee bezig ben.
 
 ## Waar ik op let
 

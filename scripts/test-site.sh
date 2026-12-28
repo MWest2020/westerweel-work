@@ -155,9 +155,13 @@ for pair in "index.html:" "en/index.html:/en"; do
   while IFS= read -r img; do
     if [[ -f "$PUBLIC_DIR$img" ]]; then :; else fail "$name: image $img missing"; fi
   done < <(grep -o '/apps/[a-z]*/[^ ">]*\.webp' "$f" | sort -u)
-  if grep -o '<img [^>]*>' "$f" | grep -vqE ' alt[ =>]'; then fail "$name: an image without alt"; else ok "$name: every image has alt"; fi
+  # Every image has alt text; only the app icons (beside the app's name) have an empty one.
+  if grep -o '<img [^>]*>' "$f" | grep -v 'class=app-icon' | grep -vqE ' alt=("[^"]+"|[^" >]+)'; then fail "$name: an image without alt text"; else ok "$name: every image has alt text"; fi
   assert_not_grep "$f" ' style=' "no inline style on $name (site CSP)"
-  if grep -oE '(src|href)=https?://[^ >]+\.(js|css|woff2?|png|jpg|webp|svg)' "$f" | grep -vq 'https://westerweel.work/'; then fail "$name loads something from elsewhere"
+  # Nothing is loaded from another host: no src, srcset or stylesheet from elsewhere.
+  if grep -oE '(src|srcset)="?https?://[^ >"]+' "$f" | grep -vq 'https://westerweel.work/'; then fail "$name loads something from elsewhere"
+  elif grep -oE '<link[^>]*rel="?(preload )?stylesheet[^>]*>' "$f" | grep -qE 'href="?https?://' ; then fail "$name loads a stylesheet from elsewhere"
+  elif grep -qE '<iframe|<object|<embed' "$f"; then fail "$name embeds something"
   else ok "$name loads nothing from elsewhere"; fi
 done
 # Menu: the three lines first.
@@ -182,21 +186,35 @@ assert_grep     "$css" 'url\("?/fonts/fraunces-latin-600-normal.woff2' "styleshe
 assert_not_grep "$css" 'url\("?https?://'                             "stylesheet loads nothing from elsewhere"
 assert_not_grep "$css" '@import'                                      "stylesheet imports nothing"
 
-echo "==> not public yet: no unreleased project on the standing pages; Lantri without a link to its site"
-# Mark, 28 Dec 2026: only what is public now; Lantri may be named, its site is login only.
-for f in content/nl/*.md content/en/*.md data/home.yml; do
-  if grep -qiE 'luwte|flipper|pinball|roguelite|lantri\.westerweel\.work|lantri\.nl|theauditflow' "$f"; then fail "$f names something that is not public"
-  else ok "$f names nothing unreleased"; fi
-done
+echo "==> only public projects are named; Lantri without a link to its site"
+# Mark, 28 Dec 2026: only what is public now. The names that must not appear are
+# not written in this public repository: they are read from a file outside it
+# (one name per line, a regular expression each). Without the file the check is skipped.
+PRIVATE_NAMES_FILE="${PRIVATE_NAMES_FILE:-$HOME/.config/westerweel-work/private-names.txt}"
+if [[ -s "$PRIVATE_NAMES_FILE" ]]; then
+  hits=$(grep -rliE -f "$PRIVATE_NAMES_FILE" content data/home.yml layouts hugo.toml i18n 2>/dev/null || true)
+  if [[ -z "$hits" ]]; then ok "no name from the private list in content, data, layouts or config"
+  else fail "a name from the private list appears in: $(echo $hits)"; fi
+else
+  note "skip the private-names check (no $PRIVATE_NAMES_FILE)"
+fi
+# Lantri's own site is login only: never a link to a host with its name.
+if grep -rqiE 'https?://[a-z0-9.-]*lantri' content data/home.yml layouts; then fail "a link to a Lantri host"; else ok "no link to a Lantri host"; fi
 for f in "$PUBLIC_DIR/index.html" "$PUBLIC_DIR/en/index.html" "$PUBLIC_DIR/projecten/index.html" "$PUBLIC_DIR/en/projects/index.html"; do
   assert_grep "$f" 'Lantri' "Lantri named on ${f#"$PUBLIC_DIR"/}"
 done
-# The Lantri text never mentions AI or a model (Mark's rule for Lantri).
+# The Lantri text says nothing about how it is built inside (Mark's rule for Lantri).
+lantri_words='\bAI\b|taalmodel|language model|\bLLM\b|\bmodel(s|len)?\b|machine learning'
 for f in content/nl/projecten.md content/en/projects.md; do
-  if awk '/^## Lantri/{on=1;next} /^## /{on=0} on' "$f" | grep -qiE '\bAI\b|taalmodel|language model|\bLLM\b|\bmodel\b'; then fail "$f: the Lantri section mentions AI or a model"
-  else ok "$f: the Lantri section does not mention AI"; fi
+  block=$(awk '/^## Lantri/{on=1;next} /^## /{on=0} on' "$f")
+  if [[ $(echo "$block" | wc -w) -lt 40 ]]; then fail "$f: no Lantri section found to check"
+  elif echo "$block" | grep -qiE "$lantri_words"; then fail "$f: the Lantri section names what it must not"
+  else ok "$f: the Lantri section stays within its rule"; fi
 done
-if grep -A6 'name: "Lantri"' data/home.yml | grep -qiE '\bAI\b|taalmodel|language model|\bLLM\b|\bmodel\b'; then fail "data/home.yml: the Lantri tile mentions AI"; else ok "data/home.yml: the Lantri tile does not mention AI"; fi
+block=$(grep -A6 'name: "Lantri"' data/home.yml || true)
+if [[ $(echo "$block" | grep -c 'name: "Lantri"') -ne 2 ]]; then fail "data/home.yml: expected a Lantri tile in both languages"
+elif echo "$block" | grep -qiE "$lantri_words"; then fail "data/home.yml: the Lantri tile names what it must not"
+else ok "data/home.yml: the Lantri tile stays within its rule"; fi
 
 echo "==> boekenclub (NL) and bookclub (EN)"
 assert_file_exists "$PUBLIC_DIR/boekenclub/index.html"

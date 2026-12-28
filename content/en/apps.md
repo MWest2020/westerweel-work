@@ -14,12 +14,13 @@ app:
   cookies. What you play stays on your device.
 - **One euro, once.** Every game has a free part. One euro unlocks everything,
   with no subscription.
-- **One code for everything.** A code you bought for one app also works in
-  the other. [/code/](/en/code/) lists the apps it works in.
+- **One code for everything.** A code from the website works in Bazibo and
+  in Cortibo. Exactly where is on [where your code works](/en/code/).
 
-One thing is counted: a code for the full version. When you enter one, it is
-counted once, with a random number for your device. That is how I know how many
-devices a code is used on. The details are in each app's privacy policy.
+One thing is counted: a code for the full version. In Bazibo and on
+cortibo.nl an entered code is counted once per device, with a random number
+for that device. That is how I know how many devices a code has been used on.
+The Cortibo app does not count. The details are in each app's privacy policy.
 
 I explain why I do it this way in
 [Your kid is not a data cow](/en/posts/2026-11-09-your-kid-is-not-a-data-cow/).

@@ -14,8 +14,8 @@ Currently I'm a Site Reliability Engineer at Schiphol Airport, defining
 customer-first SLOs, killing toil and falling in love with complex
 systems. See [site reliability](/en/services/).
 
-I give workshops and talks: see [workshops](/en/workshops/) and
-[speaker](/en/speaker/).
+I take on freelance work and talks, and give workshops: see
+[workshops](/en/workshops/) and [speaker](/en/speaker/).
 
 Before that I spent years in and around Common Ground and the Dutch municipal
 landscape. Platform and DevOps work: multi-tenant Kubernetes, Nextcloud
@@ -24,7 +24,7 @@ budgets), and the paperwork that comes with all of it.
 
 Background: contributed to Conduction's open-source apps (OpenWoo.app,
 OpenRegister, OpenConnector). Experience with infrastructure business
-cases, GitOps with Argo CD, and building agentic CI/CD pipelines.
+cases, ArgoCD GitOps, and building agentic CI/CD pipelines.
 
 ### What I believe
 

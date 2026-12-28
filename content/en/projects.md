@@ -1,18 +1,18 @@
 ---
 title: "Projects"
 translationKey: "projecten"
-summary: "What I make: apps and games, software for organisations, and the platform it runs on."
+summary: "What I make: apps and games, software for organisations, and my own platform."
 ---
 
-What I make, in three groups: the apps, software for organisations, and the
-platform it runs on. Common thread: open source where possible, my own
+What I make, in three groups: the apps, software for organisations, and my
+own platform. Common thread: open source where possible, my own
 hardware where necessary, and boring-but-auditable over clever.
 
 ## Apps and games
 
 **Bazibo** is for children from age 3: more than 50 games, with no ads and no
-tracking. **Cortibo** is for grown-ups: calm puzzles and games, also without
-ads. In both, every game has a free part, and one euro, paid once, unlocks
+tracking. **Cortibo** is for grown-ups: calm puzzles and games, also with no ads
+and no tracking. In both, every game has a free part, and one euro, paid once, unlocks
 everything. The full story is on [apps](/en/apps/).
 
 - **Bazibo:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo), [App Store](https://apps.apple.com/app/id6842174422), [code](https://github.com/MWest2020/bazibo) (MIT), [press kit](/en/bazibo-press/)
@@ -46,8 +46,9 @@ organisation already has.
 - **Read-only.** Lantri reads your documents where they are, in Nextcloud or
   Google Drive. Nothing is changed, moved or imported.
 - **Contradictions, with the quote.** For each topic you see what your documents
-  say and where they contradict each other. Every finding includes the exact
-  quote, checked word for word against the source by code. If it is not
+  say and where they contradict each other. A finding comes with the exact
+  quote, or a note that nothing was found. Code checks every quote word for
+  word against the source. If it is not
   there, it does not count.
 - **Where you stand on each requirement.** With what matters most at the
   top, and what is left to do for each open item before the audit.
@@ -61,7 +62,8 @@ Interested? Email [mark@westerweel.work](mailto:mark@westerweel.work).
 
 ## The platform
 
-What all of the above runs on, and how I work with it.
+What Wordsworth, Lantri and my agents run on, and how I work with it. The
+apps do not run on it: they are with a hosting provider.
 
 ## Ratatoskr — and the pattern behind it
 
@@ -101,7 +103,7 @@ one human and a crew of agents.
 
 ## Homelab — the iron under everything
 
-Everything above runs on three mini PCs at home: a Kubernetes cluster built
+That platform sits on three mini PCs at home: a Kubernetes cluster built
 by hand ("the hard way"), so that every part is understood rather than
 inherited. The cluster is run through **GitOps**: Argo CD rolls out what is in
 git, and what isn't in git doesn't exist. Secrets are encrypted in the repo
