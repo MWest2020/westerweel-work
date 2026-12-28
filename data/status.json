@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T00:30:55+01:00",
+ "generated": "2026-12-28T04:30:56+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 222,
+    "score": 227,
     "last": "2026-12-28"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-27",
-    "title": "Boerderijgeluiden: real CC0 recordings for the animal calls (audio not judged by ear)"
+    "date": "2026-12-28",
+    "title": "EF: skills are never named in the app, only on bazibo.nl's parent pages"
    },
    "in_flight": [
     {
@@ -35,8 +35,8 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 89,
-    "last": "2026-12-27"
+    "score": 90,
+    "last": "2026-12-28"
    },
    "recent": {
     "kind": "merged",
