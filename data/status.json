@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T17:56:24+01:00",
+ "generated": "2026-12-28T21:56:57+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 240,
+    "score": 239,
     "last": "2026-12-28"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-28",
-    "title": "Verhaalreis books, follow-up: hiding places as the story says, Punt's mother, flat 1 and 2 euro coins (flag stays 'test')"
+    "title": "App Store 1.22.0 back in review: store texts and release record"
    },
    "in_flight": [
     {
@@ -85,8 +85,8 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 80,
-    "last": "2026-12-27"
+    "score": 79,
+    "last": "2026-12-28"
    },
    "recent": {
     "kind": "merged",
