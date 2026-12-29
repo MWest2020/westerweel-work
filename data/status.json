@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T23:56:58+01:00",
+ "generated": "2026-12-29T01:57:19+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 238,
-    "last": "2026-12-28"
+    "score": 237,
+    "last": "2026-12-29"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-28",
-    "title": "Docs: how to design a Bazibo character"
+    "date": "2026-12-29",
+    "title": "Verhaalreis books, round 3: Mark's review fixed, the goats' whole ending, on the Boekenplank (flag stays 'test')"
    },
    "in_flight": [
     {
@@ -31,62 +31,12 @@
    ]
   },
   {
-   "name": "homelab",
-   "public": true,
-   "url": "https://github.com/MWest2020/homelab",
-   "activity": {
-    "score": 88,
-    "last": "2026-12-28"
-   },
-   "recent": {
-    "kind": "merged",
-    "date": "2026-12-28",
-    "title": "wordsworth: deploy 8540981, places and government bodies are never masked (wordsworth#660)"
-   },
-   "in_flight": [],
-   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
-   "phases": [
-    {
-     "id": "gitops",
-     "name": "Cluster and GitOps",
-     "summary": "three nodes, ArgoCD, certificates, tunnels",
-     "state": "past"
-    },
-    {
-     "id": "ha",
-     "name": "High availability",
-     "summary": "losing one node loses no data and no service",
-     "state": "current"
-    },
-    {
-     "id": "hardened",
-     "name": "Hardened",
-     "summary": "backups proven, secrets rotated, monitoring that pages",
-     "state": "next"
-    }
-   ],
-   "phase": "High availability",
-   "progress": {
-    "done": 5,
-    "total": 6
-   },
-   "gap": [
-    {
-     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 27 Dec 2026: node-01 67%, node-02 77%, node-03 54%; on 26 Dec node-01 63%, node-02 73%, node-03 83%; on 23 Dec node-01 83%, node-02 79%, node-03 79%; on 10 Dec node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
-     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
-     "doing": false
-    }
-   ],
-   "gap_more": 0,
-   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
-  },
-  {
    "name": "wordsworth",
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 80,
-    "last": "2026-12-28"
+    "score": 81,
+    "last": "2026-12-29"
    },
    "recent": {
     "kind": "merged",
@@ -168,11 +118,61 @@
    "roadmap_url": "https://github.com/MWest2020/wordsworth/blob/main/docs/reference/roadmap.yml"
   },
   {
+   "name": "homelab",
+   "public": true,
+   "url": "https://github.com/MWest2020/homelab",
+   "activity": {
+    "score": 80,
+    "last": "2026-12-28"
+   },
+   "recent": {
+    "kind": "merged",
+    "date": "2026-12-28",
+    "title": "wordsworth: deploy 8540981, places and government bodies are never masked (wordsworth#660)"
+   },
+   "in_flight": [],
+   "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
+   "phases": [
+    {
+     "id": "gitops",
+     "name": "Cluster and GitOps",
+     "summary": "three nodes, ArgoCD, certificates, tunnels",
+     "state": "past"
+    },
+    {
+     "id": "ha",
+     "name": "High availability",
+     "summary": "losing one node loses no data and no service",
+     "state": "current"
+    },
+    {
+     "id": "hardened",
+     "name": "Hardened",
+     "summary": "backups proven, secrets rotated, monitoring that pages",
+     "state": "next"
+    }
+   ],
+   "phase": "High availability",
+   "progress": {
+    "done": 5,
+    "total": 6
+   },
+   "gap": [
+    {
+     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 27 Dec 2026: node-01 67%, node-02 77%, node-03 54%; on 26 Dec node-01 63%, node-02 73%, node-03 83%; on 23 Dec node-01 83%, node-02 79%, node-03 79%; on 10 Dec node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
+     "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
+     "doing": false
+    }
+   ],
+   "gap_more": 0,
+   "roadmap_url": "https://github.com/MWest2020/homelab/blob/main/docs/reference/roadmap.yml"
+  },
+  {
    "name": "nines",
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 13,
+    "score": 9,
     "last": "2026-12-24"
    },
    "recent": {
