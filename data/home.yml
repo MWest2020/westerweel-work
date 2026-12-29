@@ -5,6 +5,9 @@
 #   Bazibo   bazibo.nl/llms.txt (generated from the code by tools/gen-site.mjs:
 #            game count, ages, languages, privacy, price) and the store listings.
 #            "More than 50" is true for the website and for both store apps.
+#            Screenshots: shot from production bazibo.nl on 29 Dec 2026 (390x844
+#            phone at 2x, the full version): Verhaalreis, Woordzoeker and Zoek de
+#            verschillen. The hero's home screen (1-start) is its store screenshot.
 #   Cortibo  cortibo.nl, the repository's README and store/listing-nl.md
 #            (eighteen games and five languages on the website, Honeybomb in Dutch
 #            and English; the store apps have fewer games and Dutch and English only,
@@ -39,7 +42,7 @@ apps:
   - id: bazibo
     name: Bazibo
     icon: apps/bazibo/icon.png
-    shots: ["1-start", "2-planeten", "5-kermis"]
+    shots: ["1-verhaalreis", "2-woordzoeker", "3-verschillen"]
     nl:
       kicker: "Voor kinderen vanaf 3 jaar"
       body: "Meer dan 50 spelletjes: klok kijken, letters, puzzels, bordspellen, tekenen en muziek. Zonder reclame, zonder tracking, zonder account. Ik begon eraan toen mijn zoon enge reclames te zien kreeg in een gratis bubbelspel."
@@ -49,9 +52,9 @@ apps:
         - "Elk spel heeft een gratis deel; alles voor €1, eenmalig"
         - "Werkt zonder internet, open source (MIT)"
       alts:
-        - "Bazibo, het beginscherm: de spelletjes in groepen, zoals Tekenen en Puzzels"
-        - "Bazibo, Planeten: de zon met banen en lege plekken voor de planeten"
-        - "Bazibo, Kleurenkermis: klopt de kleur?"
+        - "Bazibo, Verhaalreis: een bladzijde uit het prentenboek De wolf en de zeven geitjes, met de vraag hoeveel kippen er in de wei scharrelen"
+        - "Bazibo, Woordzoeker: een letterrooster met twee gevonden woorden, jas en net"
+        - "Bazibo, Zoek de verschillen: twee plaatjes uit Anansi, drie van de vijf verschillen gevonden"
       links:
         - { label: "bazibo.nl", url: "https://bazibo.nl/" }
         - { label: "Google Play", url: "https://play.google.com/store/apps/details?id=work.westerweel.bazibo" }
@@ -69,9 +72,9 @@ apps:
         - "Every game has a free part; everything for €1, once"
         - "Works offline, open source (MIT)"
       alts:
-        - "Bazibo, the home screen: the games in groups, such as Drawing and Puzzles"
-        - "Bazibo, Planets: the sun with orbits and empty places for the planets"
-        - "Bazibo, Colour Fair: does the colour match?"
+        - "Bazibo, Story Trip: a page from the picture book The Wolf and the Seven Little Goats, asking how many hens are in the meadow"
+        - "Bazibo, Word Search: a letter grid with two words found, pen and log"
+        - "Bazibo, Spot the Difference: two pictures from Anansi, three of the five differences found"
       links:
         - { label: "bazibo.nl", url: "https://bazibo.nl/" }
         - { label: "Google Play", url: "https://play.google.com/store/apps/details?id=work.westerweel.bazibo" }
