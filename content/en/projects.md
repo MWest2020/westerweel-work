@@ -10,6 +10,8 @@ hardware where necessary, and boring-but-auditable over clever.
 
 ## Apps and games
 
+<span id="bazibo--games-without-ads"></span>
+
 **Bazibo** is for children from age 3: more than 50 games, with no ads and no
 tracking. **Cortibo** is for grown-ups: calm puzzles and games, also with no ads
 and no tracking. In both, every game has a free part, and one euro, paid once, unlocks

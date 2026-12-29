@@ -10,6 +10,8 @@ hardware waar het moet, en saai-maar-auditeerbaar boven slim.
 
 ## Apps en spellen
 
+<span id="bazibo--spelletjes-zonder-reclame"></span>
+
 **Bazibo** is voor kinderen vanaf 3 jaar: meer dan 50 spelletjes, zonder
 reclame en zonder tracking. **Cortibo** is voor volwassenen: rustige puzzels
 en spellen, ook zonder reclame en zonder tracking. In allebei heeft elk spel een gratis deel en
