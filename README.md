@@ -39,6 +39,27 @@ hugo new content/en/posts/2026-05-20-title.md
 Frontmatter staat al goed via het archetype. Schrijf, zet `draft: false`,
 commit, push. Cloudflare bouwt en deployt binnen 30 seconden.
 
+## Homepage en app-tegels
+
+De homepage is `layouts/index.html`; alle tekst staat per taal in
+`data/home.yml`. De app-tegels (ook op `/apps/` via de shortcode `apps`) halen
+hun icoon en screenshots uit `assets/apps/<id>/`: kopieën van de store-assets
+van de app zelf. Hugo verkleint ze bij het bouwen naar WebP; daarvoor is de
+**extended** build van Hugo nodig (Cloudflare Pages gebruikt die).
+
+Een app toevoegen: een blok onder `apps:` in `data/home.yml`, het icoon als
+`assets/apps/<id>/icon.png` en per taal drie screenshots als
+`assets/apps/<id>/<taal>-<naam>.png`. Alleen apps die openbaar zijn, en elke
+bewering moet na te gaan zijn (bovenaan `data/home.yml` staat waar elke
+vandaan komt).
+
+Een samenwerking tonen: een regel in `data/partners.yml` met `approved: true`,
+pas nadat de partner schriftelijk akkoord is (naam en logo). Zonder goedgekeurde
+regel toont de homepage de strook niet.
+
+De lettertypes van het logo (Fraunces, IBM Plex Mono) staan in `static/fonts/`
+en worden vanaf de site zelf geladen, nooit van een ander.
+
 ## Build
 
 ```bash

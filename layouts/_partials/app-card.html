@@ -1,0 +1,48 @@
+{{- /*
+  One app as a card: icon, name, what it is, facts, links and three store
+  screenshots. Used by the home page (layouts/index.html) and by the shortcode
+  `apps`. Text and links come from data/home.yml; the pictures are the apps' own
+  store assets in assets/apps/<id>/, resized here to WebP (no inline styles: CSP).
+  Call with (dict "app" <entry of data.home.apps> "lang" "nl"|"en" "level" 3).
+*/ -}}
+{{- $app := .app -}}
+{{- $lang := .lang -}}
+{{- $t := index $app $lang -}}
+{{- $h := .level | default 3 -}}
+<article class="app-card" id="app-{{ $app.id }}">
+  <div class="app-text">
+    <header class="app-head">
+      {{- with resources.Get $app.icon }}
+      {{- $i := .Resize "128x128 webp q88" }}
+      <img class="app-icon" src="{{ $i.RelPermalink }}" width="64" height="64" alt="" loading="lazy" decoding="async">
+      {{- end }}
+      <div>
+        {{ printf "<h%d class=\"app-name\">" $h | safeHTML }}{{ $app.name }}{{ printf "</h%d>" $h | safeHTML }}
+        <p class="app-kicker">{{ $t.kicker }}</p>
+      </div>
+    </header>
+    <p class="app-body">{{ $t.body }}</p>
+    <ul class="app-facts">
+      {{- range $t.facts }}
+      <li>{{ . }}</li>
+      {{- end }}
+    </ul>
+    <p class="app-links">
+      {{- range $t.links }}
+      <a class="btn" href="{{ .url }}" rel="noopener">{{ .label }}</a>
+      {{- end }}
+    </p>
+    <p class="app-more">
+      {{- range $i, $l := $t.more }}{{ if $i }}<span class="sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $l.url }}"{{ if hasPrefix $l.url "http" }} rel="noopener"{{ end }}>{{ $l.label }}</a>{{ end -}}
+    </p>
+  </div>
+  <ul class="app-shots" tabindex="0" aria-label="{{ $app.name }}: screenshots">
+    {{- range $i, $s := $app.shots }}
+    {{- with resources.Get (printf "apps/%s/%s-%s.png" $app.id $lang $s) }}
+    {{- $small := .Resize "270x webp q82" }}
+    {{- $big := .Resize "540x webp q82" }}
+    <li><img src="{{ $small.RelPermalink }}" srcset="{{ $small.RelPermalink }} 270w, {{ $big.RelPermalink }} 540w" sizes="(max-width: 540px) 45vw, (max-width: 860px) 30vw, 180px" width="{{ $small.Width }}" height="{{ $small.Height }}" alt="{{ index $t.alts $i }}" loading="lazy" decoding="async"></li>
+    {{- end }}
+    {{- end }}
+  </ul>
+</article>

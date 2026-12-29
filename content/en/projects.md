@@ -1,11 +1,29 @@
 ---
 title: "Projects"
 translationKey: "projecten"
-summary: "Personal projects: sovereign tooling, an agent ecosystem on my own hardware, and measurable internet standards."
+summary: "What I make: apps and games, software for organisations, and my own platform."
 ---
 
-Personal work, next to the consulting. Common thread: open source where
-possible, own hardware where necessary, and boring-but-auditable over clever.
+What I make, in three groups: the apps, software for organisations, and my
+own platform. Common thread: open source where possible, my own
+hardware where necessary, and boring-but-auditable over clever.
+
+## Apps and games
+
+<span id="bazibo--games-without-ads"></span>
+
+**Bazibo** is for children from age 3: more than 50 games, with no ads and no
+tracking. **Cortibo** is for grown-ups: calm puzzles and games, also with no ads
+and no tracking. In both, every game has a free part, and one euro, paid once, unlocks
+everything. **Nines** is a retro RPG for people who like terminals: you fix
+incidents in a simulated terminal and work your way up from junior to senior.
+Junior Village is free; the rest opens with one purchase. The full story is on
+[apps](/en/apps/).
+
+- **Bazibo:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo), [App Store](https://apps.apple.com/app/id6842174422), [code](https://github.com/MWest2020/bazibo) (MIT), [press kit](/en/bazibo-press/)
+- **Cortibo:** [cortibo.nl](https://cortibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.zirabo), [App Store](https://apps.apple.com/app/id6849249517)
+- **Nines:** [worldofnines.com](https://worldofnines.com/), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.nines), [App Store](https://apps.apple.com/app/id6847529410), [code](https://github.com/MWest2020/nines) (PolyForm Noncommercial)
+- The story behind it: [Your kid is not a data cow](/en/posts/2026-11-09-your-kid-is-not-a-data-cow/)
 
 ## Wordsworth — a sovereign PII pipeline
 
@@ -26,22 +44,32 @@ fail-closed on any doubt.
 - **Demo (synthetic data):** [mwest2020.github.io/wordsworth-demo](https://mwest2020.github.io/wordsworth-demo/)
 - **Code:** [github.com/MWest2020/wordsworth](https://github.com/MWest2020/wordsworth) (MIT)
 
-## Bazibo — games without ads
+## Lantri — audit preparation
 
-More than 50 games for kids aged 3 and up, without ads and without tracking.
-New in December: Planets, Feelings, the Dutch provinces as a map puzzle and
-Colour Fair for two. Also telling time, letters, puzzles, board games,
-colouring pages, dress-up and music. In English, Dutch, German, French
-and Spanish (French and Spanish still without the word games).
+Audit preparation for ISO 9001, ISO 27001 or NEN 7510, using the documents an
+organisation already has.
 
-No account, no cookies. Progress stays on the device itself; only a code
-entered for the full version is counted, once
-([privacy statement](https://bazibo.nl/en/privacy/)). Every game has a free part; for one euro, once, you get everything. The
-story behind it: [Your kid is not a data cow](/en/posts/2026-11-09-your-kid-is-not-a-data-cow/).
+- **Read-only.** Lantri reads your documents where they are, in Nextcloud or
+  Google Drive. Nothing is changed, moved or imported.
+- **Contradictions, with the quote.** For each topic you see what your documents
+  say and where they contradict each other. A finding comes with the exact
+  quote, or a note that nothing was found. Code checks every quote word for
+  word against the source. If it is not
+  there, it does not count.
+- **Where you stand on each requirement.** With what matters most at the
+  top, and what is left to do for each open item before the audit.
+- **A person decides.** Lantri makes a proposal. You decide, the auditor
+  confirms or disputes, and everything is in a log.
 
-- **Play:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo) or the [App Store](https://apps.apple.com/app/id6842174422)
-- **Code:** [github.com/MWest2020/bazibo](https://github.com/MWest2020/bazibo) (MIT)
-- **Press:** [press kit](/en/bazibo-press/)
+**Status: in development.** Lantri runs as a demo and has been tested on
+sample documents of made-up organisations, not yet on customer documents.
+
+<p class="cta-row"><a class="btn" href="mailto:mark@westerweel.work?subject=Lantri%3A%20keep%20me%20posted">Keep me posted</a></p>
+
+## The platform
+
+What Wordsworth, Lantri and my agents run on, and how I work with it. The
+apps do not run on it: they are with a hosting provider.
 
 ## Ratatoskr — and the pattern behind it
 
@@ -81,7 +109,7 @@ one human and a crew of agents.
 
 ## Homelab — the iron under everything
 
-Everything above runs on three mini PCs at home: a Kubernetes cluster built
+That platform sits on three mini PCs at home: a Kubernetes cluster built
 by hand ("the hard way"), so that every part is understood rather than
 inherited. The cluster is run through **GitOps**: Argo CD rolls out what is in
 git, and what isn't in git doesn't exist. Secrets are encrypted in the repo

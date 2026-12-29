@@ -8,6 +8,9 @@
 #   - Header lang-menu links to the current page's translation, not the
 #     home page (regression test for the "switch to EN goes to /en/" bug).
 #   - Cookie-banner partial is included on both language homes.
+#   - The home page says what the studio does, with the calls to action
+#     (mailto only), the offer with its proof, the app tiles and the steps,
+#     and shows a collaboration only when it is approved.
 #
 # It does NOT exercise JavaScript, does NOT hit the live site, and does
 # NOT validate HTML beyond grep-level pattern matches. Run from repo root:
@@ -79,7 +82,19 @@ for f in \
   "$PUBLIC_DIR/nu/index.html" \
   "$PUBLIC_DIR/en/now/index.html" \
   "$PUBLIC_DIR/spreker/index.html" \
-  "$PUBLIC_DIR/en/speaker/index.html"
+  "$PUBLIC_DIR/en/speaker/index.html" \
+  "$PUBLIC_DIR/apps/index.html" \
+  "$PUBLIC_DIR/en/apps/index.html" \
+  "$PUBLIC_DIR/projecten/index.html" \
+  "$PUBLIC_DIR/en/projects/index.html" \
+  "$PUBLIC_DIR/workshops/index.html" \
+  "$PUBLIC_DIR/en/workshops/index.html" \
+  "$PUBLIC_DIR/bazibo-pers/index.html" \
+  "$PUBLIC_DIR/en/bazibo-press/index.html" \
+  "$PUBLIC_DIR/eerder/index.html" \
+  "$PUBLIC_DIR/en/earlier/index.html" \
+  "$PUBLIC_DIR/code/index.html" \
+  "$PUBLIC_DIR/en/code/index.html"
 do
   assert_file_exists "$f"
 done
@@ -112,23 +127,168 @@ assert_grep "$PUBLIC_DIR/en/services/index.html" 'lang-menu[^<]*<li>[^<]*<a href
 assert_grep "$PUBLIC_DIR/about/index.html"       'lang-menu[^<]*<li>[^<]*<a href=[^>]*/en/about/'     "header on /about/ links to /en/about/"
 assert_grep "$PUBLIC_DIR/en/about/index.html"    'lang-menu[^<]*<li>[^<]*<a href=[^>]*/about/'        "header on /en/about/ links to /about/"
 
-echo "==> spreker (NL) and speaker (EN): paired, in the menu, linked from home"
+echo "==> spreker (NL) and speaker (EN): paired, linked from home"
 assert_grep "$PUBLIC_DIR/spreker/index.html"    'hreflang=en href=https://westerweel.work/en/speaker/' "spreker -> en/speaker hreflang"
 assert_grep "$PUBLIC_DIR/en/speaker/index.html" 'hreflang=nl href=https://westerweel.work/spreker/'    "en/speaker -> spreker hreflang"
-assert_grep "$PUBLIC_DIR/index.html"            'id=menu.*href=https://westerweel.work/spreker/'        "NL menu links to /spreker/"
-assert_grep "$PUBLIC_DIR/en/index.html"         'id=menu.*href=https://westerweel.work/en/speaker/'     "EN menu links to /en/speaker/"
-assert_grep "$PUBLIC_DIR/index.html"            'class=cta-link href=/spreker/'                         "NL home calls to /spreker/"
-assert_grep "$PUBLIC_DIR/en/index.html"         'class=cta-link href=/en/services/'                     "EN home calls to /en/services/"
+assert_grep "$PUBLIC_DIR/index.html"            'href=/spreker/'                                        "NL home links to /spreker/"
+assert_grep "$PUBLIC_DIR/en/index.html"         'href=/en/speaker/'                                     "EN home links to /en/speaker/"
 assert_not_grep "$PUBLIC_DIR/index.html"        'SRE engineer'                                          "no 'SRE engineer' on NL home"
 
 echo "==> cookie banner partial included"
 assert_grep "$PUBLIC_DIR/index.html"    'cookie-term' "NL home includes cookie banner partial"
 assert_grep "$PUBLIC_DIR/en/index.html" 'cookie-term' "EN home includes cookie banner partial"
 
-echo "==> home intro flips per language"
-assert_grep    "$PUBLIC_DIR/index.html"    'Ik bouw' "NL home intro is Dutch"
-assert_grep    "$PUBLIC_DIR/en/index.html" 'I build' "EN home intro is English"
-assert_not_grep "$PUBLIC_DIR/en/index.html" 'Ik bouw' "EN home intro is NOT Dutch"
+echo "==> home: what the studio does, the calls to action, the proof (layouts/index.html, data/home.yml)"
+assert_grep     "$PUBLIC_DIR/index.html"    '<h1 id=home-h1>Ik bouw mobiele apps en spellen' "NL home headline is Dutch"
+assert_grep     "$PUBLIC_DIR/en/index.html" '<h1 id=home-h1>I build mobile apps and games'   "EN home headline is English"
+assert_not_grep "$PUBLIC_DIR/en/index.html" 'Ik bouw'                                        "EN home is NOT Dutch"
+for pair in "index.html:" "en/index.html:/en"; do
+  f="$PUBLIC_DIR/${pair%%:*}"; pre="${pair##*:}"; name="${pair%%:*}"
+  # The primary call to action is the first button of the page and a mailto with a subject.
+  if (grep -oE '<a class="?btn[^>]*>' "$f" || true) | head -1 | grep -q 'btn-primary btn-big" href="mailto:mark@westerweel.work?subject='; then ok "$name: the first button is the primary call to action (mailto with a subject)"
+  else fail "$name: the first button is not the primary mailto call to action"; fi
+  n=$( (grep -o 'btn-primary btn-big" href="mailto:mark@westerweel.work?subject=' "$f" || true) | wc -l)
+  if [[ "$n" -ge 3 ]]; then ok "$name: the call to action is repeated ($n times)"; else fail "$name: the call to action appears $n times, expected 3 or more (hero, after the apps, the band)"; fi
+  assert_grep "$f" 'class=cta-note>[^<]*mark@westerweel.work' "$name: the address is readable beside the first call to action"
+  assert_grep "$f" 'subject=Lantri'   "$name: a Lantri keep-me-posted mailto"
+  assert_grep "$f" 'subject=Workshop' "$name: a workshop mailto"
+  assert_not_grep "$f" '<form|<input|calendly|cal\.com|typeform' "$name: no form and no scheduling service"
+  # The order is the story: the offer, the apps as proof, how it works, then the rest.
+  if tr '\n' ' ' < "$f" | grep -qE 'id=aanbod.*id=apps.*id=werkwijze.*id=software.*id=sre.*id=workshops'; then ok "$name: offer, apps, how it works, software, then SRE and workshops"
+  else fail "$name: the sections are not in the agreed order"; fi
+  n=$( (grep -o '<li class=offer-item>' "$f" || true) | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: four offer points"; else fail "$name: $n offer points, expected 4"; fi
+  n=$( (grep -o '<p class=offer-proof>' "$f" || true) | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: every offer point names its proof"; else fail "$name: $n proofs, expected 4"; fi
+  n=$( (grep -o '<li class=step>' "$f" || true) | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: four steps"; else fail "$name: $n steps, expected 4"; fi
+  assert_grep "$f" 'id=app-bazibo'  "$name: Bazibo tile"
+  assert_grep "$f" 'id=app-cortibo' "$name: Cortibo tile"
+  assert_grep "$f" 'id=app-nines'   "$name: Nines tile"
+  assert_grep "$f" 'href=https://worldofnines.com/' "$name: links worldofnines.com"
+  # Who for, price, whose code, what after (Mark's mails of 29 Dec 2026): beside the first call to action and under "How it works".
+  assert_grep "$f" 'class=home-who>' "$name: who it is for, in the hero"
+  assert_grep "$f" 'class=cta-terms>[^<]*€2[.,]000' "$name: the starting price beside the first call to action"
+  assert_grep "$f" '<dl class=terms>' "$name: the terms under how it works"
+  n=$( (grep -o '<div class=term>' "$f" || true) | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: four terms (who, price, code, afterwards)"; else fail "$name: $n terms, expected 4"; fi
+  if tr '\n' ' ' < "$f" | grep -qE 'id=werkwijze.*<dl class=terms>.*id=software'; then ok "$name: the terms sit in how it works"; else fail "$name: the terms are not in how it works"; fi
+  assert_grep "$f" 'href=https://bazibo.nl/'  "$name: links bazibo.nl"
+  assert_grep "$f" 'href=https://cortibo.nl/' "$name: links cortibo.nl"
+  assert_grep "$f" "href=$pre/(boekenclub|bookclub)/" "$name: links the book club"
+  assert_grep "$f" "href=$pre/workshops/"             "$name: links workshops"
+  shots=$(grep -oE '<img( class=app-icon)? src=/apps/[a-z]*/[^ ]*\.webp' "$f" | wc -l)
+  if [[ "$shots" -eq 14 ]]; then ok "$name: three icons and eleven screenshots (two in the hero), served from the site"; else fail "$name: $shots app images, expected 14"; fi
+  while IFS= read -r img; do
+    if [[ -f "$PUBLIC_DIR$img" ]]; then :; else fail "$name: image $img missing"; fi
+  done < <(grep -o '/apps/[a-z]*/[^ ">]*\.webp' "$f" | sort -u)
+  # Every image has alt text; only the app icons and partner logos (each beside its name) have an empty one.
+  if grep -o '<img [^>]*>' "$f" | grep -vE 'class=(app-icon|partner-logo)' | grep -vqE ' alt=("[^"]+"|[^" >]+)'; then fail "$name: an image without alt text"; else ok "$name: every image has alt text"; fi
+  assert_not_grep "$f" ' style=' "no inline style on $name (site CSP)"
+  # Nothing is loaded from another host: no src, srcset or stylesheet from elsewhere.
+  if grep -oE '(src|srcset)="?https?://[^ >"]+' "$f" | grep -vq 'https://westerweel.work/'; then fail "$name loads something from elsewhere"
+  elif grep -oE '<link[^>]*rel="?(preload )?stylesheet[^>]*>' "$f" | grep -qE 'href="?https?://' ; then fail "$name loads a stylesheet from elsewhere"
+  elif grep -qE '<iframe|<object|<embed' "$f"; then fail "$name embeds something"
+  else ok "$name loads nothing from elsewhere"; fi
+done
+# Collaborations: shown only when approved (data/partners.yml). No approved entry: nothing rendered.
+approved=$( (grep -E '^[[:space:]]*(-[[:space:]]+)?approved:[[:space:]]*(true|yes|on)[[:space:]]*(#.*)?$' data/partners.yml || true) | wc -l)
+for f in "$PUBLIC_DIR/index.html" "$PUBLIC_DIR/en/index.html"; do
+  shown=$( (grep -o '<li class=partner>' "$f" || true) | wc -l)
+  if [[ "$shown" -eq "$approved" ]]; then ok "${f#"$PUBLIC_DIR"/}: $shown collaborations shown, $approved approved"
+  else fail "${f#"$PUBLIC_DIR"/}: $shown collaborations shown but $approved approved"; fi
+  if [[ "$approved" -eq 0 ]]; then assert_not_grep "$f" 'id=samenwerkingen|home-partners-h' "${f#"$PUBLIC_DIR"/}: no empty collaborations strip"; fi
+done
+# Today exactly one collaboration is approved and shown: Milo, van Smart Display (Léon Nijkamp's yes, 29 Dec 2026).
+if [[ "$approved" -eq 1 ]]; then ok "data/partners.yml: exactly one approved collaboration"; else fail "data/partners.yml: $approved approved, expected 1 (update this test with the partner's written yes)"; fi
+assert_grep "$PUBLIC_DIR/index.html"    'class=partner-name>Milo, van Smart Display<' "NL home: the Milo collaboration"
+assert_grep "$PUBLIC_DIR/en/index.html" 'class=partner-name>Milo, by Smart Display<'  "EN home: the Milo collaboration"
+for pair in "index.html:nl" "en/index.html:en"; do
+  f="$PUBLIC_DIR/${pair%%:*}"; l="${pair##*:}"
+  assert_grep "$f" 'href=https://www.smartdisplay.nl/ rel=noopener' "${pair%%:*}: links smartdisplay.nl"
+  assert_grep "$f" 'class=partner-logo-tile><img class=partner-logo src=/partners/milo[^ ]*\.svg' "${pair%%:*}: Milo logo on its light tile"
+  assert_grep "$f" "<blockquote lang=$l><p>Bazibo (&amp;|&) Milo" "${pair%%:*}: Léon's quote in the page's language"
+  assert_grep "$f" '<figcaption>Léon Nijkamp, Smart Display' "${pair%%:*}: the quote is attributed"
+done
+assert_not_grep "$PUBLIC_DIR/index.html" 'class=partner-translated' "NL home: the original quote is not marked as translated"
+assert_grep     "$PUBLIC_DIR/en/index.html" 'class=partner-translated>\(translated\)' "EN home: the translated quote is marked"
+for svg in "$PUBLIC_DIR"/partners/*.svg; do
+  assert_not_grep "$svg" '<style|style=|<script' "${svg#"$PUBLIC_DIR"/}: no inline style or script (CSP)"
+done
+# The filter itself: a build with one approved and one unapproved entry shows only the first.
+fx=$(mktemp -d)
+mkdir -p "$fx/data" && cp data/*.yml data/*.json "$fx/data/"
+printf 'partners:\n  - name: "Fixture Shown"\n    approved: true\n  - name: { nl: "Fixture Hidden", en: "Fixture Hidden EN" }\n    quote: { nl: "Fixture Hidden Quote", by: "Fixture Hidden Person" }\n    approved: false\n  - name: "Fixture Unmarked"\n' > "$fx/data/partners.yml"
+if HUGO_DATADIR="$fx/data" "$HUGO_BIN" --quiet --minify -d "$fx/out" >/dev/null 2>&1; then
+  if [[ $( (grep -o '<li class=partner>' "$fx/out/index.html" || true) | wc -l) -eq 1 ]] && grep -q 'Fixture Shown' "$fx/out/index.html" \
+     && ! grep -qE 'Fixture Hidden|Fixture Unmarked' "$fx/out/index.html" "$fx/out/en/index.html"; then ok "collaborations: exactly the one approved fixture entry is rendered, no unapproved name (NL, EN)"
+  else fail "collaborations: the approved filter does not hold"; fi
+else fail "collaborations: the fixture build failed"; fi
+rm -rf "$fx"
+# Menu: apps first.
+assert_grep "$PUBLIC_DIR/index.html"    'id=menu.*href=https://westerweel.work/apps/.*href=https://westerweel.work/diensten/.*href=https://westerweel.work/workshops/'          "NL menu: apps, sre, workshops"
+assert_grep "$PUBLIC_DIR/en/index.html" 'id=menu.*href=https://westerweel.work/en/apps/.*href=https://westerweel.work/en/services/.*href=https://westerweel.work/en/workshops/' "EN menu: apps, sre, workshops"
+
+echo "==> /apps/ (NL) and /en/apps/ (EN)"
+assert_grep "$PUBLIC_DIR/apps/index.html"    'hreflang=en href=https://westerweel.work/en/apps/' "apps -> en/apps hreflang"
+assert_grep "$PUBLIC_DIR/en/apps/index.html" 'hreflang=nl href=https://westerweel.work/apps/'    "en/apps -> apps hreflang"
+for f in "$PUBLIC_DIR/apps/index.html" "$PUBLIC_DIR/en/apps/index.html"; do
+  assert_grep "$f" 'id=app-bazibo'  "Bazibo card on ${f#"$PUBLIC_DIR"/}"
+  assert_grep "$f" 'id=app-cortibo' "Cortibo card on ${f#"$PUBLIC_DIR"/}"
+  assert_grep "$f" 'id=app-nines'   "Nines card on ${f#"$PUBLIC_DIR"/}"
+  assert_grep "$f" '€2[.,]000' "the starting price on ${f#"$PUBLIC_DIR"/}"
+  assert_not_grep "$f" ' style=' "no inline style on ${f#"$PUBLIC_DIR"/} (site CSP)"
+done
+echo "==> /code/: only apps that accept a Bazibo code"
+# Nines refuses BZB1. codes (MWest2020/nines src/core/unlock.ts); it must not be listed until it accepts them.
+for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
+  assert_grep     "$f" 'id=app-bazibo'  "${f#"$PUBLIC_DIR"/}: Bazibo"
+  assert_grep     "$f" 'id=app-cortibo' "${f#"$PUBLIC_DIR"/}: Cortibo"
+  assert_not_grep "$f" '[Nn]ines' "${f#"$PUBLIC_DIR"/}: no Nines (it does not take a Bazibo code)"
+done
+echo "==> the old text is kept: /eerder/ and /en/earlier/, linked from About"
+assert_grep "$PUBLIC_DIR/eerder/index.html"    'hreflang=en href=https://westerweel.work/en/earlier/' "eerder -> en/earlier hreflang"
+assert_grep "$PUBLIC_DIR/en/earlier/index.html" 'hreflang=nl href=https://westerweel.work/eerder/'    "en/earlier -> eerder hreflang"
+assert_grep "$PUBLIC_DIR/about/index.html"     'href=/eerder/'    "About links the archive"
+assert_grep "$PUBLIC_DIR/en/about/index.html"  'href=/en/earlier/' "EN About links the archive"
+assert_grep "$PUBLIC_DIR/eerder/index.html"     'Soevereine platforms' "the old services text is on /eerder/"
+assert_grep "$PUBLIC_DIR/en/earlier/index.html" 'Sovereign platforms'  "the old services text is on /en/earlier/"
+assert_grep "$PUBLIC_DIR/eerder/index.html"     'Bazibo — spelletjes zonder reclame' "the old Bazibo project text is on /eerder/"
+
+echo "==> fonts come from the site itself"
+for f in fonts/fraunces-latin-600-normal.woff2 fonts/ibm-plex-mono-latin-500-normal.woff2 fonts/Fraunces-OFL.txt fonts/IBM-Plex-Mono-OFL.txt; do
+  assert_file_exists "$PUBLIC_DIR/$f"
+done
+css=$(ls "$PUBLIC_DIR"/assets/css/stylesheet.*.css | head -1)
+assert_grep     "$css" 'url\("?/fonts/fraunces-latin-600-normal.woff2' "stylesheet loads Fraunces from /fonts/"
+assert_not_grep "$css" 'url\("?https?://'                             "stylesheet loads nothing from elsewhere"
+assert_not_grep "$css" '@import'                                      "stylesheet imports nothing"
+
+echo "==> only public projects are named; Lantri without a link to its site"
+# Mark, 28 Dec 2026: only what is public now. The names that must not appear are
+# not written in this public repository: they are read from a file outside it
+# (one name per line, a regular expression each). Without the file the check is skipped.
+PRIVATE_NAMES_FILE="${PRIVATE_NAMES_FILE:-$HOME/.config/westerweel-work/private-names.txt}"
+if [[ -s "$PRIVATE_NAMES_FILE" ]]; then
+  hits=$(grep -rliE -f "$PRIVATE_NAMES_FILE" content data/home.yml data/partners.yml layouts hugo.toml i18n 2>/dev/null || true)
+  if [[ -z "$hits" ]]; then ok "no name from the private list in content, data, layouts or config"
+  else fail "a name from the private list appears in: $(echo $hits)"; fi
+else
+  note "skip the private-names check (no $PRIVATE_NAMES_FILE)"
+fi
+# Lantri's own site is login only: never a link to a host with its name.
+if grep -rqiE 'https?://[a-z0-9.-]*lantri' content data/home.yml layouts; then fail "a link to a Lantri host"; else ok "no link to a Lantri host"; fi
+for f in "$PUBLIC_DIR/index.html" "$PUBLIC_DIR/en/index.html" "$PUBLIC_DIR/projecten/index.html" "$PUBLIC_DIR/en/projects/index.html"; do
+  assert_grep "$f" 'Lantri' "Lantri named on ${f#"$PUBLIC_DIR"/}"
+done
+# The Lantri text says nothing about how it is built inside (Mark's rule for Lantri).
+lantri_words='\bAI\b|taalmodel|language model|\bLLM\b|\bmodel(s|len)?\b|machine learning'
+for f in content/nl/projecten.md content/en/projects.md; do
+  block=$(awk '/^## Lantri/{on=1;next} /^## /{on=0} on' "$f")
+  if [[ $(echo "$block" | wc -w) -lt 40 ]]; then fail "$f: no Lantri section found to check"
+  elif echo "$block" | grep -qiE "$lantri_words"; then fail "$f: the Lantri section names what it must not"
+  else ok "$f: the Lantri section stays within its rule"; fi
+done
+block=$(grep -A6 'name: "Lantri"' data/home.yml || true)
+if [[ $(echo "$block" | grep -c 'name: "Lantri"') -ne 2 ]]; then fail "data/home.yml: expected a Lantri tile in both languages"
+elif echo "$block" | grep -qiE "$lantri_words"; then fail "data/home.yml: the Lantri tile names what it must not"
+else ok "data/home.yml: the Lantri tile stays within its rule"; fi
 
 echo "==> boekenclub (NL) and bookclub (EN)"
 assert_file_exists "$PUBLIC_DIR/boekenclub/index.html"
@@ -159,7 +319,7 @@ for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
   assert_grep "$f" 'hallo@bazibo.nl' "support address on ${f#"$PUBLIC_DIR"/}"
   assert_not_grep "$f" 'style=' "no inline style on ${f#"$PUBLIC_DIR"/} (site CSP)"
   # The site's own logo in the header is the one image allowed here.
-  if sed -E 's#<img class=brand-logo src=https://westerweel\.work/brand/[^>]*>##g' "$f" | grep -qE '<img|<iframe|src=https?://'; then
+  if sed -E 's#<img class=brand-logo src=/brand/[^>]*>##g' "$f" | grep -qE '<img|<iframe|src=https?://'; then
     fail "nothing loaded from elsewhere on ${f#"$PUBLIC_DIR"/}"
   else ok "nothing loaded from elsewhere on ${f#"$PUBLIC_DIR"/}"
   fi
@@ -275,7 +435,7 @@ for f in favicon.ico favicon.svg favicon-16x16.png favicon-32x32.png apple-touch
   assert_file_exists "$PUBLIC_DIR/$f"
 done
 for page in index.html en/index.html nu/index.html en/now/index.html; do
-  assert_grep "$PUBLIC_DIR/$page" '<img class=brand-logo src=https://westerweel.work/brand/ww-lockup-horizontal-color-dark.svg alt="Westerweel Works"' "$page: logo in the header"
+  assert_grep "$PUBLIC_DIR/$page" '<img class=brand-logo src=/brand/ww-lockup-horizontal-color-dark.svg alt="Westerweel Works"' "$page: logo in the header"
   assert_grep "$PUBLIC_DIR/$page" '<link rel=icon type=image/svg\+xml href=https://westerweel.work/favicon.svg>' "$page: svg favicon linked"
 done
 for f in static/favicon.svg static/safari-pinned-tab.svg static/brand/*.svg; do

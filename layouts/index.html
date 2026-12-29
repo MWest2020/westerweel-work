@@ -1,0 +1,156 @@
+{{- /*
+  The home page of Westerweel Works: what the studio does (mobile apps and
+  games, also for clients) and what to do next, then the proof (the shipped
+  apps), how it works, collaborations (only approved ones, see
+  _partials/partners.html), software for organisations, and, second in rank,
+  site reliability and workshops. Replaces PaperMod's list.html for the home
+  page only. All text is in data/home.yml, per language; no inline styles or
+  scripts (site CSP). Every call to action is a mailto: no form, no third party.
+*/ -}}
+{{- define "main" }}
+{{- $lang := .Lang }}
+{{- $t := index site.Data.home $lang }}
+<div class="home">
+
+<section class="home-hero" aria-labelledby="home-h1">
+  <div class="hero-text">
+    <p class="eyebrow">{{ $t.eyebrow }}</p>
+    <h1 id="home-h1">{{ $t.h1 }}</h1>
+    <p class="home-lead">{{ $t.lead }}</p>
+    <p class="home-who">{{ $t.who }}</p>
+    <p class="home-cta">
+      {{- range $t.cta }}
+      <a class="btn{{ if .primary }} btn-primary btn-big{{ end }}" href="{{ .url | safeURL }}">{{ .label }}</a>
+      {{- end }}
+    </p>
+    <p class="cta-note">{{ $t.cta_note }}</p>
+    <p class="cta-terms">{{ $t.cta_terms }}</p>
+  </div>
+  {{- /* Two screenshots of the shipped apps: the proof, in the first screen. Not lazy: they are above the fold. */}}
+  <ul class="hero-shots">
+    {{- range $i, $f := slice (printf "apps/bazibo/%s-1-start.png" $lang) (printf "apps/cortibo/%s-2-honeybomb.png" $lang) }}
+    {{- with resources.Get $f }}
+    {{- $small := .Resize "270x webp q82" }}
+    {{- $big := .Resize "540x webp q82" }}
+    <li><img src="{{ $small.RelPermalink }}" srcset="{{ $small.RelPermalink }} 270w, {{ $big.RelPermalink }} 540w" sizes="(max-width: 860px) 40vw, 200px" width="{{ $small.Width }}" height="{{ $small.Height }}" alt="{{ index $t.hero_alts $i }}" decoding="async"></li>
+    {{- end }}
+    {{- end }}
+  </ul>
+</section>
+
+<section class="home-section" id="aanbod" aria-labelledby="home-offer-h">
+  <h2 id="home-offer-h">{{ $t.offer_title }}</h2>
+  <p class="section-intro">{{ $t.offer_intro }}</p>
+  <ul class="offer">
+    {{- range $t.offer }}
+    <li class="offer-item">
+      <h3>{{ .title }}</h3>
+      <p>{{ .text }}</p>
+      <p class="offer-proof">{{ .proof }}</p>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+
+<section class="home-section" id="apps" aria-labelledby="home-apps-h">
+  <h2 id="home-apps-h">{{ $t.apps_title }}</h2>
+  <p class="section-intro">{{ $t.apps_intro }}</p>
+  <div class="app-cards">
+    {{- range site.Data.home.apps }}
+    {{ partial "app-card.html" (dict "app" . "lang" $lang "level" 3) }}
+    {{- end }}
+  </div>
+  <p class="section-foot">{{ $t.apps_more }} <a href="{{ $t.apps_all.url }}">{{ $t.apps_all.label }}</a></p>
+  <p class="section-cta"><a class="btn btn-primary btn-big" href="{{ $t.apps_cta.url | safeURL }}">{{ $t.apps_cta.label }}</a></p>
+</section>
+
+<section class="home-section" id="werkwijze" aria-labelledby="home-how-h">
+  <h2 id="home-how-h">{{ $t.how_title }}</h2>
+  <p class="section-intro">{{ $t.how_intro }}</p>
+  <ol class="steps">
+    {{- range $i, $s := $t.how }}
+    <li class="step">
+      <span class="step-n" aria-hidden="true">{{ add $i 1 }}</span>
+      <h3>{{ $s.title }}</h3>
+      <p>{{ $s.text }}</p>
+    </li>
+    {{- end }}
+  </ol>
+  {{- /* Who for, price, whose code, what after: where a client looks before mailing. */}}
+  <h3 class="terms-title" id="afspraken">{{ $t.terms_title }}</h3>
+  <dl class="terms">
+    {{- range $t.terms }}
+    <div class="term"><dt>{{ .term }}</dt><dd>{{ .text }}</dd></div>
+    {{- end }}
+  </dl>
+</section>
+
+<section class="cta-band" aria-labelledby="home-band-h">
+  <div>
+    <h2 id="home-band-h">{{ $t.band_title }}</h2>
+    <p>{{ $t.band_text }}</p>
+  </div>
+  <a class="btn btn-primary btn-big" href="{{ $t.band_cta.url | safeURL }}">{{ $t.band_cta.label }}</a>
+</section>
+
+{{ partial "partners.html" (dict "title" $t.partners_title "lang" $lang) }}
+
+<section class="home-section" id="software" aria-labelledby="home-software-h">
+  <h2 id="home-software-h">{{ $t.software_title }}</h2>
+  <p class="section-intro">{{ $t.software_intro }}</p>
+  <div class="soft-cards">
+    {{- range $t.software }}
+    <article class="soft-card">
+      <h3>{{ .name }}</h3>
+      <p class="soft-status">{{ .status }}</p>
+      <p>{{ .text }}</p>
+      {{- with .cta }}
+      <p class="soft-cta"><a class="btn" href="{{ .url | safeURL }}">{{ .label }}</a></p>
+      {{- end }}
+      <p class="soft-links">
+        {{- range $i, $l := .links }}{{ if $i }}<span class="sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $l.url }}"{{ if hasPrefix $l.url "http" }} rel="noopener"{{ end }}>{{ $l.label }}</a>{{ end -}}
+      </p>
+    </article>
+    {{- end }}
+  </div>
+</section>
+
+<section class="home-section" id="ook" aria-labelledby="home-also-h">
+  <h2 id="home-also-h">{{ $t.also_title }}</h2>
+  <div class="soft-cards">
+    <article class="soft-card" id="sre">
+      <h3>{{ $t.sre_title }}</h3>
+      <p>{{ $t.sre_text }}</p>
+      <p class="soft-links">
+        {{- range $i, $l := $t.sre_links }}{{ if $i }}<span class="sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>{{ end -}}
+      </p>
+    </article>
+    <article class="soft-card" id="workshops">
+      <h3>{{ $t.talks_title }}</h3>
+      <p>{{ $t.talks_text }}</p>
+      <p class="soft-cta"><a class="btn" href="{{ $t.talks_cta.url | safeURL }}">{{ $t.talks_cta.label }}</a></p>
+      <p class="soft-links">
+        {{- range $i, $l := $t.talks_links }}{{ if $i }}<span class="sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>{{ end -}}
+      </p>
+    </article>
+  </div>
+</section>
+
+<section class="home-section" id="posts" aria-labelledby="home-posts-h">
+  <h2 id="home-posts-h">{{ $t.posts_title }}</h2>
+  <ul class="post-rows">
+    {{- range first 3 (where site.RegularPages "Section" "posts") }}
+    <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time> <a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{- end }}
+  </ul>
+  <p class="section-foot"><a href="{{ $t.posts_all.url }}">{{ $t.posts_all.label }}</a></p>
+</section>
+
+<section class="home-section home-contact" id="contact" aria-labelledby="home-contact-h">
+  <h2 id="home-contact-h">{{ $t.contact_title }}</h2>
+  <p>{{ $t.contact_text }}</p>
+  <p class="section-cta"><a class="btn btn-primary btn-big" href="mailto:mark@westerweel.work">{{ $t.contact_cta }}</a></p>
+</section>
+
+</div>
+{{- end }}

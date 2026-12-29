@@ -8,8 +8,15 @@ Slide decks I use for workshops, sessions and talks. They run entirely in your
 browser — navigate with the arrow keys (`←` / `→`), space for the next slide,
 `F` for fullscreen. On mobile: tap right to advance, left to go back.
 
-One of these talks at your event? See [speaker](/en/speaker/): per talk the
-length, the level and the language, and a bio to copy.
+I'm available for workshops, dev sessions and talks, in Dutch or English.
+One of these talks at your event? See [speaker](/en/speaker/): format and
+language per talk, and a bio to copy. Email
+[mark@westerweel.work](mailto:mark@westerweel.work) with the date, the event
+and the audience.
+
+<p class="cta-row"><a class="btn" href="mailto:mark@westerweel.work?subject=Workshop%20or%20talk">Ask for a workshop</a></p>
+
+What I read about SRE is in the [book club](/en/bookclub/): a deck per book.
 
 ## Decks
 

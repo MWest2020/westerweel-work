@@ -82,13 +82,13 @@ the AI agents that build it are set up and kept on a leash.
 Free to use with coverage of Bazibo. Taken on bazibo.nl in December 2026.
 Click for the full-size image (1170 × 2532).
 
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:1rem 0">
-  <a href="/press/bazibo/en/planets.png"><img src="/press/bazibo/en/planets.png" alt="Planets: the sun with three orbits and empty places for Earth, Mars and Saturn" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/en/feelings.png"><img src="/press/bazibo/en/feelings.png" alt="Feelings: how does Blokje feel? Three faces to choose from" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/en/colour-fair-two.png"><img src="/press/bazibo/en/colour-fair-two.png" alt="Colour Fair with two players on one tablet, each at their own side" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/en/dress-up.png"><img src="/press/bazibo/en/dress-up.png" alt="Dress Up: Bol in a dress with a crown and butterfly wings" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/de/start.png"><img src="/press/bazibo/de/start.png" alt="The Bazibo home screen in German" loading="lazy" style="width:100%;border-radius:8px"></a>
-  <a href="/press/bazibo/en/home.png"><img src="/press/bazibo/en/home.png" alt="The Bazibo home screen with the learning games" loading="lazy" style="width:100%;border-radius:8px"></a>
+<div class="press-shots">
+  <a href="/press/bazibo/en/planets.png"><img src="/press/bazibo/en/planets.png" alt="Planets: the sun with three orbits and empty places for Earth, Mars and Saturn" loading="lazy"></a>
+  <a href="/press/bazibo/en/feelings.png"><img src="/press/bazibo/en/feelings.png" alt="Feelings: how does Blokje feel? Three faces to choose from" loading="lazy"></a>
+  <a href="/press/bazibo/en/colour-fair-two.png"><img src="/press/bazibo/en/colour-fair-two.png" alt="Colour Fair with two players on one tablet, each at their own side" loading="lazy"></a>
+  <a href="/press/bazibo/en/dress-up.png"><img src="/press/bazibo/en/dress-up.png" alt="Dress Up: Bol in a dress with a crown and butterfly wings" loading="lazy"></a>
+  <a href="/press/bazibo/de/start.png"><img src="/press/bazibo/de/start.png" alt="The Bazibo home screen in German" loading="lazy"></a>
+  <a href="/press/bazibo/en/home.png"><img src="/press/bazibo/en/home.png" alt="The Bazibo home screen with the learning games" loading="lazy"></a>
 </div>
 
 A photo of Mark and further images are available on request.

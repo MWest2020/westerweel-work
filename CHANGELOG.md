@@ -2,6 +2,50 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-29 (Voor wie, prijs, code; Nines; de oude tekst bewaard; live)
+
+Op Marks mails van 29 december ("Ik bouw apps voor de maatschappij, particulier of b2b, zolang het binnen onze filosofie past. Fixed fee niet, maar kan erbij zeggen dat een appstore app al mogelijk is vanaf 2000 euro? […] Code is altijd van de klant. Over beheer en ci/cd, security zijn afspraken te maken. Site mag live."; "Voor we het live brengen houden we de oude content wel ergens?"; "Nines ook op website en tussen bazibo unlock").
+
+- **Voor wie, prijs, code, daarna**: in de hero onder de hoofdknop (voor wie; geen vaste prijs, een eenvoudige app in de App Store en Google Play vanaf €2.000; de code is altijd van jou) en als "De afspraken" onder "Hoe het werkt", ook op /apps/ bij "Een app laten bouwen". De vierde stap heet nu "Beheer": over beheer, updates en beveiliging maken we samen afspraken.
+- **Nines** als derde app op de homepage, /apps/, /projecten/ en Over: icoon en drie screenshots uit de eigen store-assets (`MWest2020/nines`, `store/`), feiten uit de README, de storeteksten, de privacyverklaring en de storepagina's (Google Play, App Store). **Niet** op /code/: Nines weigert een Bazibo-code (`src/core/unlock.ts`, eigen `NINES1.`-codes met een eigen sleutel). /apps/ zegt dat nu ook: één code voor Bazibo en Cortibo, Nines heeft een eigen aankoop. De smoke test houdt Nines van /code/ af tot het een Bazibo-code accepteert.
+- **De oude tekst bewaard** op [/eerder/](/eerder/) en [/en/earlier/](/en/earlier/), gelinkt vanaf Over en vanaf "Eerder werk" op /diensten/: de oude homepage-intro, de volledige oude pagina Diensten, de oude inleiding en Bazibo-sectie van /projecten/, de oude regel op Over, de oude onderwerpen en bio op /spreker/ en het oude menu, letterlijk uit `main` van vóór de merge. Elk adres uit de sitemap van de live site werkte op de preview (alle 92 gaven 200); geen redirects nodig.
+
+## 2026-12-29 (Eerste samenwerking: Milo, van Smart Display)
+
+Op het ja van Léon Nijkamp (medeoprichter en CTO, Smart Display B.V.) in zijn mail van 29 december, met de logobestanden en de quote; Mark stuurde die door met "Dit mag dus op onze site".
+
+- **Samenwerkingen** toont nu één regel: Milo, van Smart Display (EN: by Smart Display), met het logo, een link naar smartdisplay.nl, "Bazibo op de Milo-schermen van Smart Display" en Léons zin letterlijk: "Bazibo & Milo kijken naar de essentie van educatie, bewegen mee en vooral niet tegen." Op de Engelse pagina staat een getrouwe vertaling, gemarkeerd als "(translated)".
+- **Logo** in `assets/partners/milo.svg`: de kleuren zoals geleverd, op een licht afgerond tegeltje zodat het op de donkere grond leesbaar is. Het `<style>`-blok van het origineel is omgezet naar `fill`-attributen met dezelfde kleuren, zodat de CSP er niets van tegenhoudt.
+- **`data/partners.yml`**: een naam mag per taal, en een regel kan een quote hebben (`nl`, `en`, `by`, `original`); de taal die niet het origineel is, krijgt "(vertaald)" of "(translated)".
+- **Smoke test**: precies één goedgekeurde samenwerking, getoond op NL en EN met logo, link, quote en vermelding; de vertaling gemarkeerd en het origineel niet; het logo zonder inline stijl; en de proefbouw toont precies de ene goedgekeurde regel en geen enkele naam van een niet-goedgekeurde, ook niet op de Engelse pagina.
+
+## 2026-12-29 (Westerweel Works als studio, met calls to action)
+
+Op Marks mail van 28 december na de eerste preview ("Is het duidelijk? Call to actions? Wat doet Westerweel Works. Straks een carrousel met samenwerkingen. […] een professionele uitstraling en klanten binnen harken. Mobiele apps en straks voor Lantri."). Dit vervangt de homepage van de ronde hieronder; de rest daarvan blijft gelden.
+
+- **Positionering**: Westerweel Works is de studio die mobiele apps en spellen bouwt, voor mezelf en voor klanten. De homepage opent met "Ik bouw mobiele apps en spellen. Ook die van jou.", twee screenshots van de eigen apps en één hoofdknop. De drie gelijke lijnen zijn weg: site reliability en workshops staan lager, onder "Naast de studio".
+- **Calls to action**: "Laat je app bouwen" (bovenaan en na de apps) en "Mail me over je app" (na de werkwijze), een knop voor een workshop en "Houd me op de hoogte" bij Lantri. Allemaal mailto-links met een ingevuld onderwerp en, voor de app, drie vragen in de mail. Het adres staat leesbaar bij de eerste knop. Geen formulier, geen planner, niets van anderen. Dezelfde knoppen op /apps/, /workshops/ en bij Lantri op /projecten/.
+- **Wat je krijgt**: vier punten (Android, iPhone, iPad en web; geen tracking; toegankelijk; meertalig en offline), elk met de plek waar je het in een eigen app kunt nakijken. Geen klanten, prijzen of aantallen: die zijn er niet om na te gaan.
+- **Hoe het werkt**: gesprek, prototype, stores, onderhoud. Beschreven zoals ik aan de eigen apps werk; terugdraaien zonder verlies staat er alleen voor het web, want alleen daar is het vastgelegd.
+- **Samenwerkingen**: een strook op de homepage die alleen toont wat in `data/partners.yml` op `approved: true` staat. Er staat nog niets in, dus er wordt niets getoond, ook geen kop. Een naam komt pas in dat bestand na een schriftelijk ja van de partner: de repository is openbaar.
+- **Lantri** staat als "Binnenkort · nu een demo" onder "Voor organisaties", vóór Wordsworth.
+- **Smoke test**: de eerste knop is de hoofdknop, die drie keer terugkomt; het adres staat erbij; geen formulier of planner; de volgorde van de secties; vier punten met elk een bewijs; vier stappen; en de strook samenwerkingen toont precies wat is goedgekeurd (ook met een proefbouw met één goedgekeurde en één niet-goedgekeurde regel).
+
+## 2026-12-28 (Site herzien: apps, site reliability, workshops)
+
+Op Marks bericht van 28 december ("mijn westerweel.work site herzien en aanpassen aan mijn activiteiten. voornamelijk dus app bouwer nu en site reliability. ook beschikbaar voor workshops"; later: "lantri zeker wel alvast noemen").
+
+- **Homepage** met een eigen verhaal (`layouts/index.html`, tekst in `data/home.yml`): wie, de drie lijnen in deze volgorde (apps en spellen, site reliability, workshops en talks), app-tegels voor Bazibo en Cortibo met icoon en drie store-screenshots, daarna site reliability, workshops en talks, software (Wordsworth, Lantri), de laatste drie stukken en contact. De oude intro ("infrastructuur voor organisaties die soevereiniteit serieus nemen") is weg.
+- **Nieuwe pagina /apps/ en /en/apps/**: de afspraak (geen reclame, geen tracking, geen account, één euro eenmalig, één code voor alles, wat er wel geteld wordt) en dezelfde tegels. Alleen wat openbaar is; verder "meer in de maak", zonder namen.
+- **/diensten/ en /en/services/** blijven op hun adres en heten nu "Site reliability": waar ik op let, mijn eigen platform als bewijs, workshops en talks. De oude lijnen (soevereine platforms, ISO 27001, AI-agents in operations, subsidies) staan ingekort onder "Eerder werk", met hun bewijslinks.
+- **/projecten/ en /en/projects/**: eerst de apps (kort, met verwijzing naar /apps/), dan Wordsworth, nieuw Lantri (in ontwikkeling; alleen wat in de repository is bewezen, geen link naar de eigen site, geen normtekst), dan het platform (Ratatoskr, Homelab, netnl). Bestaande ankers blijven werken.
+- **Over, spreker, workshops**: Westerweel Works en de apps erbij; de werkgever en de overige feiten zijn ongewijzigd. Workshops noemt beschikbaarheid, contact en de boekenclub.
+- **Menu**: apps, sre, workshops, projecten, blog, nu, over. Spreker en boekenclub staan niet meer in het menu; ze zijn bereikbaar via de homepage en /workshops/.
+- **Vormgeving**: de kleuren van het logo (inkt als grond, papier als tekst, zeegroen als accent, koraal alleen als kleine markering), koppen in Fraunces, menu en labels in IBM Plex Mono (beide vanaf de site zelf, `static/fonts/`), lopende tekst in het systeemlettertype in plaats van monospace. Het groene terminal-uiterlijk is weg. /nu/ krijgt alleen de gedeelde kleuren en kop mee; `now.html` en de data zijn niet aangeraakt.
+- **Hersteld**: de achtergrondkleur van de site werd sinds de themabump niet meer toegepast (de selector `.dark` was zwakker dan die van het thema); de site stond daardoor op het grijs van PaperMod.
+- **Hersteld**: het screenshotraster op de perspagina van Bazibo stond in inline stijlen, die de CSP van de site blokkeert (de plaatjes stonden daardoor groot onder elkaar). Nu een klasse in de stylesheet.
+- **Smoke test**: de homepage (drie lijnen in volgorde, tegels, afbeeldingen aanwezig en met alt, niets van elders, geen inline stijl), /apps/, de lettertypes, het menu, en een controle dat er geen niet-openbaar project in de inhoud staat (de namen staan in een bestand buiten deze repository, `~/.config/westerweel-work/private-names.txt`; zonder dat bestand wordt de controle overgeslagen) en dat de Lantri-tekst binnen zijn regel blijft.
+
 ## 2026-12-28 (Logo Westerweel Works)
 
 - Logo op Marks mail van 28 december ("Agy 3 voor logo, woordmerk voor de typografie"): het tegel-W (vier tegels, de vijfde koraalrode wordt nog gelegd) met `westerweel` in Fraunces en `works` in IBM Plex Mono. Nieuwe map `brand/` met de SVG-masters (alleen beeldmerk, woordmerk, horizontaal en gestapeld; kleur licht en donker, mono, zwart, wit), PNG's, favicons en een gebruiksnotitie (`brand/README.md`).

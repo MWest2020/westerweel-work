@@ -1,0 +1,43 @@
+# Collaborations, for the strip "Samenwerkingen" on the home page
+# (layouts/_partials/partners.html).
+#
+# An entry is shown only when it has `approved: true`, and that is set only
+# after the partner has agreed in writing to be shown, logo included. Until
+# then an entry does not belong in this file at all: the repository is public.
+# With no approved entry the strip is not rendered: no heading, no empty box.
+#
+# Shape of an entry:
+#   - name: "Name of the partner"           # or per language: { nl: "...", en: "..." }
+#     what:
+#       nl: "Eén regel over wat we samen deden"
+#       en: "One line about what we did together"
+#     url: "https://example.org/"          # optional
+#     logo: "partners/name.svg"            # optional, a file under assets/; brand colours
+#                                          # as delivered, shown on a light tile
+#     quote:                               # optional, the partner's own words
+#       nl: "..."
+#       en: "..."
+#       by: "Name, Organisation"
+#       original: nl                       # the language they said it in; the
+#                                          # other one is marked as translated
+#     approved: true
+#     approved_on: "2027-01-15"            # the date of the partner's yes
+partners:
+  # Yes in writing: Léon Nijkamp (co-founder and CTO, Smart Display B.V.),
+  # mail of 29 Dec 2026, with the logo files and the quote; forwarded by Mark
+  # with "Dit mag dus op onze site".
+  - name:
+      nl: "Milo, van Smart Display"
+      en: "Milo, by Smart Display"
+    what:
+      nl: "Bazibo op de Milo-schermen van Smart Display"
+      en: "Bazibo on Smart Display's Milo screens"
+    url: "https://www.smartdisplay.nl/"
+    logo: "partners/milo.svg"
+    quote:
+      nl: "Bazibo & Milo kijken naar de essentie van educatie, bewegen mee en vooral niet tegen."
+      en: "Bazibo & Milo look at the essence of education, move along with it and, above all, not against it."
+      by: "Léon Nijkamp, Smart Display"
+      original: nl
+    approved: true
+    approved_on: "2026-12-29"

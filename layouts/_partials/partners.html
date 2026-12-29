@@ -1,0 +1,36 @@
+{{- /*
+  The strip "Samenwerkingen" / "Collaborations" on the home page.
+  Renders only entries of data/partners.yml with `approved: true`; with none,
+  it renders nothing at all (no heading, no empty box). Call with
+  (dict "title" <heading> "lang" "nl"|"en").
+  `name` is a string or a map per language. A logo keeps the brand's own
+  colours and sits on a light tile, so it reads on the dark page. A quote is
+  shown in the page's language; when that is not the language it was said in
+  (`quote.original`), it is marked as translated.
+*/ -}}
+{{- $shown := where (site.Data.partners.partners | default slice) "approved" true -}}
+{{- with $shown }}
+<section class="home-section" id="samenwerkingen" aria-labelledby="home-partners-h">
+  <h2 id="home-partners-h">{{ $.title }}</h2>
+  <ul class="partners">
+    {{- range . }}
+    <li class="partner">
+      {{- $name := .name }}{{ if reflect.IsMap .name }}{{ $name = index .name $.lang }}{{ end }}
+      {{- $logo := "" }}{{ with .logo }}{{ $logo = resources.Get . }}{{ if not $logo }}{{ errorf "data/partners.yml: logo %q not found under assets/" . }}{{ end }}{{ end }}
+      {{- if .url }}<a class="partner-link" href="{{ .url }}" rel="noopener">{{ end }}
+      {{- with $logo }}<span class="partner-logo-tile"><img class="partner-logo" src="{{ .RelPermalink }}" alt="" width="120" height="48" loading="lazy" decoding="async"></span>{{ end }}
+      <span class="partner-name">{{ $name }}</span>
+      {{- if .url }}</a>{{ end }}
+      {{- with index (.what | default dict) $.lang }}<span class="partner-what">{{ . }}</span>{{ end }}
+      {{- with .quote }}{{ $q := . }}{{ with index $q $.lang }}
+      {{- $translated := and $q.original (ne $q.original $.lang) }}
+      <figure class="partner-quote">
+        <blockquote lang="{{ $.lang }}"><p>{{ . }}</p></blockquote>
+        {{- with $q.by }}<figcaption>{{ . }}{{ if $translated }} <span class="partner-translated">({{ if eq $.lang "nl" }}vertaald{{ else }}translated{{ end }})</span>{{ end }}</figcaption>{{ end }}
+      </figure>
+      {{- end }}{{ end }}
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}

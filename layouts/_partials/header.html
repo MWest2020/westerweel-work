@@ -52,8 +52,8 @@
                        Source of the file: brand/svg/ (see brand/README.md). */}}
                 <picture>
                     {{- /* Under 350 px the lockup would push the language toggle to a second line: mark only. */}}
-                    <source media="(max-width: 349px)" srcset="{{ "brand/ww-mark-color-dark.svg" | absURL }}" width="56" height="30">
-                    <img class="brand-logo" src="{{ "brand/ww-lockup-horizontal-color-dark.svg" | absURL }}" alt="Westerweel Works" width="248" height="30">
+                    <source media="(max-width: 349px)" srcset="{{ "brand/ww-mark-color-dark.svg" | relURL }}" width="56" height="30">
+                    <img class="brand-logo" src="{{ "brand/ww-lockup-horizontal-color-dark.svg" | relURL }}" alt="Westerweel Works" width="248" height="30">
                 </picture>
             </a>
             {{- end }}
