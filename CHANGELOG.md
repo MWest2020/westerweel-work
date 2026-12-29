@@ -2,6 +2,12 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-29 (Mooiere Bazibo-screenshots)
+
+Op Marks mail van 29 december, 20:27 ("We hebben mooiere screens van de Bazibo app (of maak ze). Mijn voorkeur bijvoorbeeld de laatste stories die we maakten, woordzoekers of zoek de verschillen, schuif de puzzel.").
+
+- **De Bazibo-kaart** op de homepage, /apps/ en /en/apps/ toont nu Verhaalreis (een bladzijde uit het prentenboek De wolf en de zeven geitjes), Woordzoeker en Zoek de verschillen in plaats van het beginscherm, Planeten en Kleurenkermis. Gemaakt op de live bazibo.nl (een telefoon van 390x844 op 2x, de volledige versie), Nederlands op de Nederlandse pagina en Engels op /en/; alt-teksten noemen het spel. Het beginscherm in de hero blijft (de store-screenshot).
+
 ## 2026-12-29 (Voor wie, prijs, code; Nines; de oude tekst bewaard; live)
 
 Op Marks mails van 29 december ("Ik bouw apps voor de maatschappij, particulier of b2b, zolang het binnen onze filosofie past. Fixed fee niet, maar kan erbij zeggen dat een appstore app al mogelijk is vanaf 2000 euro? […] Code is altijd van de klant. Over beheer en ci/cd, security zijn afspraken te maken. Site mag live."; "Voor we het live brengen houden we de oude content wel ergens?"; "Nines ook op website en tussen bazibo unlock").
