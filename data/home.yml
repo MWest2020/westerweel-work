@@ -118,7 +118,7 @@ nl:
   h1: "Ik bouw mobiele apps en spellen. Ook die van jou."
   lead: "Mijn eigen apps staan in Google Play en de App Store en draaien op het web, zonder reclame en zonder tracking. Zo bouw ik ook jouw app: van eerste gesprek tot in de stores, en daarna het onderhoud."
   cta:
-    - { label: "Laat je app bouwen", url: "mailto:mark@westerweel.work?subject=App%20laten%20bouwen&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AWanneer%20moet%20het%20af%20zijn%3F", primary: true }
+    - { label: "Laat je app bouwen", url: "mailto:mark@westerweel.work?subject=App%20laten%20bouwen&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AIs%20er%20een%20datum%20waar%20je%20naartoe%20werkt%3F", primary: true }
     - { label: "Bekijk mijn apps", url: "#apps" }
   cta_note: "Je mailt mij rechtstreeks: mark@westerweel.work. Geen formulier, geen tussenpersoon."
   offer_title: "Wat je krijgt"
@@ -137,7 +137,7 @@ nl:
       text: "Nederlands en Engels vanaf de eerste versie, meer talen als het nodig is. De app werkt ook zonder internet."
       proof: "Bazibo draait op bazibo.nl in acht talen en werkt offline."
   apps_title: "Het bewijs: mijn eigen apps"
-  apps_intro: "Twee apps die ik heb bedacht, gebouwd en uitgebracht. Installeer ze en oordeel zelf."
+  apps_intro: "Twee eigen apps, gebouwd en uitgebracht. Installeer ze en oordeel zelf."
   apps_more: "Meer is in de maak."
   apps_all: { label: "Alles over de apps", url: "/apps/" }
   how_title: "Hoe het werkt"
@@ -152,12 +152,12 @@ nl:
     - title: "Onderhoud"
       text: "Updates gaan eerst naar een testversie. Gaat er op het web iets mis, dan zet ik de vorige versie terug en blijft de voortgang bewaard. In de stores breng ik een herstelde versie uit."
   band_title: "Een app in gedachten?"
-  band_text: "Mail wat je wilt maken en voor wie naar mark@westerweel.work. Ik antwoord zelf, en dan plannen we een gesprek."
-  apps_cta: { label: "Laat je app bouwen", url: "mailto:mark@westerweel.work?subject=App%20laten%20bouwen&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AWanneer%20moet%20het%20af%20zijn%3F" }
-  band_cta: { label: "Mail me over je app", url: "mailto:mark@westerweel.work?subject=Gesprek%20over%20een%20app&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AWanneer%20moet%20het%20af%20zijn%3F" }
+  band_text: "Mail wat je wilt maken en voor wie naar mark@westerweel.work. Je krijgt antwoord, en dan plannen we een gesprek."
+  apps_cta: { label: "Laat je app bouwen", url: "mailto:mark@westerweel.work?subject=App%20laten%20bouwen&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AIs%20er%20een%20datum%20waar%20je%20naartoe%20werkt%3F" }
+  band_cta: { label: "Mail me over je app", url: "mailto:mark@westerweel.work?subject=Gesprek%20over%20een%20app&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AIs%20er%20een%20datum%20waar%20je%20naartoe%20werkt%3F" }
   partners_title: "Samenwerkingen"
   software_title: "Voor organisaties"
-  software_intro: "Naast de apps bouw ik software voor organisaties. Lantri komt binnenkort."
+  software_intro: "Naast de apps bouw ik software voor organisaties."
   software:
     - name: "Lantri"
       status: "Binnenkort · nu een demo"
@@ -174,7 +174,7 @@ nl:
         - { label: "Meer", url: "/projecten/#wordsworth--soevereine-pii-straat" }
   also_title: "Naast de studio: site reliability en workshops"
   sre_title: "Site reliability"
-  sre_text: "Naast de studio ben ik Site Reliability Engineer bij Schiphol. Thuis beheer ik mijn eigen Kubernetes-platform via GitOps, met een runbook per ingreep."
+  sre_text: "Ik ben Site Reliability Engineer bij Schiphol. Thuis beheer ik mijn eigen Kubernetes-platform via GitOps, met een runbook per ingreep."
   sre_links:
     - { label: "Wat ik doe in site reliability", url: "/diensten/" }
     - { label: "Het platform", url: "/projecten/#homelab--het-ijzer-onder-alles" }
@@ -188,7 +188,8 @@ nl:
   posts_title: "Laatste stukken"
   posts_all: { label: "Alle stukken", url: "/posts/" }
   contact_title: "Contact"
-  contact_text: "Een app, een workshop of een vraag?"
+  contact_text: "Een app, een workshop of een vraag? Mail me."
+  contact_cta: "Mail mark@westerweel.work"
 
 en:
   hero_alts: ["Bazibo, the home screen", "Cortibo, Honeybomb"]
@@ -196,7 +197,7 @@ en:
   h1: "I build mobile apps and games. Yours too."
   lead: "My own apps are on Google Play and the App Store and run on the web, with no ads and no tracking. I build your app the same way: from the first conversation to the stores, and the maintenance after that."
   cta:
-    - { label: "Have your app built", url: "mailto:mark@westerweel.work?subject=Having%20an%20app%20built&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AWhen%20should%20it%20be%20done%3F", primary: true }
+    - { label: "Have your app built", url: "mailto:mark@westerweel.work?subject=Having%20an%20app%20built&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AIs%20there%20a%20date%20you%20are%20working%20towards%3F", primary: true }
     - { label: "See my apps", url: "#apps" }
   cta_note: "You email me directly: mark@westerweel.work. No form, no go-between."
   offer_title: "What you get"
@@ -215,7 +216,7 @@ en:
       text: "Dutch and English from the first version, more languages when needed. The app also works without internet."
       proof: "Bazibo runs in eight languages on bazibo.nl and works offline."
   apps_title: "The proof: my own apps"
-  apps_intro: "Two apps I designed, built and released. Install them and judge for yourself."
+  apps_intro: "Two apps of my own, built and released. Install them and judge for yourself."
   apps_more: "More is on the way."
   apps_all: { label: "All about the apps", url: "/en/apps/" }
   how_title: "How it works"
@@ -230,12 +231,12 @@ en:
     - title: "Maintenance"
       text: "Updates go to a test version first. If something breaks on the web, I put the previous version back and progress is kept. In the stores I release a fixed version."
   band_title: "Got an app in mind?"
-  band_text: "Email what you want to make and who it is for to mark@westerweel.work. I answer myself, and then we plan a conversation."
-  apps_cta: { label: "Have your app built", url: "mailto:mark@westerweel.work?subject=Having%20an%20app%20built&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AWhen%20should%20it%20be%20done%3F" }
-  band_cta: { label: "Email me about your app", url: "mailto:mark@westerweel.work?subject=A%20conversation%20about%20an%20app&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AWhen%20should%20it%20be%20done%3F" }
+  band_text: "Email what you want to make and who it is for to mark@westerweel.work. You get an answer, and then we plan a conversation."
+  apps_cta: { label: "Have your app built", url: "mailto:mark@westerweel.work?subject=Having%20an%20app%20built&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AIs%20there%20a%20date%20you%20are%20working%20towards%3F" }
+  band_cta: { label: "Email me about your app", url: "mailto:mark@westerweel.work?subject=A%20conversation%20about%20an%20app&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AIs%20there%20a%20date%20you%20are%20working%20towards%3F" }
   partners_title: "Collaborations"
   software_title: "For organisations"
-  software_intro: "Besides the apps I build software for organisations. Lantri is coming soon."
+  software_intro: "Besides the apps I build software for organisations."
   software:
     - name: "Lantri"
       status: "Coming soon · a demo for now"
@@ -252,7 +253,7 @@ en:
         - { label: "More", url: "/en/projects/#wordsworth--a-sovereign-pii-pipeline" }
   also_title: "Besides the studio: site reliability and workshops"
   sre_title: "Site reliability"
-  sre_text: "Besides the studio I'm a Site Reliability Engineer at Schiphol Airport. At home I run my own Kubernetes platform with GitOps, with a runbook for every manual intervention."
+  sre_text: "I'm a Site Reliability Engineer at Schiphol Airport. At home I run my own Kubernetes platform with GitOps, with a runbook for every manual intervention."
   sre_links:
     - { label: "What I do in site reliability", url: "/en/services/" }
     - { label: "The platform", url: "/en/projects/#homelab--the-iron-under-everything" }
@@ -266,4 +267,5 @@ en:
   posts_title: "Latest posts"
   posts_all: { label: "All posts", url: "/en/posts/" }
   contact_title: "Contact"
-  contact_text: "An app, a workshop or a question?"
+  contact_text: "An app, a workshop or a question? Email me."
+  contact_cta: "Email mark@westerweel.work"
