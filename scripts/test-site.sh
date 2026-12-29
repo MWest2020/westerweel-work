@@ -166,8 +166,8 @@ for pair in "index.html:" "en/index.html:/en"; do
   while IFS= read -r img; do
     if [[ -f "$PUBLIC_DIR$img" ]]; then :; else fail "$name: image $img missing"; fi
   done < <(grep -o '/apps/[a-z]*/[^ ">]*\.webp' "$f" | sort -u)
-  # Every image has alt text; only the app icons (beside the app's name) have an empty one.
-  if grep -o '<img [^>]*>' "$f" | grep -v 'class=app-icon' | grep -vqE ' alt=("[^"]+"|[^" >]+)'; then fail "$name: an image without alt text"; else ok "$name: every image has alt text"; fi
+  # Every image has alt text; only the app icons and partner logos (each beside its name) have an empty one.
+  if grep -o '<img [^>]*>' "$f" | grep -vE 'class=(app-icon|partner-logo)' | grep -vqE ' alt=("[^"]+"|[^" >]+)'; then fail "$name: an image without alt text"; else ok "$name: every image has alt text"; fi
   assert_not_grep "$f" ' style=' "no inline style on $name (site CSP)"
   # Nothing is loaded from another host: no src, srcset or stylesheet from elsewhere.
   if grep -oE '(src|srcset)="?https?://[^ >"]+' "$f" | grep -vq 'https://westerweel.work/'; then fail "$name loads something from elsewhere"
@@ -183,12 +183,29 @@ for f in "$PUBLIC_DIR/index.html" "$PUBLIC_DIR/en/index.html"; do
   else fail "${f#"$PUBLIC_DIR"/}: $shown collaborations shown but $approved approved"; fi
   if [[ "$approved" -eq 0 ]]; then assert_not_grep "$f" 'id=samenwerkingen|home-partners-h' "${f#"$PUBLIC_DIR"/}: no empty collaborations strip"; fi
 done
+# Today exactly one collaboration is approved and shown: Milo, van Smart Display (Léon Nijkamp's yes, 29 Dec 2026).
+if [[ "$approved" -eq 1 ]]; then ok "data/partners.yml: exactly one approved collaboration"; else fail "data/partners.yml: $approved approved, expected 1 (update this test with the partner's written yes)"; fi
+assert_grep "$PUBLIC_DIR/index.html"    'class=partner-name>Milo, van Smart Display<' "NL home: the Milo collaboration"
+assert_grep "$PUBLIC_DIR/en/index.html" 'class=partner-name>Milo, by Smart Display<'  "EN home: the Milo collaboration"
+for pair in "index.html:nl" "en/index.html:en"; do
+  f="$PUBLIC_DIR/${pair%%:*}"; l="${pair##*:}"
+  assert_grep "$f" 'href=https://www.smartdisplay.nl/ rel=noopener' "${pair%%:*}: links smartdisplay.nl"
+  assert_grep "$f" 'class=partner-logo-tile><img class=partner-logo src=/partners/milo[^ ]*\.svg' "${pair%%:*}: Milo logo on its light tile"
+  assert_grep "$f" "<blockquote lang=$l><p>Bazibo (&amp;|&) Milo" "${pair%%:*}: Léon's quote in the page's language"
+  assert_grep "$f" '<figcaption>Léon Nijkamp, Smart Display' "${pair%%:*}: the quote is attributed"
+done
+assert_not_grep "$PUBLIC_DIR/index.html" 'class=partner-translated' "NL home: the original quote is not marked as translated"
+assert_grep     "$PUBLIC_DIR/en/index.html" 'class=partner-translated>\(translated\)' "EN home: the translated quote is marked"
+for svg in "$PUBLIC_DIR"/partners/*.svg; do
+  assert_not_grep "$svg" '<style|style=|<script' "${svg#"$PUBLIC_DIR"/}: no inline style or script (CSP)"
+done
 # The filter itself: a build with one approved and one unapproved entry shows only the first.
 fx=$(mktemp -d)
 mkdir -p "$fx/data" && cp data/*.yml data/*.json "$fx/data/"
-printf 'partners:\n  - name: "Fixture Shown"\n    approved: true\n  - name: "Fixture Hidden"\n    approved: false\n  - name: "Fixture Unmarked"\n' > "$fx/data/partners.yml"
+printf 'partners:\n  - name: "Fixture Shown"\n    approved: true\n  - name: { nl: "Fixture Hidden", en: "Fixture Hidden EN" }\n    quote: { nl: "Fixture Hidden Quote", by: "Fixture Hidden Person" }\n    approved: false\n  - name: "Fixture Unmarked"\n' > "$fx/data/partners.yml"
 if HUGO_DATADIR="$fx/data" "$HUGO_BIN" --quiet --minify -d "$fx/out" >/dev/null 2>&1; then
-  if grep -q 'Fixture Shown' "$fx/out/index.html" && ! grep -qE 'Fixture Hidden|Fixture Unmarked' "$fx/out/index.html"; then ok "collaborations: only the approved fixture entry is rendered"
+  if [[ $( (grep -o '<li class=partner>' "$fx/out/index.html" || true) | wc -l) -eq 1 ]] && grep -q 'Fixture Shown' "$fx/out/index.html" \
+     && ! grep -qE 'Fixture Hidden|Fixture Unmarked' "$fx/out/index.html" "$fx/out/en/index.html"; then ok "collaborations: exactly the one approved fixture entry is rendered, no unapproved name (NL, EN)"
   else fail "collaborations: the approved filter does not hold"; fi
 else fail "collaborations: the fixture build failed"; fi
 rm -rf "$fx"

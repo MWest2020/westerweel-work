@@ -2,6 +2,15 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-29 (Eerste samenwerking: Milo, van Smart Display)
+
+Op het ja van Léon Nijkamp (medeoprichter en CTO, Smart Display B.V.) in zijn mail van 29 december, met de logobestanden en de quote; Mark stuurde die door met "Dit mag dus op onze site".
+
+- **Samenwerkingen** toont nu één regel: Milo, van Smart Display (EN: by Smart Display), met het logo, een link naar smartdisplay.nl, "Bazibo op de Milo-schermen van Smart Display" en Léons zin letterlijk: "Bazibo & Milo kijken naar de essentie van educatie, bewegen mee en vooral niet tegen." Op de Engelse pagina staat een getrouwe vertaling, gemarkeerd als "(translated)".
+- **Logo** in `assets/partners/milo.svg`: de kleuren zoals geleverd, op een licht afgerond tegeltje zodat het op de donkere grond leesbaar is. Het `<style>`-blok van het origineel is omgezet naar `fill`-attributen met dezelfde kleuren, zodat de CSP er niets van tegenhoudt.
+- **`data/partners.yml`**: een naam mag per taal, en een regel kan een quote hebben (`nl`, `en`, `by`, `original`); de taal die niet het origineel is, krijgt "(vertaald)" of "(translated)".
+- **Smoke test**: precies één goedgekeurde samenwerking, getoond op NL en EN met logo, link, quote en vermelding; de vertaling gemarkeerd en het origineel niet; het logo zonder inline stijl; en de proefbouw toont precies de ene goedgekeurde regel en geen enkele naam van een niet-goedgekeurde, ook niet op de Engelse pagina.
+
 ## 2026-12-29 (Westerweel Works als studio, met calls to action)
 
 Op Marks mail van 28 december na de eerste preview ("Is het duidelijk? Call to actions? Wat doet Westerweel Works. Straks een carrousel met samenwerkingen. […] een professionele uitstraling en klanten binnen harken. Mobiele apps en straks voor Lantri."). Dit vervangt de homepage van de ronde hieronder; de rest daarvan blijft gelden.

@@ -620,9 +620,17 @@ a.btn-big { min-height: 52px; padding: 0.5em 1.4em; font-family: var(--ww-sans);
 .partners { list-style: none; margin: 1.2rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem; }
 .partner { border: 1px solid var(--westerweel-border); border-radius: 12px; padding: 1rem 1.2rem; min-width: 12rem; flex: 1 1 14rem; }
 a.partner-link { display: flex; align-items: center; gap: 0.8rem; border-bottom: 0; color: var(--ww-paper); min-height: 48px; }
-.partner-logo { height: 48px; width: auto; max-width: 140px; object-fit: contain; }
+/* A partner's logo keeps its own colours; the light tile makes it read on the dark ground. */
+.partner-logo-tile { flex: none; display: inline-flex; align-items: center; justify-content: center; background: #fff; border-radius: 10px; padding: 0.4rem 0.6rem; }
+.partner-logo { display: block; height: 48px; width: auto; max-width: 140px; object-fit: contain; }
 .partner-name { font-family: var(--ww-serif); font-weight: 600; font-size: 1.15rem; color: var(--ww-paper); }
 .partner-what { display: block; color: var(--westerweel-text-muted); font-size: 0.93rem; margin-top: 0.3rem; }
+.partner-quote { margin: 0.9rem 0 0; padding: 0; }
+.partner-quote blockquote { margin: 0; padding: 0 0 0 0.9rem; border-left: 3px solid var(--ww-coral); color: var(--westerweel-text); font-family: var(--ww-serif); font-size: 1.08rem; line-height: 1.5; }
+.partner-quote blockquote p { margin: 0; }
+.partner-quote figcaption { margin-top: 0.4rem; padding-left: 0.9rem; color: var(--westerweel-text-muted); font-size: 0.9rem; }
+.partner-quote figcaption::before { content: "\2014\00a0"; }
+.partner-translated { font-style: italic; }
 
 .soft-cta { margin: 0.2rem 0 0.4rem !important; }
 
