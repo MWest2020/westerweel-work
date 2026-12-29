@@ -49,7 +49,8 @@ het Engels.
 ## Eerder werk
 
 Voor ik bij Schiphol begon, deed ik jaren platformwerk voor Nederlandse
-organisaties. De kennis is er nog, en wat ik erover schreef blijft staan:
+organisaties. De kennis is er nog, en wat ik erover schreef blijft staan (de
+volledige oude pagina staat op [eerder op deze site](/eerder/#diensten)):
 
 - **Eigen platforms.** Kubernetes opzetten of overnemen, migraties tussen
   managed en eigen hardware, GitOps met Argo CD, Proxmox voor wanneer

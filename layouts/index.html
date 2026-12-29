@@ -17,12 +17,14 @@
     <p class="eyebrow">{{ $t.eyebrow }}</p>
     <h1 id="home-h1">{{ $t.h1 }}</h1>
     <p class="home-lead">{{ $t.lead }}</p>
+    <p class="home-who">{{ $t.who }}</p>
     <p class="home-cta">
       {{- range $t.cta }}
       <a class="btn{{ if .primary }} btn-primary btn-big{{ end }}" href="{{ .url | safeURL }}">{{ .label }}</a>
       {{- end }}
     </p>
     <p class="cta-note">{{ $t.cta_note }}</p>
+    <p class="cta-terms">{{ $t.cta_terms }}</p>
   </div>
   {{- /* Two screenshots of the shipped apps: the proof, in the first screen. Not lazy: they are above the fold. */}}
   <ul class="hero-shots">
@@ -74,6 +76,13 @@
     </li>
     {{- end }}
   </ol>
+  {{- /* Who for, price, whose code, what after: where a client looks before mailing. */}}
+  <h3 class="terms-title" id="afspraken">{{ $t.terms_title }}</h3>
+  <dl class="terms">
+    {{- range $t.terms }}
+    <div class="term"><dt>{{ .term }}</dt><dd>{{ .text }}</dd></div>
+    {{- end }}
+  </dl>
 </section>
 
 <section class="cta-band" aria-labelledby="home-band-h">

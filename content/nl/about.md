@@ -8,8 +8,10 @@ translationKey: "about"
 Mark Westerweel. 42, Noord-Holland, soms Ameland.
 
 Als Westerweel Works maak ik apps en spellen zonder reclame en zonder
-tracking: [Bazibo](https://bazibo.nl) voor kinderen en
-[Cortibo](https://cortibo.nl) voor volwassenen. Zie [apps](/apps/).
+tracking: [Bazibo](https://bazibo.nl) voor kinderen,
+[Cortibo](https://cortibo.nl) voor volwassenen en
+[Nines](https://worldofnines.com/nl/) voor wie van terminals houdt. Zie
+[apps](/apps/).
 
 Op dit moment ben ik Site Reliability Engineer bij Schiphol: ik definieer
 SLO's die bij de klant beginnen, ruim toil op en word verliefd op complexe
@@ -34,6 +36,11 @@ agentic CI/CD pipelines.
 - Open source.
 - Speel op de bal, niet op de mens.
 - "Praten eerst, dan specs, dan pas code."
+
+### Eerder op deze site
+
+Tot 29 december 2026 ging deze site vooral over platformwerk en diensten. Die
+tekst is bewaard: [eerder op deze site](/eerder/).
 
 ### Contact
 

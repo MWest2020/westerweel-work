@@ -13,10 +13,14 @@ hardware where necessary, and boring-but-auditable over clever.
 **Bazibo** is for children from age 3: more than 50 games, with no ads and no
 tracking. **Cortibo** is for grown-ups: calm puzzles and games, also with no ads
 and no tracking. In both, every game has a free part, and one euro, paid once, unlocks
-everything. The full story is on [apps](/en/apps/).
+everything. **Nines** is a retro RPG for people who like terminals: you fix
+incidents in a simulated terminal and work your way up from junior to senior.
+Junior Village is free; the rest opens with one purchase. The full story is on
+[apps](/en/apps/).
 
 - **Bazibo:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo), [App Store](https://apps.apple.com/app/id6842174422), [code](https://github.com/MWest2020/bazibo) (MIT), [press kit](/en/bazibo-press/)
 - **Cortibo:** [cortibo.nl](https://cortibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.zirabo), [App Store](https://apps.apple.com/app/id6849249517)
+- **Nines:** [worldofnines.com](https://worldofnines.com/), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.nines), [App Store](https://apps.apple.com/app/id6847529410), [code](https://github.com/MWest2020/nines) (PolyForm Noncommercial)
 - The story behind it: [Your kid is not a data cow](/en/posts/2026-11-09-your-kid-is-not-a-data-cow/)
 
 ## Wordsworth — a sovereign PII pipeline

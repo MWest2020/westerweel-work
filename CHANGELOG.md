@@ -2,6 +2,14 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-29 (Voor wie, prijs, code; Nines; de oude tekst bewaard; live)
+
+Op Marks mails van 29 december ("Ik bouw apps voor de maatschappij, particulier of b2b, zolang het binnen onze filosofie past. Fixed fee niet, maar kan erbij zeggen dat een appstore app al mogelijk is vanaf 2000 euro? […] Code is altijd van de klant. Over beheer en ci/cd, security zijn afspraken te maken. Site mag live."; "Voor we het live brengen houden we de oude content wel ergens?"; "Nines ook op website en tussen bazibo unlock").
+
+- **Voor wie, prijs, code, daarna**: in de hero onder de hoofdknop (voor wie; geen vaste prijs, een eenvoudige app in de App Store en Google Play vanaf €2.000; de code is altijd van jou) en als "De afspraken" onder "Hoe het werkt", ook op /apps/ bij "Een app laten bouwen". De vierde stap heet nu "Beheer": over beheer, updates en beveiliging maken we samen afspraken.
+- **Nines** als derde app op de homepage, /apps/, /projecten/ en Over: icoon en drie screenshots uit de eigen store-assets (`MWest2020/nines`, `store/`), feiten uit de README, de storeteksten, de privacyverklaring en de storepagina's (Google Play, App Store). **Niet** op /code/: Nines weigert een Bazibo-code (`src/core/unlock.ts`, eigen `NINES1.`-codes met een eigen sleutel). /apps/ zegt dat nu ook: één code voor Bazibo en Cortibo, Nines heeft een eigen aankoop. De smoke test houdt Nines van /code/ af tot het een Bazibo-code accepteert.
+- **De oude tekst bewaard** op [/eerder/](/eerder/) en [/en/earlier/](/en/earlier/), gelinkt vanaf Over en vanaf "Eerder werk" op /diensten/: de oude homepage-intro, de volledige oude pagina Diensten, de oude inleiding en Bazibo-sectie van /projecten/, de oude regel op Over, de oude onderwerpen en bio op /spreker/ en het oude menu, letterlijk uit `main` van vóór de merge. Elk adres uit de sitemap van de live site werkte op de preview (alle 92 gaven 200); geen redirects nodig.
+
 ## 2026-12-29 (Eerste samenwerking: Milo, van Smart Display)
 
 Op het ja van Léon Nijkamp (medeoprichter en CTO, Smart Display B.V.) in zijn mail van 29 december, met de logobestanden en de quote; Mark stuurde die door met "Dit mag dus op onze site".

@@ -9,6 +9,14 @@
 #            (eighteen games and five languages on the website, Honeybomb in Dutch
 #            and English; the store apps have fewer games and Dutch and English only,
 #            and the card says so).
+#   Nines    MWest2020/nines: README (browser and Android), store/app-store.md and
+#            PLAY_STORE.md (Junior Village free, the rest one supporter unlock,
+#            no subscription, no ads, no account; English and Dutch), the privacy
+#            page worldofnines.com/privacy/ (no analytics, no ads, no tracking) and
+#            the live store pages (Google Play work.westerweel.nines, App Store
+#            id6847529410, iPhone and iPad). Icon and screenshots: its store/ folder.
+#            A Bazibo code does NOT open Nines (src/core/unlock.ts refuses BZB1.):
+#            never claim it here or on /code/.
 #   Counting a code: Bazibo's and Cortibo's privacy policies.
 #   Wordsworth  its README and the public demo.
 #   Lantri   docs/reference/site-claims.md in its repository (C01-C06, C22, C33, C43)
@@ -19,8 +27,12 @@
 #            store purchase, offline, the strict CSP, screen readers and axe-core,
 #            the acceptance site, promote, kill and roll back: rolling back without
 #            loss is documented for the website, so the text says "on the web").
-#            No client, price or
-#            number is named: there is none to check.
+#            No client is named: there is none to check.
+#   Who, price, code, afterwards (who/cta_terms/terms): Mark's own words, mails of
+#            29 Dec 2026 ("Ik bouw apps voor de maatschappij, particulier of b2b,
+#            zolang het binnen onze filosofie past. Fixed fee niet, [...] vanaf
+#            2000 euro [...] Code is altijd van de klant. Over beheer en ci/cd,
+#            security zijn afspraken te maken.").
 # Only projects that are public are named here.
 
 apps:
@@ -112,15 +124,60 @@ apps:
         - { label: "Privacy policy", url: "https://cortibo.nl/privacy/" }
         - { label: "Where your code works", url: "/en/code/" }
 
+  - id: nines
+    name: Nines
+    icon: apps/nines/icon.png
+    shots: ["1-village", "2-battle", "3-career-trail"]
+    nl:
+      kicker: "Voor wie van terminals houdt"
+      body: "Een retro RPG in pixelart over het echte vak. Je begint als junior in een klein dorp, lost storingen op in een gesimuleerde terminal en werkt je op naar senior. Zonder reclame, zonder tracking, zonder account."
+      facts:
+        - "Echte commando's: ls, grep, systemctl, git, kubectl en meer"
+        - "Junior Village is gratis; de rest opent met één eenmalige aankoop, zonder abonnement"
+        - "In de browser en als app voor Android, iPhone en iPad"
+        - "In het Engels en het Nederlands; de broncode is openbaar"
+      alts:
+        - "Nines, Junior Village: een straat in pixelart met collega's en een vijver"
+        - "Nines, een whiteboardgesprek: Ingrid vraagt je twee vragen te kiezen"
+        - "Nines, het Career Trail: je voortgang per vak, van Junior Village naar Senior Metropolis"
+      links:
+        - { label: "worldofnines.com", url: "https://worldofnines.com/nl/" }
+        - { label: "Google Play", url: "https://play.google.com/store/apps/details?id=work.westerweel.nines" }
+        - { label: "App Store", url: "https://apps.apple.com/nl/app/id6847529410" }
+      more:
+        - { label: "Privacyverklaring", url: "https://worldofnines.com/nl/privacy/" }
+        - { label: "Broncode", url: "https://github.com/MWest2020/nines" }
+    en:
+      kicker: "For people who like terminals"
+      body: "A retro pixel-art RPG about the actual job. You start as a junior in a small town, fix incidents in a simulated terminal and work your way up to senior. No ads, no tracking, no account."
+      facts:
+        - "Real commands: ls, grep, systemctl, git, kubectl and more"
+        - "Junior Village is free; the rest opens with one purchase, once, no subscription"
+        - "In the browser and as an app for Android, iPhone and iPad"
+        - "In English and Dutch; the source code is public"
+      alts:
+        - "Nines, Junior Village: a pixel-art street with colleagues and a pond"
+        - "Nines, a whiteboard interview: Ingrid asks you to pick two questions"
+        - "Nines, the Career Trail: your progress per field, from Junior Village to Senior Metropolis"
+      links:
+        - { label: "worldofnines.com", url: "https://worldofnines.com/" }
+        - { label: "Google Play", url: "https://play.google.com/store/apps/details?id=work.westerweel.nines" }
+        - { label: "App Store", url: "https://apps.apple.com/app/id6847529410" }
+      more:
+        - { label: "Privacy policy", url: "https://worldofnines.com/privacy/" }
+        - { label: "Source code", url: "https://github.com/MWest2020/nines" }
+
 nl:
   hero_alts: ["Bazibo, het beginscherm", "Cortibo, Honeybomb"]
   eyebrow: "Westerweel Works · de studio van Mark Westerweel"
   h1: "Ik bouw mobiele apps en spellen. Ook die van jou."
-  lead: "Mijn eigen apps staan in Google Play en de App Store en draaien op het web, zonder reclame en zonder tracking. Zo bouw ik ook jouw app: van eerste gesprek tot in de stores, en daarna het onderhoud."
+  lead: "Mijn eigen apps staan in Google Play en de App Store en draaien op het web, zonder reclame en zonder tracking. Zo bouw ik ook jouw app: van het eerste gesprek tot in de stores."
+  who: "Ik bouw voor maatschappelijke organisaties, particulieren en bedrijven, zolang het past bij hoe ik werk: geen reclame, geen tracking."
   cta:
     - { label: "Laat je app bouwen", url: "mailto:mark@westerweel.work?subject=App%20laten%20bouwen&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AIs%20er%20een%20datum%20waar%20je%20naartoe%20werkt%3F", primary: true }
     - { label: "Bekijk mijn apps", url: "#apps" }
   cta_note: "Je mailt mij rechtstreeks: mark@westerweel.work. Geen formulier, geen tussenpersoon."
+  cta_terms: "Geen vaste prijs: een eenvoudige app in de App Store en Google Play kan al vanaf €2.000. De code is altijd van jou."
   offer_title: "Wat je krijgt"
   offer_intro: "Dit zit al in mijn eigen apps. Bij elk punt staat waar je het ziet."
   offer:
@@ -137,7 +194,7 @@ nl:
       text: "Nederlands en Engels vanaf de eerste versie, meer talen als het nodig is. De app werkt ook zonder internet."
       proof: "Bazibo draait op bazibo.nl in acht talen en werkt offline."
   apps_title: "Het bewijs: mijn eigen apps"
-  apps_intro: "Twee eigen apps, gebouwd en uitgebracht. Installeer ze en oordeel zelf."
+  apps_intro: "Drie eigen apps, gebouwd en uitgebracht. Installeer ze en oordeel zelf."
   apps_more: "Meer is in de maak."
   apps_all: { label: "Alles over de apps", url: "/apps/" }
   how_title: "Hoe het werkt"
@@ -149,8 +206,14 @@ nl:
       text: "Je krijgt een link naar een werkende versie in de browser. Die test je op je eigen telefoon, voordat er iets live gaat."
     - title: "Stores"
       text: "Ik bouw de Android- en iOS-app, regel de storepagina's en de beoordeling door Google en Apple, en zet de app live als jij het zegt."
-    - title: "Onderhoud"
-      text: "Updates gaan eerst naar een testversie. Gaat er op het web iets mis, dan zet ik de vorige versie terug en blijft de voortgang bewaard. In de stores breng ik een herstelde versie uit."
+    - title: "Beheer"
+      text: "Over beheer, updates en beveiliging maken we samen afspraken. Bij mijn eigen apps gaan updates eerst naar een testversie; gaat er op het web iets mis, dan zet ik de vorige versie terug en blijft de voortgang bewaard."
+  terms_title: "De afspraken"
+  terms:
+    - { term: "Voor wie", text: "Maatschappelijke organisaties, particulieren en bedrijven, zolang het past bij hoe ik werk: geen reclame, geen tracking." }
+    - { term: "Prijs", text: "Er is geen vaste prijs. Een eenvoudige app in de App Store en Google Play kan al vanaf €2.000." }
+    - { term: "Code", text: "De code is altijd van jou." }
+    - { term: "Daarna", text: "Over beheer, updates (CI/CD) en beveiliging maken we samen afspraken." }
   band_title: "Een app in gedachten?"
   band_text: "Mail wat je wilt maken en voor wie naar mark@westerweel.work. Je krijgt antwoord, en dan plannen we een gesprek."
   apps_cta: { label: "Laat je app bouwen", url: "mailto:mark@westerweel.work?subject=App%20laten%20bouwen&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AIs%20er%20een%20datum%20waar%20je%20naartoe%20werkt%3F" }
@@ -195,11 +258,13 @@ en:
   hero_alts: ["Bazibo, the home screen", "Cortibo, Honeybomb"]
   eyebrow: "Westerweel Works · Mark Westerweel's studio"
   h1: "I build mobile apps and games. Yours too."
-  lead: "My own apps are on Google Play and the App Store and run on the web, with no ads and no tracking. I build your app the same way: from the first conversation to the stores, and the maintenance after that."
+  lead: "My own apps are on Google Play and the App Store and run on the web, with no ads and no tracking. I build your app the same way: from the first conversation to the stores."
+  who: "I build for non-profits and public-interest organisations, individuals and businesses, as long as it fits how I work: no ads, no tracking."
   cta:
     - { label: "Have your app built", url: "mailto:mark@westerweel.work?subject=Having%20an%20app%20built&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AIs%20there%20a%20date%20you%20are%20working%20towards%3F", primary: true }
     - { label: "See my apps", url: "#apps" }
   cta_note: "You email me directly: mark@westerweel.work. No form, no go-between."
+  cta_terms: "No fixed price: a simple app in the App Store and on Google Play can start from €2,000. The code is always yours."
   offer_title: "What you get"
   offer_intro: "This is already in my own apps. Each point says where to see it."
   offer:
@@ -216,7 +281,7 @@ en:
       text: "Dutch and English from the first version, more languages when needed. The app also works without internet."
       proof: "Bazibo runs in eight languages on bazibo.nl and works offline."
   apps_title: "The proof: my own apps"
-  apps_intro: "Two apps of my own, built and released. Install them and judge for yourself."
+  apps_intro: "Three apps of my own, built and released. Install them and judge for yourself."
   apps_more: "More is on the way."
   apps_all: { label: "All about the apps", url: "/en/apps/" }
   how_title: "How it works"
@@ -228,8 +293,14 @@ en:
       text: "You get a link to a working version in the browser. You test it on your own phone, before anything goes live."
     - title: "Stores"
       text: "I build the Android and iOS apps, handle the store pages and the review by Google and Apple, and put the app live when you say so."
-    - title: "Maintenance"
-      text: "Updates go to a test version first. If something breaks on the web, I put the previous version back and progress is kept. In the stores I release a fixed version."
+    - title: "Running it"
+      text: "We agree together on maintenance, updates and security. With my own apps, updates go to a test version first; if something breaks on the web, I put the previous version back and progress is kept."
+  terms_title: "The terms"
+  terms:
+    - { term: "Who for", text: "Non-profits and public-interest organisations, individuals and businesses, as long as it fits how I work: no ads, no tracking." }
+    - { term: "Price", text: "There is no fixed price. A simple app in the App Store and on Google Play can start from €2,000." }
+    - { term: "Code", text: "The code is always yours." }
+    - { term: "Afterwards", text: "We agree together on maintenance, updates (CI/CD) and security." }
   band_title: "Got an app in mind?"
   band_text: "Email what you want to make and who it is for to mark@westerweel.work. You get an answer, and then we plan a conversation."
   apps_cta: { label: "Have your app built", url: "mailto:mark@westerweel.work?subject=Having%20an%20app%20built&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AIs%20there%20a%20date%20you%20are%20working%20towards%3F" }

@@ -42,4 +42,6 @@ Iconen en screenshots zijn kopieën van de eigen store-assets van de apps, gemaa
 Westerweel Works: Bazibo uit `MWest2020/bazibo` (`web/icons/icon-512.png`,
 `store/screenshots/<taal>/play-phone-1080x1920/`; het Bazibo-merk is CC0, zie daar
 `design/brand/LICENSES.md`) en Cortibo uit `MWest2020/zirabo` (`store/play-icon-512.png`,
-`store/screenshots/<taal>/phone/`). Bij een nieuwe storeversie opnieuw kopiëren.
+`store/screenshots/<taal>/phone/`) en Nines uit `MWest2020/nines` (`store/icon-512.png`,
+`store/screenshots/<taal>/`: `01-village`, `04-battle`, `05-career-trail`; eigen art en de
+Kenney-packs, CC0, zie daar `ASSETS.md`). Bij een nieuwe storeversie opnieuw kopiëren.

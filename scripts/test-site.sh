@@ -90,7 +90,11 @@ for f in \
   "$PUBLIC_DIR/workshops/index.html" \
   "$PUBLIC_DIR/en/workshops/index.html" \
   "$PUBLIC_DIR/bazibo-pers/index.html" \
-  "$PUBLIC_DIR/en/bazibo-press/index.html"
+  "$PUBLIC_DIR/en/bazibo-press/index.html" \
+  "$PUBLIC_DIR/eerder/index.html" \
+  "$PUBLIC_DIR/en/earlier/index.html" \
+  "$PUBLIC_DIR/code/index.html" \
+  "$PUBLIC_DIR/en/code/index.html"
 do
   assert_file_exists "$f"
 done
@@ -157,12 +161,20 @@ for pair in "index.html:" "en/index.html:/en"; do
   n=$( (grep -o '<li class=step>' "$f" || true) | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: four steps"; else fail "$name: $n steps, expected 4"; fi
   assert_grep "$f" 'id=app-bazibo'  "$name: Bazibo tile"
   assert_grep "$f" 'id=app-cortibo' "$name: Cortibo tile"
+  assert_grep "$f" 'id=app-nines'   "$name: Nines tile"
+  assert_grep "$f" 'href=https://worldofnines.com/' "$name: links worldofnines.com"
+  # Who for, price, whose code, what after (Mark's mails of 29 Dec 2026): beside the first call to action and under "How it works".
+  assert_grep "$f" 'class=home-who>' "$name: who it is for, in the hero"
+  assert_grep "$f" 'class=cta-terms>[^<]*€2[.,]000' "$name: the starting price beside the first call to action"
+  assert_grep "$f" '<dl class=terms>' "$name: the terms under how it works"
+  n=$( (grep -o '<div class=term>' "$f" || true) | wc -l); if [[ "$n" -eq 4 ]]; then ok "$name: four terms (who, price, code, afterwards)"; else fail "$name: $n terms, expected 4"; fi
+  if tr '\n' ' ' < "$f" | grep -qE 'id=werkwijze.*<dl class=terms>.*id=software'; then ok "$name: the terms sit in how it works"; else fail "$name: the terms are not in how it works"; fi
   assert_grep "$f" 'href=https://bazibo.nl/'  "$name: links bazibo.nl"
   assert_grep "$f" 'href=https://cortibo.nl/' "$name: links cortibo.nl"
   assert_grep "$f" "href=$pre/(boekenclub|bookclub)/" "$name: links the book club"
   assert_grep "$f" "href=$pre/workshops/"             "$name: links workshops"
   shots=$(grep -oE '<img( class=app-icon)? src=/apps/[a-z]*/[^ ]*\.webp' "$f" | wc -l)
-  if [[ "$shots" -eq 10 ]]; then ok "$name: two icons and eight screenshots (two in the hero), served from the site"; else fail "$name: $shots app images, expected 10"; fi
+  if [[ "$shots" -eq 14 ]]; then ok "$name: three icons and eleven screenshots (two in the hero), served from the site"; else fail "$name: $shots app images, expected 14"; fi
   while IFS= read -r img; do
     if [[ -f "$PUBLIC_DIR$img" ]]; then :; else fail "$name: image $img missing"; fi
   done < <(grep -o '/apps/[a-z]*/[^ ">]*\.webp' "$f" | sort -u)
@@ -219,8 +231,25 @@ assert_grep "$PUBLIC_DIR/en/apps/index.html" 'hreflang=nl href=https://westerwee
 for f in "$PUBLIC_DIR/apps/index.html" "$PUBLIC_DIR/en/apps/index.html"; do
   assert_grep "$f" 'id=app-bazibo'  "Bazibo card on ${f#"$PUBLIC_DIR"/}"
   assert_grep "$f" 'id=app-cortibo' "Cortibo card on ${f#"$PUBLIC_DIR"/}"
+  assert_grep "$f" 'id=app-nines'   "Nines card on ${f#"$PUBLIC_DIR"/}"
+  assert_grep "$f" '€2[.,]000' "the starting price on ${f#"$PUBLIC_DIR"/}"
   assert_not_grep "$f" ' style=' "no inline style on ${f#"$PUBLIC_DIR"/} (site CSP)"
 done
+echo "==> /code/: only apps that accept a Bazibo code"
+# Nines refuses BZB1. codes (MWest2020/nines src/core/unlock.ts); it must not be listed until it accepts them.
+for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
+  assert_grep     "$f" 'id=app-bazibo'  "${f#"$PUBLIC_DIR"/}: Bazibo"
+  assert_grep     "$f" 'id=app-cortibo' "${f#"$PUBLIC_DIR"/}: Cortibo"
+  assert_not_grep "$f" '[Nn]ines' "${f#"$PUBLIC_DIR"/}: no Nines (it does not take a Bazibo code)"
+done
+echo "==> the old text is kept: /eerder/ and /en/earlier/, linked from About"
+assert_grep "$PUBLIC_DIR/eerder/index.html"    'hreflang=en href=https://westerweel.work/en/earlier/' "eerder -> en/earlier hreflang"
+assert_grep "$PUBLIC_DIR/en/earlier/index.html" 'hreflang=nl href=https://westerweel.work/eerder/'    "en/earlier -> eerder hreflang"
+assert_grep "$PUBLIC_DIR/about/index.html"     'href=/eerder/'    "About links the archive"
+assert_grep "$PUBLIC_DIR/en/about/index.html"  'href=/en/earlier/' "EN About links the archive"
+assert_grep "$PUBLIC_DIR/eerder/index.html"     'Soevereine platforms' "the old services text is on /eerder/"
+assert_grep "$PUBLIC_DIR/en/earlier/index.html" 'Sovereign platforms'  "the old services text is on /en/earlier/"
+assert_grep "$PUBLIC_DIR/eerder/index.html"     'Bazibo — spelletjes zonder reclame' "the old Bazibo project text is on /eerder/"
 
 echo "==> fonts come from the site itself"
 for f in fonts/fraunces-latin-600-normal.woff2 fonts/ibm-plex-mono-latin-500-normal.woff2 fonts/Fraunces-OFL.txt fonts/IBM-Plex-Mono-OFL.txt; do

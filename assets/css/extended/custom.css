@@ -582,6 +582,15 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
 /* The primary call to action: bigger than any other button on the page. */
 a.btn-big { min-height: 52px; padding: 0.5em 1.4em; font-family: var(--ww-sans); font-weight: 600; font-size: 1.02rem; border-radius: 10px; }
 .cta-note { color: var(--westerweel-text-muted); font-size: 0.9rem; margin-top: 0.8rem !important; }
+.home-who { color: var(--westerweel-text); max-width: 40rem; margin-top: 0.6rem !important; }
+.cta-terms { color: var(--westerweel-text); font-size: 0.95rem; margin-top: 0.3rem !important; max-width: 40rem; }
+
+/* The terms under "How it works": who for, price, code, afterwards. */
+.terms-title { font-size: 1.15rem; color: var(--ww-paper); margin: 2rem 0 0.2rem; }
+.terms { margin: 0.8rem 0 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem 2.2rem; }
+.term { border-left: 2px solid var(--westerweel-accent); padding-left: 0.9rem; }
+.term dt { font-family: var(--ww-mono); font-weight: 500; font-size: 0.82rem; text-transform: lowercase; color: var(--westerweel-accent); margin: 0; }
+.term dd { margin: 0.15rem 0 0; font-size: 0.97rem; }
 
 /* What you get: four points, each with its proof in a shipped app. */
 .offer { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem 2.2rem; }
@@ -757,7 +766,7 @@ a.door:hover { border-color: var(--westerweel-accent); background: var(--westerw
   .steps { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 620px) {
-  .offer, .steps { grid-template-columns: 1fr; }
+  .offer, .steps, .terms { grid-template-columns: 1fr; }
 }
 @media (max-width: 860px) {
   .home-hero { grid-template-columns: 1fr; gap: 1.5rem; }

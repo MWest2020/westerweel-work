@@ -47,7 +47,7 @@ I'm available for workshops, dev sessions and talks, in Dutch or English.
 
 Before I started at Schiphol I spent years doing platform work for Dutch
 organisations. The knowledge is still there, and what I wrote about it
-stays online:
+stays online (the full old page is on [earlier on this site](/en/earlier/#services)):
 
 - **Your own platform.** Setting up or taking over Kubernetes, migrations
   between managed and your own hardware, GitOps with Argo CD, Proxmox for

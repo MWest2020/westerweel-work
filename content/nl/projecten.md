@@ -13,11 +13,14 @@ hardware waar het moet, en saai-maar-auditeerbaar boven slim.
 **Bazibo** is voor kinderen vanaf 3 jaar: meer dan 50 spelletjes, zonder
 reclame en zonder tracking. **Cortibo** is voor volwassenen: rustige puzzels
 en spellen, ook zonder reclame en zonder tracking. In allebei heeft elk spel een gratis deel en
-gaat voor één euro, eenmalig, alles open. Alles erover staat op
-[apps](/apps/).
+gaat voor één euro, eenmalig, alles open. **Nines** is een retro RPG voor
+wie van terminals houdt: je lost storingen op in een gesimuleerde terminal en
+werkt je op van junior naar senior. Junior Village is gratis, de rest opent met
+één aankoop. Alles erover staat op [apps](/apps/).
 
 - **Bazibo:** [bazibo.nl](https://bazibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.bazibo), [App Store](https://apps.apple.com/nl/app/id6842174422), [code](https://github.com/MWest2020/bazibo) (MIT), [perspagina](/bazibo-pers/)
 - **Cortibo:** [cortibo.nl](https://cortibo.nl), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.zirabo), [App Store](https://apps.apple.com/app/id6849249517)
+- **Nines:** [worldofnines.com](https://worldofnines.com/nl/), [Google Play](https://play.google.com/store/apps/details?id=work.westerweel.nines), [App Store](https://apps.apple.com/nl/app/id6847529410), [code](https://github.com/MWest2020/nines) (PolyForm Noncommercial)
 - Het verhaal erachter: [Jouw kind is geen datakoe](/posts/2026-11-09-jouw-kind-is-geen-datakoe/)
 
 ## Wordsworth — soevereine PII-straat
