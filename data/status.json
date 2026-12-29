@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:57:29+01:00",
+ "generated": "2026-12-29T07:58:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 239,
+    "score": 241,
     "last": "2026-12-29"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-29",
-    "title": "Verhaalreis: two more picture books, De drie biggetjes and De kleine rode kip (flag reis-boek-2, 'test')"
+    "title": "Voorlezen: the picture books' new lines in Bazibo's own voices"
    },
    "in_flight": [
     {
@@ -122,13 +122,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 78,
-    "last": "2026-12-28"
+    "score": 80,
+    "last": "2026-12-29"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-28",
-    "title": "wordsworth: deploy 8540981, places and government bodies are never masked (wordsworth#660)"
+    "date": "2026-12-29",
+    "title": "Roadmap: worker disk headroom on 29 Dec 2026"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -159,7 +159,7 @@
    },
    "gap": [
     {
-     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 27 Dec 2026: node-01 67%, node-02 77%, node-03 54%; on 26 Dec node-01 63%, node-02 73%, node-03 83%; on 23 Dec node-01 83%, node-02 79%, node-03 79%; on 10 Dec node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
+     "item": "Free disk headroom on the worker nodes (kubelet node filesystem on 29 Dec 2026: node-01 70%, node-02 80%, node-03 57%; on 27 Dec node-01 67%, node-02 77%, node-03 54%; on 26 Dec node-01 63%, node-02 73%, node-03 83%; on 23 Dec node-01 83%, node-02 79%, node-03 79%; on 10 Dec node-01 77%, node-02 78%, node-03 81%, the control-plane nodes 14-15%; node-01 was 76% on 28 Nov and 82% on 28 Oct)",
      "url": "https://github.com/MWest2020/homelab/blob/main/docusaurus/docs/runbooks/seaweedfs.md",
      "doing": false
     }
