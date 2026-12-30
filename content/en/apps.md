@@ -19,9 +19,9 @@ The deal is the same for every app of mine:
 - **Pay once.** Every game has a free part; in Nines that is Junior Village.
   One purchase unlocks everything, with no subscription. In Bazibo and Cortibo
   it is one euro.
-- **One code for Bazibo and Cortibo.** A code from the website works in both.
-  Exactly where is on [where your code works](/en/code/). Nines has its own
-  purchase; a Bazibo code does not work there.
+- **One code for several apps.** A Bazibo code from the website works in
+  Bazibo and Cortibo, and on worldofnines.com in Nines too. Exactly where is on
+  [where your code works](/en/code/).
 
 One thing is counted: a code for the full version. In Bazibo and on
 cortibo.nl an entered code is counted once per device, with a random number

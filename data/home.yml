@@ -18,8 +18,9 @@
 #            page worldofnines.com/privacy/ (no analytics, no ads, no tracking) and
 #            the live store pages (Google Play work.westerweel.nines, App Store
 #            id6847529410, iPhone and iPad). Icon and screenshots: its store/ folder.
-#            A Bazibo code does NOT open Nines (src/core/unlock.ts refuses BZB1.):
-#            never claim it here or on /code/.
+#            A Bazibo code opens Nines on worldofnines.com since 30 Dec 2026 (release
+#            flag baziboCode, Mark's "Ja live" of 29 Dec 2026), in its store apps only
+#            from version 1.1.0: /code/ links the website only until 1.1.0 is live.
 #   Counting a code: Bazibo's and Cortibo's privacy policies.
 #   Wordsworth  its README and the public demo.
 #   Lantri   docs/reference/site-claims.md in its repository (C01-C06, C22, C33, C43)

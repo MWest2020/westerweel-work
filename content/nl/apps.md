@@ -19,9 +19,9 @@ De afspraak is bij elke app van mij dezelfde:
 - **Eenmalig betalen.** Elk spel heeft een gratis deel; in Nines is dat
   Junior Village. Met één aankoop gaat alles open, zonder abonnement. In
   Bazibo en Cortibo is dat één euro.
-- **Eén code voor Bazibo en Cortibo.** Een code van de website werkt in allebei.
-  Waar precies, staat op [waar je code werkt](/code/). Nines heeft een eigen
-  aankoop; een Bazibo-code werkt daar niet.
+- **Eén code voor meerdere apps.** Een Bazibo-code van de website werkt in
+  Bazibo en Cortibo, en op worldofnines.com ook in Nines. Waar precies, staat op
+  [waar je code werkt](/code/).
 
 Eén ding wordt wel geteld: een code voor de volledige versie. In Bazibo en op
 cortibo.nl wordt een ingevulde code één keer per toestel geteld, met een

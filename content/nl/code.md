@@ -1,8 +1,8 @@
 ---
 title: "Waar je code werkt"
 translationKey: "code"
-summary: "In welke apps van ons een bestaande Bazibo-code werkt: Bazibo en Cortibo."
-description: "In welke apps van ons een bestaande Bazibo-code werkt: Bazibo en Cortibo."
+summary: "In welke apps van ons een bestaande Bazibo-code werkt: Bazibo, Cortibo en Nines."
+description: "In welke apps van ons een bestaande Bazibo-code werkt: Bazibo, Cortibo en Nines."
 ShowReadingTime: false
 ShowToc: false
 ShowBreadCrumbs: false
@@ -22,6 +22,12 @@ ShowBreadCrumbs: false
 <h3 id="app-cortibo">Cortibo</h3>
 <p class="code-what">Rustige puzzels en spellen voor volwassenen, zonder reclame.</p>
 <p class="code-links"><a href="https://cortibo.nl/" rel="noopener">cortibo.nl</a> <a href="https://play.google.com/store/apps/details?id=work.westerweel.zirabo" rel="noopener">Google Play</a> <a href="https://apps.apple.com/app/id6849249517" rel="noopener">App Store</a></p>
+</section>
+
+<section class="code-app" aria-labelledby="app-nines">
+<h3 id="app-nines">Nines</h3>
+<p class="code-what">Een retro RPG in pixelart over werken in IT: je lost storingen op in een gesimuleerde terminal.</p>
+<p class="code-links"><a href="https://worldofnines.com/nl/" rel="noopener">worldofnines.com</a></p>
 </section>
 
 </div>

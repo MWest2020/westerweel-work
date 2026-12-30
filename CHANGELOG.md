@@ -2,6 +2,13 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2026-12-30 (Nines op /code/)
+
+Op Marks mail van 29 december, 23:56 ("Ja live"): Nines neemt een Bazibo-code (`BZB1.`) op worldofnines.com (MWest2020/nines, release flag `baziboCode`).
+
+- **/code/ en /en/code/** noemen Nines als derde app, met alleen de link naar worldofnines.com: de store-apps van Nines nemen de code pas vanaf versie 1.1.0; de storelinks komen erbij zodra 1.1.0 in Google Play en de App Store staat. De smoke test eist nu de Nines-kaart en weigert een Nines-storelink tot dan.
+- **/apps/ en /en/apps/**: "Eén code voor meerdere apps" in plaats van "Nines heeft een eigen aankoop".
+
 ## 2026-12-29 (Mooiere Bazibo-screenshots)
 
 Op Marks mail van 29 december, 20:27 ("We hebben mooiere screens van de Bazibo app (of maak ze). Mijn voorkeur bijvoorbeeld de laatste stories die we maakten, woordzoekers of zoek de verschillen, schuif de puzzel.").
