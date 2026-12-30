@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:07:18+01:00",
+ "generated": "2026-12-30T01:07:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,8 +7,8 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 236,
-    "last": "2026-12-29"
+    "score": 233,
+    "last": "2026-12-30"
    },
    "recent": {
     "kind": "merged",
@@ -35,7 +35,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 57,
+    "score": 51,
     "last": "2026-12-29"
    },
    "recent": {
@@ -172,13 +172,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 11,
+    "score": 12,
     "last": "2026-12-29"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-29",
-    "title": "A Bazibo code (BZB1.) opens Nines behind the release flag baziboCode (off in production)"
+    "title": "The apps take a code the player already has, behind baziboCode (Mark: \"ja, ook in de apps. doen\")"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
