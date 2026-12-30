@@ -236,11 +236,15 @@ for f in "$PUBLIC_DIR/apps/index.html" "$PUBLIC_DIR/en/apps/index.html"; do
   assert_not_grep "$f" ' style=' "no inline style on ${f#"$PUBLIC_DIR"/} (site CSP)"
 done
 echo "==> /code/: only apps that accept a Bazibo code"
-# Nines refuses BZB1. codes (MWest2020/nines src/core/unlock.ts); it must not be listed until it accepts them.
+# Nines takes BZB1. codes on worldofnines.com since 30 Dec 2026 (MWest2020/nines, release flag baziboCode; Mark's
+# mail of 29 Dec 2026, 23:56: "Ja live"); its store apps only from version 1.1.0, so the card links the website only
+# until 1.1.0 is live on Google Play and the App Store.
 for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
   assert_grep     "$f" 'id=app-bazibo'  "${f#"$PUBLIC_DIR"/}: Bazibo"
   assert_grep     "$f" 'id=app-cortibo' "${f#"$PUBLIC_DIR"/}: Cortibo"
-  assert_not_grep "$f" '[Nn]ines' "${f#"$PUBLIC_DIR"/}: no Nines (it does not take a Bazibo code)"
+  assert_grep     "$f" 'id=app-nines'   "${f#"$PUBLIC_DIR"/}: Nines (it takes a Bazibo code on worldofnines.com)"
+  assert_grep     "$f" 'href=https://worldofnines.com/' "${f#"$PUBLIC_DIR"/}: Nines links worldofnines.com"
+  assert_not_grep "$f" 'work\.westerweel\.nines|id6847529410' "${f#"$PUBLIC_DIR"/}: no Nines store link before store version 1.1.0 is live"
 done
 echo "==> the old text is kept: /eerder/ and /en/earlier/, linked from About"
 assert_grep "$PUBLIC_DIR/eerder/index.html"    'hreflang=en href=https://westerweel.work/en/earlier/' "eerder -> en/earlier hreflang"
@@ -323,7 +327,7 @@ for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
     fail "nothing loaded from elsewhere on ${f#"$PUBLIC_DIR"/}"
   else ok "nothing loaded from elsewhere on ${f#"$PUBLIC_DIR"/}"
   fi
-  assert_not_grep "$f" 'Nines|Zirabo' "only apps that take the code on ${f#"$PUBLIC_DIR"/}"
+  assert_not_grep "$f" 'Zirabo' "only apps that take the code, by their current names, on ${f#"$PUBLIC_DIR"/}"
   assert_not_grep "$f" 'zoals Cortibo|such as Cortibo' "no single app as an example on ${f#"$PUBLIC_DIR"/} (Mark, 24 Dec 2026)"
 done
 assert_grep "$PUBLIC_DIR/code/index.html"    'Deze code werkt in meerdere apps van ons' "NL lead: several apps"
