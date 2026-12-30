@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T16:51:57+01:00",
+ "generated": "2026-12-30T18:52:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 231,
+    "score": 232,
     "last": "2026-12-30"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-30",
-    "title": "Roadmap and record: 1.23.0 in review in both stores (30 Dec 2026)"
+    "title": "Smoke: dj_flow, voeren_flow and rusttafel_flow stable (test timing; DJ hit-area bug recorded)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 53,
+    "score": 56,
     "last": "2026-12-30"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-30",
-    "title": "netnl-admin: nines-mint signs with Nines' production key"
+    "title": "lantri: theauditflow 7f8c1a5 (findings per chapter during a scan)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -85,13 +85,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 35,
-    "last": "2026-12-29"
+    "score": 41,
+    "last": "2026-12-30"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-29",
-    "title": "public-names-are-not-pii: corpus re-anonymised, change archived"
+    "date": "2026-12-30",
+    "title": "an-address-is-not-a-key-label: a token can never name a key's caller (#530)"
    },
    "in_flight": [
     {
@@ -172,13 +172,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 19,
+    "score": 18,
     "last": "2026-12-30"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-30",
-    "title": "Roadmap: 1.1.0 published on Google Play; iOS waits on #196"
+    "title": "docs: mint, check and revoke a NINES1 code by hand (nines-mint)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
