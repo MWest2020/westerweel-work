@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T22:54:24+01:00",
+ "generated": "2026-12-31T02:55:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,13 +7,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 227,
+    "score": 223,
     "last": "2026-12-30"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-30",
-    "title": "Smoke: dj_flow, voeren_flow and rusttafel_flow stable (test timing; DJ hit-area bug recorded)"
+    "title": "Social: dec-30-xylofoon draft, the Xylofoon live (30 Dec 2026)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/homelab",
    "activity": {
-    "score": 56,
-    "last": "2026-12-30"
+    "score": 61,
+    "last": "2026-12-31"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-30",
-    "title": "lantri: theauditflow 7f8c1a5 (findings per chapter during a scan)"
+    "date": "2026-12-31",
+    "title": "wordsworth: deploy 5a2bb3a, a value is boxed in every form its token stands for (wordsworth#666)"
    },
    "in_flight": [],
    "goal": "Infrastructure as code for a three-node Kubernetes homelab, run through GitOps, that the other projects can rely on.",
@@ -85,13 +85,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 35,
-    "last": "2026-12-30"
+    "score": 37,
+    "last": "2026-12-31"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-30",
-    "title": "an-address-is-not-a-key-label: a token can never name a key's caller (#530)"
+    "date": "2026-12-31",
+    "title": "Security fixes #529 and #530 in production: checks recorded, both changes archived"
    },
    "in_flight": [
     {
@@ -149,7 +149,7 @@
    },
    "gap": [
     {
-     "item": "A redacted PDF for every reversible document in the dossier: 354 of 408 indexed documents have a current box map (22 Dec 2026); 54 do not, blocked by DATE_TIME 26, LOCATION 8, PERSON 6, EMAIL 5, ORGANIZATION 4, PHONE_NUMBER 1, and 4 without a recorded attempt",
+     "item": "A redacted PDF for every reversible document in the dossier: 357 of 408 indexed documents have a current box map (31 Dec 2026); 51 do not. The causes are found and fixed in code (change box-every-spelling): a value over a page break 26, a date the page writes in another format 24, a token inside a value 3, a value right against another token 1 (some have two). A read-only dry run over the real documents gives 49 of the 51 a usable redacted PDF; 2 stay blocked, one on glyphs without a height, one on the anonymiser's own invariant. Still open: the homelab digest bump and the reprocess of those documents, on Mark's word",
      "url": "https://github.com/MWest2020/wordsworth/issues/259",
      "doing": false
     },
@@ -172,7 +172,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 18,
+    "score": 15,
     "last": "2026-12-30"
    },
    "recent": {
