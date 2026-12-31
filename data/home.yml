@@ -213,6 +213,7 @@ nl:
     - title: "Beheer"
       text: "Over beheer, updates en beveiliging maken we samen afspraken. Bij mijn eigen apps gaan updates eerst naar een testversie; gaat er op het web iets mis, dan zet ik de vorige versie terug en blijft de voortgang bewaard."
   terms_title: "De afspraken"
+  terms_more: { label: "Werkwijze en pakketten", url: "/werkwijze/" }
   terms:
     - { term: "Voor wie", text: "Maatschappelijke organisaties, particulieren en bedrijven, zolang het past bij hoe ik werk: geen reclame, geen tracking." }
     - { term: "Prijs", text: "Er is geen vaste prijs. Een eenvoudige app in de App Store en Google Play kan al vanaf €2.000." }
@@ -300,6 +301,7 @@ en:
     - title: "Running it"
       text: "We agree together on maintenance, updates and security. With my own apps, updates go to a test version first; if something breaks on the web, I put the previous version back and progress is kept."
   terms_title: "The terms"
+  terms_more: { label: "How I work and packages", url: "/en/approach/" }
   terms:
     - { term: "Who for", text: "Non-profits and public-interest organisations, individuals and businesses, as long as it fits how I work: no ads, no tracking." }
     - { term: "Price", text: "There is no fixed price. A simple app in the App Store and on Google Play can start from €2,000." }

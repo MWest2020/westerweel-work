@@ -94,7 +94,9 @@ for f in \
   "$PUBLIC_DIR/eerder/index.html" \
   "$PUBLIC_DIR/en/earlier/index.html" \
   "$PUBLIC_DIR/code/index.html" \
-  "$PUBLIC_DIR/en/code/index.html"
+  "$PUBLIC_DIR/en/code/index.html" \
+  "$PUBLIC_DIR/werkwijze/index.html" \
+  "$PUBLIC_DIR/en/approach/index.html"
 do
   assert_file_exists "$f"
 done
@@ -335,6 +337,24 @@ assert_grep "$PUBLIC_DIR/en/code/index.html" 'This code works in several of our 
 for f in "$PUBLIC_DIR/code/index.html" "$PUBLIC_DIR/en/code/index.html"; do
   # Mark, 25 Dec 2026: "Op de /code moet enkel staan welke apps beschikbaar zijn met een bestaande code. Geen nummers noemen."
   assert_not_grep "$f" '€|[0-9] ?euro|toestel|apparat|apparaten|device[^-]|koop|kocht|betal|\bbuy|bought|paying|abonnement|subscription|BZB1' "only which apps, no prices, counts or buying on ${f#"$PUBLIC_DIR"/} (Mark, 25 Dec 2026)"
+done
+
+echo "==> /werkwijze/ (NL) and /en/approach/ (EN): paired, linked from home and services, in the sitemap"
+assert_grep "$PUBLIC_DIR/werkwijze/index.html"   'hreflang=en href=https://westerweel.work/en/approach/' "werkwijze -> en/approach hreflang"
+assert_grep "$PUBLIC_DIR/en/approach/index.html" 'hreflang=nl href=https://westerweel.work/werkwijze/'   "en/approach -> werkwijze hreflang"
+assert_grep "$PUBLIC_DIR/index.html"             'href=/werkwijze/'     "NL home links to /werkwijze/"
+assert_grep "$PUBLIC_DIR/en/index.html"          'href=/en/approach/'   "EN home links to /en/approach/"
+assert_grep "$PUBLIC_DIR/diensten/index.html"    'href=/werkwijze/'     "diensten links to /werkwijze/"
+assert_grep "$PUBLIC_DIR/en/services/index.html" 'href=/en/approach/'   "services links to /en/approach/"
+assert_grep "$PUBLIC_DIR/nl/sitemap.xml"         '<loc>https://westerweel.work/werkwijze/</loc>'   "NL sitemap lists /werkwijze/"
+assert_grep "$PUBLIC_DIR/en/sitemap.xml"         '<loc>https://westerweel.work/en/approach/</loc>' "EN sitemap lists /en/approach/"
+for f in "$PUBLIC_DIR/werkwijze/index.html" "$PUBLIC_DIR/en/approach/index.html"; do
+  assert_grep     "$f" '€2[.,]000' "the starting price on ${f#"$PUBLIC_DIR"/}"
+  # The one amount on this page is the starting price (Mark, 29 Dec 2026: no fixed price).
+  if grep -oE '€[0-9][0-9.,]*' "$f" | grep -vqE '€2[.,]000'; then fail "another amount on ${f#"$PUBLIC_DIR"/}"
+  else ok "no other amount on ${f#"$PUBLIC_DIR"/}"; fi
+  assert_not_grep "$f" '[Ll]akken|[Rr]edact' "no 'lakken' or 'redact' on ${f#"$PUBLIC_DIR"/}"
+  assert_not_grep "$f" ' style=' "no inline style on ${f#"$PUBLIC_DIR"/} (site CSP)"
 done
 
 echo "==> every content file declares translationKey"

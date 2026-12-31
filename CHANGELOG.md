@@ -2,6 +2,11 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2027-01-01 (Werkwijze en pakketten)
+
+- **Nieuwe pagina /werkwijze/ en /en/approach/**: vijf pakketten, de werkwijze en veelgestelde vragen. Alleen wat de site al zegt; het enige bedrag is "vanaf €2.000".
+- Gelinkt onder "De afspraken" op de homepage en bovenaan /diensten/ en /en/services/; geen nieuw menu-item. De smoke test kent de twee pagina's.
+
 ## 2026-12-30 (Nines op /code/)
 
 Op Marks mail van 29 december, 23:56 ("Ja live"): Nines neemt een Bazibo-code (`BZB1.`) op worldofnines.com (MWest2020/nines, release flag `baziboCode`).
