@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T08:28:13+01:00",
+ "generated": "2026-12-31T10:28:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 222,
+    "score": 218,
     "last": "2026-12-31"
    },
    "recent": {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 39,
+    "score": 38,
     "last": "2026-12-31"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-31",
-    "title": "Roadmap: anonymised PDFs, 407 of 409 (31 Dec 2026)"
+    "title": "box-every-spelling in production: 51 documents reprocessed, change archived (#259)"
    },
    "in_flight": [
     {
@@ -99,7 +99,7 @@
    },
    "gap": [
     {
-     "item": "An anonymised PDF for every reversible document in the dossier: 407 of 409 indexed documents have a current box map (31 Dec 2026; was 357 of 408), after #666 went to production (homelab#192) and the 51 documents without one, or with a date still showing, were reprocessed (51 of 51, 0 failed). The 2 without are refused on purpose; 2 others with a box map are still refused when the PDF is made. Still open: the check of the new PDFs (29 of 49 fetched, 5 of those with a text difference not yet classified, 20 not fetched), interrupted by the homelab outage of 31 Dec, and the record on #259",
+     "item": "An anonymised PDF for every reversible document in the dossier: 406 of its 408 indexed documents have a current box map (31 Dec 2026, was 357), after #666 went to production (homelab#192) and the 49 documents it unblocks, with the 2 whose anonymised PDF still showed a date, were reprocessed: 51 of 51, 0 failed, no token count changed, the date gone from both. Still open, 4 documents: 2 have no box map (one on glyphs without a height, one on the anonymiser's own invariant) and 2 have one that is refused when the PDF is made. Also open: the check of the new PDFs. 29 of 49 fetched, none shows anything beyond the anonymised text; 20 not fetched, interrupted by the homelab outage of 31 Dec",
      "url": "https://github.com/MWest2020/wordsworth/issues/259, https://github.com/MWest2020/homelab/pull/192",
      "doing": false
     },
