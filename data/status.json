@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:28:24+01:00",
+ "generated": "2026-12-31T12:29:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 218,
+    "score": 217,
     "last": "2026-12-31"
    },
    "recent": {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 38,
+    "score": 43,
     "last": "2026-12-31"
    },
    "recent": {
     "kind": "merged",
     "date": "2026-12-31",
-    "title": "box-every-spelling in production: 51 documents reprocessed, change archived (#259)"
+    "title": "Say anonymised, never 'lakken' or 'redacted', in user-facing text"
    },
    "in_flight": [
     {
