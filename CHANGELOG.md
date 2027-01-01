@@ -2,6 +2,10 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2027-01-01 (Documentatie van Wordsworth)
+
+- Link naar de documentatie van Wordsworth op de homepage (NL + EN) en op /projecten/ en /en/projects/.
+
 ## 2027-01-01 (Afspraken eraf)
 
 - Betaal- en contractvoorwaarden ("vaste prijs per pakket", 50% vooraf en 50% bij oplevering) staan niet meer op /werkwijze/, /en/approach/, de homepage en /apps/ (Mark, mail, 1 januari 2027: "Pagina live, afspraken nog niet noemen"). Prijsranges, "excl. btw" en "de code is altijd van jou" blijven. De smoke test bewaakt dit.

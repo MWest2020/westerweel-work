@@ -43,6 +43,7 @@ fail-closed on any doubt.
 
 - **Demo (synthetic data):** [mwest2020.github.io/wordsworth-demo](https://mwest2020.github.io/wordsworth-demo/)
 - **Code:** [github.com/MWest2020/wordsworth](https://github.com/MWest2020/wordsworth) (MIT)
+- **Documentation:** [how it works, API and how-tos](https://github.com/MWest2020/wordsworth/blob/main/docs/index.md)
 
 ## Lantri — audit preparation
 

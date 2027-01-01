@@ -43,6 +43,7 @@ Transit; fail-closed bij elke twijfel.
 
 - **Demo (synthetische data):** [mwest2020.github.io/wordsworth-demo](https://mwest2020.github.io/wordsworth-demo/)
 - **Code:** [github.com/MWest2020/wordsworth](https://github.com/MWest2020/wordsworth) (MIT)
+- **Documentatie (Engels):** [hoe het werkt, API en how-to's](https://github.com/MWest2020/wordsworth/blob/main/docs/index.md)
 
 ## Lantri — auditvoorbereiding
 
