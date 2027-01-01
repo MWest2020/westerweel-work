@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:29:24+01:00",
+ "generated": "2027-01-01T22:29:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -13,7 +13,7 @@
    "recent": {
     "kind": "merged",
     "date": "2027-01-01",
-    "title": "Roadmap: both stores on 1.23.0 (1 Jan 2027)"
+    "title": "Review card after the full version opens ('review-vraag', test)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 52,
+    "score": 55,
     "last": "2027-01-01"
    },
    "recent": {
     "kind": "merged",
     "date": "2027-01-01",
-    "title": "box-map-safety in production: checks recorded, change archived (#668, #669)"
+    "title": "docs: community-ready documentation and the backbone/UI plan with dates"
    },
    "in_flight": [
     {
@@ -83,6 +83,12 @@
      "id": "data-autonomy",
      "name": "Data autonomy",
      "summary": "the organisation holds the keys: originals encrypted, rights per group, a separate key service, keys exportable (ADR-0008, ADR-0009)",
+     "state": "next"
+    },
+    {
+     "id": "backbone",
+     "name": "API backbone and UI",
+     "summary": "Wordsworth as an API backbone for Lantri and others, a web UI for anonymise, pseudonymise, rank and key export, any file type in, and evaluation beyond one dossier (plan 1 Jan 2027)",
      "state": "next"
     },
     {
