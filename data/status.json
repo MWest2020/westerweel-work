@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T22:29:25+01:00",
+ "generated": "2027-01-02T00:30:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -13,7 +13,7 @@
    "recent": {
     "kind": "merged",
     "date": "2027-01-01",
-    "title": "Review card after the full version opens ('review-vraag', test)"
+    "title": "Store texts: researched search words per language (ASO)"
    },
    "in_flight": [
     {
@@ -35,13 +35,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 55,
+    "score": 57,
     "last": "2027-01-01"
    },
    "recent": {
     "kind": "merged",
     "date": "2027-01-01",
-    "title": "docs: community-ready documentation and the backbone/UI plan with dates"
+    "title": "Console: link to the documentation"
    },
    "in_flight": [
     {
