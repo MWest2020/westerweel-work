@@ -2,6 +2,10 @@
 
 All notable changes to this site. Dates are `YYYY-MM-DD`.
 
+## 2027-01-01 (Afspraken eraf)
+
+- Betaal- en contractvoorwaarden ("vaste prijs per pakket", 50% vooraf en 50% bij oplevering) staan niet meer op /werkwijze/, /en/approach/, de homepage en /apps/ (Mark, mail, 1 januari 2027: "Pagina live, afspraken nog niet noemen"). Prijsranges, "excl. btw" en "de code is altijd van jou" blijven. De smoke test bewaakt dit.
+
 ## 2027-01-01 (Werkwijze en pakketten)
 
 - **Nieuwe pagina /werkwijze/ en /en/approach/**: vijf pakketten, de werkwijze en veelgestelde vragen. Alleen wat de site al zegt; prijsranges per pakket, vaste prijs per pakket met 50% vooraf en 50% bij oplevering, SRE per uur, alles excl. btw (Mark, chat, 1 januari 2027). Home en /apps/ zeggen niet langer "geen vaste prijs".

@@ -46,7 +46,7 @@ de [homepage](/#werkwijze). Mail me wat je wilt maken en voor wie.
 
 - **Voor wie:** maatschappelijke organisaties, particulieren en bedrijven,
   zolang het past bij hoe ik werk: geen reclame, geen tracking.
-- **Prijs:** vaste prijs per pakket; een eenvoudige app in de App Store en
+- **Prijs:** een eenvoudige app in de App Store en
   Google Play kan al vanaf €2.000, excl. btw. Zie
   [werkwijze en pakketten](/werkwijze/).
 - **Code:** de code is altijd van jou.

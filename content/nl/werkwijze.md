@@ -9,8 +9,7 @@ ShowReadingTime: false
 Westerweel Works is mijn eenmansbedrijf. Ik bouw apps en spellen, en software
 voor organisaties. Je mailt mij rechtstreeks, zonder tussenpersoon.
 
-Vaste prijs per pakket; 50% vooraf bij start, 50% bij oplevering. SRE en
-Kubernetes gaat per uur. Alle prijzen zijn excl. btw. Een eenvoudige app in de
+SRE en Kubernetes gaat per uur. Alle prijzen zijn excl. btw. Een eenvoudige app in de
 App Store en Google Play kan al vanaf €2.000.
 
 <p class="cta-row"><a class="btn btn-primary btn-big" href="mailto:mark@westerweel.work?subject=Werkwijze%20en%20pakketten">Mail me wat je zoekt</a></p>
