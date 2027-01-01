@@ -9,8 +9,9 @@ ShowReadingTime: false
 Westerweel Works is mijn eenmansbedrijf. Ik bouw apps en spellen, en software
 voor organisaties. Je mailt mij rechtstreeks, zonder tussenpersoon.
 
-Er is geen vaste prijs. Een eenvoudige app in de App Store en Google Play kan
-al vanaf €2.000. Wat iets anders kost, bespreken we.
+Vaste prijs per pakket; 50% vooraf bij start, 50% bij oplevering. SRE en
+Kubernetes gaat per uur. Alle prijzen zijn excl. btw. Een eenvoudige app in de
+App Store en Google Play kan al vanaf €2.000.
 
 <p class="cta-row"><a class="btn btn-primary btn-big" href="mailto:mark@westerweel.work?subject=Werkwijze%20en%20pakketten">Mail me wat je zoekt</a></p>
 
@@ -24,6 +25,7 @@ Je hebt een werkende app en die moet in de App Store en Google Play.
   beoordeling door Google en Apple, en live zetten als jij het zegt.
 - **Waar je het ziet:** [Bazibo, Cortibo en Nines](/apps/) staan in beide
   stores.
+- **Prijs:** €1.750–2.750, excl. btw.
 
 ### Een kleine app in beide stores
 
@@ -32,7 +34,7 @@ Een afgebakende app voor Android, iPhone, iPad en web.
 - **Wat erin zit:** van het eerste gesprek via een werkende versie in de
   browser tot in de stores. Zonder reclame en zonder tracking.
 - **Waar je het ziet:** [mijn eigen apps](/apps/).
-- **Prijs:** een eenvoudige app kan al vanaf €2.000.
+- **Prijs:** €2.000–7.500, excl. btw. Een eenvoudige app kan al vanaf €2.000.
 
 ### Documenten en audits
 
@@ -47,6 +49,8 @@ projecten zijn nog niet af; we spreken eerst af wat een proef wel en niet is.
   audit voor ISO 9001, ISO 27001 of NEN 7510. Nu een demo, getest op
   voorbeelddocumenten van verzonnen organisaties, nog niet op documenten van
   klanten.
+- **Prijs:** een pilot met overheidsdocumenten (Woo) of een ISO-check:
+  €4.500–15.000, excl. btw.
 
 ### Workshop
 
@@ -54,11 +58,15 @@ Een werksessie met je team, in het Nederlands of het Engels: over SRE, over
 AI-agents in operations, of over hoe je afdwingt wat een agent wel en niet
 mag. Zie [workshops](/workshops/).
 
+**Prijs:** €1.250–2.500, excl. btw.
+
 ### SRE en Kubernetes
 
 Ik ben Site Reliability Engineer bij Schiphol. Daarnaast kan een afgebakende
 opdracht rond SRE of een platform, in overleg: Kubernetes, GitOps met Argo CD,
 runbooks. Zie [site reliability](/diensten/).
+
+**Prijs:** €95–130 per uur, excl. btw.
 
 ## Hoe het werkt
 

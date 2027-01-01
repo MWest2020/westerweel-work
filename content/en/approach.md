@@ -9,8 +9,9 @@ ShowReadingTime: false
 Westerweel Works is my one-person company. I build apps and games, and software
 for organisations. You email me directly, with no go-between.
 
-There is no fixed price. A simple app in the App Store and on Google Play can
-start from €2,000. What something else costs, we discuss.
+A fixed price per package; 50% upfront at the start, 50% on delivery. SRE and
+Kubernetes work is charged by the hour. All prices are excl. VAT. A simple app
+in the App Store and on Google Play can start from €2,000.
 
 <p class="cta-row"><a class="btn btn-primary btn-big" href="mailto:mark@westerweel.work?subject=How%20you%20work%20and%20packages">Email me what you need</a></p>
 
@@ -24,6 +25,7 @@ You have a working app and it needs to be in the App Store and on Google Play.
   review by Google and Apple, and going live when you say so.
 - **Where to see it:** [Bazibo, Cortibo and Nines](/en/apps/) are in both
   stores.
+- **Price:** €1,750–2,750, excl. VAT.
 
 ### A small app in both stores
 
@@ -32,7 +34,7 @@ A well-defined app for Android, iPhone, iPad and web.
 - **What's included:** from the first conversation, through a working version
   in the browser, to the stores. No ads and no tracking.
 - **Where to see it:** [my own apps](/en/apps/).
-- **Price:** a simple app can start from €2,000.
+- **Price:** €2,000–7,500, excl. VAT. A simple app can start from €2,000.
 
 ### Documents and audits
 
@@ -46,6 +48,8 @@ projects are unfinished; we first agree on what a trial is and is not.
 - **[Lantri](/en/projects/#lantri--audit-preparation):** preparation for an
   audit for ISO 9001, ISO 27001 or NEN 7510. A demo for now, tested on sample
   documents of made-up organisations, not yet on client documents.
+- **Price:** a pilot with government (Woo) documents or an ISO check:
+  €4,500–15,000, excl. VAT.
 
 ### Workshop
 
@@ -53,12 +57,16 @@ A working session with your team, in Dutch or English: on SRE, on AI agents in
 operations, or on how to enforce what an agent may and may not do. See
 [workshops](/en/workshops/).
 
+**Price:** €1,250–2,500, excl. VAT.
+
 ### SRE and Kubernetes
 
 I'm a Site Reliability Engineer at Schiphol Airport. Besides that, a
 well-defined project on SRE or a platform is possible by arrangement:
 Kubernetes, GitOps with Argo CD, runbooks. See
 [site reliability](/en/services/).
+
+**Price:** €95–130 per hour, excl. VAT.
 
 ## How it works
 

@@ -350,11 +350,19 @@ assert_grep "$PUBLIC_DIR/nl/sitemap.xml"         '<loc>https://westerweel.work/w
 assert_grep "$PUBLIC_DIR/en/sitemap.xml"         '<loc>https://westerweel.work/en/approach/</loc>' "EN sitemap lists /en/approach/"
 for f in "$PUBLIC_DIR/werkwijze/index.html" "$PUBLIC_DIR/en/approach/index.html"; do
   assert_grep     "$f" '€2[.,]000' "the starting price on ${f#"$PUBLIC_DIR"/}"
-  # The one amount on this page is the starting price (Mark, 29 Dec 2026: no fixed price).
-  if grep -oE '€[0-9][0-9.,]*' "$f" | grep -vqE '€2[.,]000'; then fail "another amount on ${f#"$PUBLIC_DIR"/}"
-  else ok "no other amount on ${f#"$PUBLIC_DIR"/}"; fi
+  # Only the package prices Mark approved (chat, 1 Jan 2027), all excl. VAT.
+  amounts=$( (grep -oE '€[0-9]+([.,][0-9]{3})*(–[0-9]+([.,][0-9]{3})*)?' "$f" || true) | tr -d '.,' | sort -u | tr '\n' ' ')
+  want=$(printf '%s\n' '€1250–2500' '€1750–2750' '€2000' '€2000–7500' '€4500–15000' '€95–130' | sort -u | tr '\n' ' ')
+  if [[ "$amounts" == "$want" ]]; then ok "the approved prices on ${f#"$PUBLIC_DIR"/}"
+  else fail "prices on ${f#"$PUBLIC_DIR"/}: $amounts"; fi
+  assert_grep     "$f" '50%' "the 50/50 payment terms on ${f#"$PUBLIC_DIR"/}"
+  assert_grep     "$f" 'excl\. (btw|VAT)' "prices excl. VAT on ${f#"$PUBLIC_DIR"/}"
   assert_not_grep "$f" '[Ll]akken|[Rr]edact' "no 'lakken' or 'redact' on ${f#"$PUBLIC_DIR"/}"
   assert_not_grep "$f" ' style=' "no inline style on ${f#"$PUBLIC_DIR"/} (site CSP)"
+done
+
+for f in index.html en/index.html apps/index.html en/apps/index.html diensten/index.html en/services/index.html werkwijze/index.html en/approach/index.html; do
+  assert_not_grep "$PUBLIC_DIR/$f" '[Gg]een vaste prijs|[Nn]o fixed price|[Tt]here is no fixed' "no 'no fixed price' on $f"
 done
 
 echo "==> every content file declares translationKey"
