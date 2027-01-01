@@ -238,6 +238,7 @@ nl:
       text: "Een documentstraat die overheidsdocumenten doorzoekbaar maakt zonder dat er persoonsgegevens in de index komen. Pseudonimiseren is omkeerbaar, maar alleen met geldige toestemming en de sleutel."
       links:
         - { label: "Demo met verzonnen data", url: "https://mwest2020.github.io/wordsworth-demo/" }
+        - { label: "Documentatie", url: "https://github.com/MWest2020/wordsworth/blob/main/docs/index.md" }
         - { label: "Code", url: "https://github.com/MWest2020/wordsworth" }
         - { label: "Meer", url: "/projecten/#wordsworth--soevereine-pii-straat" }
   also_title: "Naast de studio: site reliability en workshops"
@@ -326,6 +327,7 @@ en:
       text: "A document pipeline that makes government documents searchable without personal data ever reaching the index. Pseudonymisation is reversible, but only with a valid access grant and the key."
       links:
         - { label: "Demo with made-up data", url: "https://mwest2020.github.io/wordsworth-demo/" }
+        - { label: "Documentation", url: "https://github.com/MWest2020/wordsworth/blob/main/docs/index.md" }
         - { label: "Code", url: "https://github.com/MWest2020/wordsworth" }
         - { label: "More", url: "/en/projects/#wordsworth--a-sovereign-pii-pipeline" }
   also_title: "Besides the studio: site reliability and workshops"
