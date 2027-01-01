@@ -45,7 +45,7 @@ tracking, accessible, in several languages and offline. How I work is on the
 
 - **Who for:** non-profits and public-interest organisations, individuals and
   businesses, as long as it fits how I work: no ads, no tracking.
-- **Price:** a fixed price per package; a simple app in the App Store and on
+- **Price:** a simple app in the App Store and on
   Google Play can start from €2,000, excl. VAT. See
   [how I work and packages](/en/approach/).
 - **Code:** the code is always yours.

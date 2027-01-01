@@ -9,8 +9,7 @@ ShowReadingTime: false
 Westerweel Works is my one-person company. I build apps and games, and software
 for organisations. You email me directly, with no go-between.
 
-A fixed price per package; 50% upfront at the start, 50% on delivery. SRE and
-Kubernetes work is charged by the hour. All prices are excl. VAT. A simple app
+SRE and Kubernetes work is charged by the hour. All prices are excl. VAT. A simple app
 in the App Store and on Google Play can start from €2,000.
 
 <p class="cta-row"><a class="btn btn-primary btn-big" href="mailto:mark@westerweel.work?subject=How%20you%20work%20and%20packages">Email me what you need</a></p>
