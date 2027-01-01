@@ -181,7 +181,7 @@ nl:
     - { label: "Laat je app bouwen", url: "mailto:mark@westerweel.work?subject=App%20laten%20bouwen&body=Wat%20wil%20je%20maken%3F%0A%0AVoor%20wie%3F%0A%0AIs%20er%20een%20datum%20waar%20je%20naartoe%20werkt%3F", primary: true }
     - { label: "Bekijk mijn apps", url: "#apps" }
   cta_note: "Je mailt mij rechtstreeks: mark@westerweel.work. Geen formulier, geen tussenpersoon."
-  cta_terms: "Geen vaste prijs: een eenvoudige app in de App Store en Google Play kan al vanaf €2.000. De code is altijd van jou."
+  cta_terms: "Vaste prijs per pakket: een eenvoudige app in de App Store en Google Play kan al vanaf €2.000, excl. btw. De code is altijd van jou."
   offer_title: "Wat je krijgt"
   offer_intro: "Dit zit al in mijn eigen apps. Bij elk punt staat waar je het ziet."
   offer:
@@ -213,9 +213,10 @@ nl:
     - title: "Beheer"
       text: "Over beheer, updates en beveiliging maken we samen afspraken. Bij mijn eigen apps gaan updates eerst naar een testversie; gaat er op het web iets mis, dan zet ik de vorige versie terug en blijft de voortgang bewaard."
   terms_title: "De afspraken"
+  terms_more: { label: "Werkwijze en pakketten", url: "/werkwijze/" }
   terms:
     - { term: "Voor wie", text: "Maatschappelijke organisaties, particulieren en bedrijven, zolang het past bij hoe ik werk: geen reclame, geen tracking." }
-    - { term: "Prijs", text: "Er is geen vaste prijs. Een eenvoudige app in de App Store en Google Play kan al vanaf €2.000." }
+    - { term: "Prijs", text: "Vaste prijs per pakket; 50% vooraf bij start, 50% bij oplevering. Een eenvoudige app in de App Store en Google Play kan al vanaf €2.000, excl. btw." }
     - { term: "Code", text: "De code is altijd van jou." }
     - { term: "Daarna", text: "Over beheer, updates (CI/CD) en beveiliging maken we samen afspraken." }
   band_title: "Een app in gedachten?"
@@ -268,7 +269,7 @@ en:
     - { label: "Have your app built", url: "mailto:mark@westerweel.work?subject=Having%20an%20app%20built&body=What%20do%20you%20want%20to%20make%3F%0A%0AWho%20is%20it%20for%3F%0A%0AIs%20there%20a%20date%20you%20are%20working%20towards%3F", primary: true }
     - { label: "See my apps", url: "#apps" }
   cta_note: "You email me directly: mark@westerweel.work. No form, no go-between."
-  cta_terms: "No fixed price: a simple app in the App Store and on Google Play can start from €2,000. The code is always yours."
+  cta_terms: "A fixed price per package: a simple app in the App Store and on Google Play can start from €2,000, excl. VAT. The code is always yours."
   offer_title: "What you get"
   offer_intro: "This is already in my own apps. Each point says where to see it."
   offer:
@@ -300,9 +301,10 @@ en:
     - title: "Running it"
       text: "We agree together on maintenance, updates and security. With my own apps, updates go to a test version first; if something breaks on the web, I put the previous version back and progress is kept."
   terms_title: "The terms"
+  terms_more: { label: "How I work and packages", url: "/en/approach/" }
   terms:
     - { term: "Who for", text: "Non-profits and public-interest organisations, individuals and businesses, as long as it fits how I work: no ads, no tracking." }
-    - { term: "Price", text: "There is no fixed price. A simple app in the App Store and on Google Play can start from €2,000." }
+    - { term: "Price", text: "A fixed price per package; 50% upfront at the start, 50% on delivery. A simple app in the App Store and on Google Play can start from €2,000, excl. VAT." }
     - { term: "Code", text: "The code is always yours." }
     - { term: "Afterwards", text: "We agree together on maintenance, updates (CI/CD) and security." }
   band_title: "Got an app in mind?"

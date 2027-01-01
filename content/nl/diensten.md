@@ -9,7 +9,8 @@ ShowReadingTime: false
 
 Ik ben Site Reliability Engineer bij Schiphol. Daarnaast ben ik beschikbaar
 voor workshops en talks over het vak, en in overleg voor een afgebakende
-opdracht. Dit is waar ik mee bezig ben.
+opdracht. Dit is waar ik mee bezig ben. Wat je me kunt
+vragen, staat bij [werkwijze en pakketten](/werkwijze/).
 
 ## Waar ik op let
 

@@ -8,7 +8,8 @@ ShowReadingTime: false
 
 I'm a Site Reliability Engineer at Schiphol Airport. I'm also available for
 workshops and talks about the craft, and by arrangement for a well-defined
-project. This is what I work on.
+project. This is what I work on; what you can
+ask me for is under [how I work and packages](/en/approach/).
 
 ## What I look at
 
