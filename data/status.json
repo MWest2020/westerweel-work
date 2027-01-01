@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:27:24+01:00",
+ "generated": "2027-01-01T16:27:25+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 192,
+    "score": 186,
     "last": "2027-01-01"
    },
    "recent": {
@@ -35,7 +35,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/wordsworth",
    "activity": {
-    "score": 45,
+    "score": 46,
     "last": "2027-01-01"
    },
    "recent": {
