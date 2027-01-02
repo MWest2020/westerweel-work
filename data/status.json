@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:30:52+01:00",
+ "generated": "2027-01-02T08:31:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 174,
+    "score": 170,
     "last": "2027-01-02"
    },
    "recent": {
@@ -128,8 +128,8 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 15,
-    "last": "2026-12-30"
+    "score": 16,
+    "last": "2027-01-02"
    },
    "recent": {
     "kind": "merged",
