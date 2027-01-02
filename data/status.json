@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T08:31:24+01:00",
+ "generated": "2027-01-02T10:42:24+01:00",
  "window_days": 7,
  "projects": [
   {
@@ -7,7 +7,7 @@
    "public": true,
    "url": "https://github.com/MWest2020/bazibo",
    "activity": {
-    "score": 170,
+    "score": 167,
     "last": "2027-01-02"
    },
    "recent": {
@@ -45,11 +45,11 @@
    },
    "in_flight": [
     {
-     "change": "key-service-cutover-access",
+     "change": "key-service-cutover-operations",
      "stage": "proposed"
     },
     {
-     "change": "key-service-cutover-operations",
+     "change": "key-service-cutover-access",
      "stage": "proposed"
     },
     {
@@ -128,13 +128,13 @@
    "public": true,
    "url": "https://github.com/MWest2020/nines",
    "activity": {
-    "score": 16,
+    "score": 17,
     "last": "2027-01-02"
    },
    "recent": {
     "kind": "merged",
-    "date": "2026-12-30",
-    "title": "docs: mint, check and revoke a NINES1 code by hand (nines-mint)"
+    "date": "2027-01-02",
+    "title": "Roadmap: Nines iOS 1.1.0 in Apple's review (2 Jan 2027)"
    },
    "in_flight": [],
    "goal": "Nines, a terminal-powered RPG: a retro top-down game in the browser and on Android where you grow from Junior to Senior engineer along one of six career paths by fixing simulated machines in an in-game terminal, with karma that tracks which side of the law you work on; hints come from an AI that costs tokens; no ads or third-party tracking, any online feature opt-in; content as data.",
